@@ -1,0 +1,46 @@
+L'**Accueil** répond à deux questions : où en est votre épargne, et que faut-il faire maintenant ?
+
+## Votre épargne en un coup d'œil
+
+- **Mon épargne nette** : votre part, en grand, avec sa variation sur 30 jours et sa courbe sur un an. Le capital de vos parents n'y est pas compté.
+- **Disponibilité** : une barre en trois parts.
+  - **Disponible tout de suite** : livrets et comptes courants.
+  - **Disponible avec impôt** : assurance vie et PEA récents. Vous pouvez retirer, mais vous paieriez de l'impôt en plus. La date à partir de laquelle ce surcoût disparaît est indiquée.
+  - **Bloqué** : retraite, épargne salariale.
+- **Placé depuis la paie** : une jauge qui compare ce que vous avez mis de côté depuis votre dernière paie au plan du mois, avec ce qu'il reste à placer et le nombre de jours avant la prochaine paie.
+
+## « À faire »
+
+Une liste courte des actions les plus utiles, les trois plus importantes d'abord (**« Voir tout »** pour le reste). Chaque élément propose une action, et certains un bouton **« Plus tard »** qui le masque une semaine. Exemples :
+
+- aucun solde actualisé depuis trois semaines ;
+- argent qui dort sur le compte courant, avec les intérêts qu'il rapporterait s'il était placé ;
+- un compte mieux rémunéré qui a encore de la place ;
+- un livret bientôt plein ;
+- révision des taux réglementés (1er février et 1er août) : saisissez le nouveau taux, ou **« Taux inchangé »** ;
+- éligibilité au LEP, nouveau barème de l'impôt en janvier ;
+- hausse de salaire repérée sur une fiche de paie ;
+- fiche de paie à vérifier (voir [Fiches de paie](Fiches-de-paie)) ;
+- intérêts du capital de vos parents en fin d'année, place libérée après la restitution ;
+- télécharger une copie de vos données, tous les trois mois par précaution.
+
+Quand c'est possible, le gain est **chiffré en euros** (« environ X € d'intérêts par an »).
+
+## Les autres cartes
+
+- **Point de paie** et **Bons mois** : voir [Motivation](Motivation).
+- **Épargne de précaution** : combien de mois de dépenses votre épargne disponible couvre, et ce qu'il manque pour atteindre l'objectif (nombre de mois réglable).
+- **Prochaines échéances** (**« Tout voir »** ouvre l'**Agenda** des douze prochains mois) et **Prélèvements des 7 prochains jours**.
+- **Plus de détails** (replié) : taux d'épargne, projection à 6 et 12 mois d'après votre rythme réel, répartition par établissement, évolution de votre épargne, export CSV.
+
+Quand la veille fiscale a trouvé un changement, sa carte apparaît aussi en haut de l'Accueil (voir [Fiscalité](Fiscalite)).
+
+## Ajouter vite un mouvement
+
+Le bouton **« Ajouter »** (en bas à droite) ouvre **« Ajouter un mouvement »** : **Dépôt** ou **Retrait**, compte, montant, date et libellé facultatif. Sur l'app installée (Android notamment), un appui long sur l'icône propose aussi des raccourcis : ajouter un mouvement, actualiser les soldes, virements de paie.
+
+L'icône de l'app installée peut afficher une pastille avec le nombre de choses à faire.
+
+## Quoi de neuf
+
+Après chaque mise à jour, une fenêtre **« Quoi de neuf »** résume les changements une fois. L'historique complet est dans **Paramètres**.

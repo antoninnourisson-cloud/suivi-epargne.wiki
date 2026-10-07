@@ -1,0 +1,1 @@
+[Ouvrir Pécule](https://pecule-app.com/) · [Confidentialité](https://pecule-app.com/confidentialite.html) · Code sous licence [AGPL v3](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/LICENSE) · Pécule n'est pas un conseiller financier.

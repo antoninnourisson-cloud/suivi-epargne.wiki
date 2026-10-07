@@ -1,0 +1,66 @@
+Quelques minutes suffisent pour démarrer. Voici les étapes, dans l'ordre.
+
+## 1. Installer l'app
+
+Pécule est une application web installable (PWA) : elle s'installe depuis le navigateur, sans magasin d'applications, et s'ouvre ensuite comme une vraie app.
+
+- **Android ou ordinateur** : ouvrez [pecule-app.com](https://pecule-app.com/) dans Chrome, puis menu → **« Installer l'application »**.
+- **iPhone** : ouvrez le site dans Safari, puis bouton **Partager** → **« Sur l'écran d'accueil »**. Sur iPhone, les notifications ne fonctionnent que dans l'app installée.
+
+Vous pouvez aussi utiliser Pécule directement dans le navigateur. L'Accueil vous rappelle comment l'installer tant que ce n'est pas fait.
+
+## 2. Se connecter avec Google
+
+Touchez **« Continuer avec Google »**. Google vous demande d'autoriser Pécule à accéder à **ses propres fichiers** sur votre Drive (autorisation « drive.file »). Pécule ne voit pas le reste de votre Drive, ni vos e-mails. Elle crée un fichier `suivi_epargne.json` : c'est là que vivent toutes vos données.
+
+Pourquoi cette autorisation ? Voir [Confidentialité et sécurité](Confidentialite-et-securite).
+
+## 3. Ajouter vos comptes
+
+Au premier lancement, l'Accueil affiche **« Bienvenue dans Pécule »** et trois étapes. Touchez **« Ajouter mon premier compte »** (ou **Mes comptes** → **Ajouter un compte**) :
+
+- **Nom du compte**, **Type de compte** (Livret A, LDDS, LEP, Compte Courant, PEA, PER, Assurance Vie, PEE, Crypto, Immobilier, Autre) et banque ;
+- le solde (**Solde total**, et **Part des parents** si une partie de l'argent appartient à vos parents) ;
+- selon le type : **Taux actuel**, **Plafond**, **Versements cumulés**, **Date d'ouverture**, part en fonds euros et frais pour une assurance vie ;
+- des **étiquettes** libres si vous le souhaitez (« Précaution », « Projet voyage »…).
+
+Les versements cumulés servent à distinguer ce que vous avez versé de ce que le placement a gagné. Ils permettent de calculer l'impôt exact en cas de retrait.
+
+## 4. Votre salaire et votre jour de paie
+
+Ouvrez le **Pilotage**, puis **Mes paramètres** :
+
+- **Revenus et salaire** : votre salaire brut ou net, et l'impôt à la source ;
+- **Charges fixes et abonnements** : loyer, virements sortants… ;
+- **Rappel le jour de paie** : choisissez le jour (« Le 27 du mois », par exemple).
+
+Pécule calcule alors **« À placer ce mois »**. Détails : [Paie et Pilotage](Paie-et-Pilotage).
+
+## 5. Activer les notifications
+
+**Paramètres** → **Notifications** → **« Activer sur cet appareil »**, puis **« Envoyer un test »**. À refaire sur chaque appareil. Vous choisissez ensuite les types de rappels que vous voulez recevoir. Voir [Notifications](Notifications).
+
+## 6. Verrouiller l'app
+
+**Paramètres** → **Sécurité** :
+
+- **Verrou biométrique** : Face ID, empreinte ou Windows Hello à chaque ouverture ;
+- **Code PIN** : 6 à 8 chiffres, utile si la biométrie n'est pas disponible.
+
+Le verrou se réactive dès que l'app passe en arrière-plan. Il est propre à chaque appareil. Code oublié ? Sur l'écran de verrouillage, **« Code oublié / biométrie indisponible ? »** vous déconnecte et efface les données de cet appareil. Vos données restent sur Drive : reconnectez-vous, puis redéfinissez un code.
+
+## 7. La clé Gemini (facultatif)
+
+Gemini est l'intelligence artificielle de Google. Avec votre propre clé, Pécule s'en sert pour trois choses :
+
+- lire vos **fiches de paie** ([Fiches de paie](Fiches-de-paie)) ;
+- lire votre **avis d'imposition** pour vérifier votre droit au LEP ([Fiscalité](Fiscalite)) ;
+- la **veille fiscale** hebdomadaire, qui vérifie les taux et plafonds officiels.
+
+Créez une clé gratuite sur [Google AI Studio](https://aistudio.google.com/apikey), puis collez-la dans **Paramètres** → **Fiches de paie (analyse IA)** → **Clé API Gemini (cet appareil)**. Elle reste sur cet appareil : elle n'est jamais écrite sur Drive ni envoyée au serveur, et il faut la saisir sur chaque appareil.
+
+Attention : avec l'offre gratuite, Google peut utiliser les documents envoyés pour améliorer ses modèles. N'importez une fiche de paie ou un avis d'imposition que si cela vous convient.
+
+Pour choisir un document sur votre Drive, Pécule a aussi besoin d'une **clé API Google Picker**, dans la même section.
+
+Prochaine étape : [Accueil et « À faire »](Accueil-et-a-faire).
