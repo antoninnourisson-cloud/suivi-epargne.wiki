@@ -10,7 +10,7 @@ Avant chaque écriture, Pécule vérifie que le fichier n'a pas changé entre-te
 
 Au premier enregistrement de chaque mois, Pécule crée une copie complète de vos données sur Drive (`suivi_epargne_backup_AAAA-MM.json`). Les **12 dernières** sont gardées.
 
-Pour revenir en arrière : **Paramètres** → **Copies mensuelles sur Drive** → choisissez un mois. Toutes vos données actuelles sont remplacées par cette copie (confirmation demandée). Exportez avant si vous avez un doute.
+Pour revenir en arrière : dans **Paramètres**, thème sauvegarde, **Copies mensuelles sur Drive**, puis choisissez un mois. Toutes vos données actuelles sont remplacées par cette copie (confirmation demandée). Exportez avant si vous avez un doute.
 
 En dernier recours, Google Drive garde aussi l'historique des versions du fichier pendant 30 jours.
 
@@ -24,12 +24,46 @@ Si des modifications n'ont jamais atteint Drive (app fermée hors ligne, session
 
 ## Export et import
 
-**Paramètres** → **Sauvegarde des données** :
+Dans **Paramètres**, thème sauvegarde :
 
 - **Exporter (JSON)** télécharge une copie complète de vos données (sans votre clé Gemini). L'Accueil vous le rappelle tous les trois mois.
 - **Importer un fichier** remplace les données actuelles par celles du fichier, puis les enregistre sur Drive.
 
 L'Accueil propose aussi un **Export CSV** de vos comptes, lisible dans un tableur.
+
+## La sauvegarde de secours chiffrée
+
+Une seconde copie, **hors de Google**, pour le jour où le fichier Drive serait abîmé ou supprimé. Elle est facultative et demande le serveur de Pécule (connexion durable).
+
+**Comment ça marche.** Vos données sont **chiffrées sur votre appareil** avant de partir sur le serveur, avec une clé tirée d'un **code de secours** (28 caractères, du type `XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX`). Ce code n'est envoyé nulle part et n'est enregistré nulle part : ni le serveur, ni son hébergeur, ni personne d'autre ne peut lire ces copies. Votre clé Gemini n'en fait pas partie.
+
+### Activer
+
+1. Dans **Paramètres**, thème sauvegarde, carte **Sauvegarde de secours chiffrée** : **Activer**.
+2. Votre **code de secours** s'affiche, **une seule fois**. Copiez-le et rangez-le **hors de cet appareil** (gestionnaire de mots de passe, papier dans un endroit sûr).
+3. Touchez **« Je l'ai mis en lieu sûr »** : une première copie part aussitôt.
+
+Ensuite, une copie part **au plus une fois par semaine**, quand l'app est ouverte et que vos données ont changé. **Envoyer maintenant** force un envoi. Le serveur garde les **8 dernières copies** (une par jour au plus), chacune effacée d'elle-même au bout d'un an. La carte indique la date de la dernière copie.
+
+### Sur un autre appareil
+
+Sur votre deuxième appareil, même carte : **« J'ai déjà un code de secours »**, puis saisissez le même code. Les deux appareils envoient alors des copies lisibles avec ce code.
+
+### Restaurer
+
+1. Sur n'importe quel appareil connecté : **Restaurer**.
+2. Choisissez la **copie à restaurer** (par date), saisissez le **code de secours**, puis **Déchiffrer et restaurer**.
+3. Le déchiffrement a lieu sur l'appareil. La copie passe les mêmes contrôles qu'un import de fichier, **remplace toutes vos données actuelles**, puis est enregistrée sur Drive. Exportez avant si vous avez un doute.
+
+Majuscules, minuscules, tirets et espaces n'ont pas d'importance, et les confusions courantes (O et 0, I, L et 1) sont corrigées. Une faute de frappe est repérée avant tout essai.
+
+### Code perdu
+
+Sans le code, les copies sont **définitivement illisibles** : personne ne peut le retrouver, pas même l'auteur de Pécule. Vos données restent sur Drive. Pour repartir : **Désactiver** (les anciennes copies sont effacées), puis **Activer** pour obtenir un nouveau code.
+
+### Désactiver
+
+**Désactiver** efface tout de suite toutes les copies gardées par le serveur, comme **Supprimer mes données serveur**. Retirer l'accès de Pécule depuis votre compte Google, en revanche, les garde (pour pouvoir encore restaurer après vous être reconnecté) ; elles s'effacent alors d'elles-mêmes au bout d'un an.
 
 ## Les conflits entre appareils
 

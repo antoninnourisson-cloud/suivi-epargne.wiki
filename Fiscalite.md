@@ -4,7 +4,7 @@ Pécule estime l'impôt qui vous concerne au quotidien : sur votre salaire, sur 
 
 Dans **Pilotage** → **Mes paramètres** → **Revenus et salaire**, Pécule calcule l'impôt prélevé à la source d'après le barème progressif, la décote et l'abattement de 10 %. Vous pouvez aussi **forcer le taux** affiché par impots.gouv. C'est cet impôt qui permet d'estimer votre « super net » (voir [Paie et Pilotage](Paie-et-Pilotage)).
 
-Le barème et les autres paramètres sont dans **Paramètres** : **Fiscalité et charges sociales**, **Plafonds des livrets**, **Barème de l'impôt sur le revenu** (les barèmes précédents sont conservés). En janvier, l'Accueil vous signale le nouveau barème.
+Le barème et les autres paramètres sont dans **Paramètres**, thème fiscalité : charges sociales, plafonds des livrets, barème de l'impôt sur le revenu (les barèmes précédents sont conservés). En janvier, l'Accueil vous signale le nouveau barème.
 
 ## Vos placements
 
@@ -20,7 +20,7 @@ L'onglet **Horloge fiscale** du Pilotage compte, pour chaque assurance vie, PEA 
 
 Le LEP est réservé aux revenus modestes. Pécule vérifie votre droit à partir de votre **revenu fiscal de référence** (RFR).
 
-1. **Paramètres** → **Avis d'imposition (LEP)** → **Importer un avis d'imposition** (PDF ou photo, 15 Mo au plus).
+1. Dans **Paramètres**, partie avis d'imposition (LEP) : **Importer un avis d'imposition** (PDF ou photo, 15 Mo au plus).
 2. Gemini y relève l'année, le revenu fiscal de référence et le nombre de parts. **Vérifiez ces valeurs** sur votre avis, puis **Enregistrer**. Vous pouvez aussi les saisir à la main.
 
 Si vos revenus dépassent le plafond, Pécule vous prévient et annonce la **date de fermeture probable** du LEP (après deux années de suite au-dessus du plafond). Elle apparaît aussi dans l'**Agenda**.
@@ -42,10 +42,14 @@ Un rappel arrive début avril.
 
 Les taux, plafonds et barèmes changent. Chaque semaine, la **veille fiscale** :
 
-1. lit les pages officielles de service-public.gouv.fr (par le serveur de Pécule, aucune donnée vous concernant n'y circule) ;
-2. demande à Gemini, avec votre clé, d'en relever les chiffres et de les comparer aux paramètres de l'app ;
-3. vous **propose** chaque différence, avec sa source.
+1. **chaque lundi**, le serveur de Pécule lit les pages officielles de service-public.gouv.fr et en fait relever les taux, plafonds, prélèvements sociaux, décote et barème par **l'IA de Cloudflare** (Workers AI). Aucune clé n'est nécessaire, et seul le texte de ces pages publiques est envoyé : aucune donnée vous concernant. Une valeur qui ne figure pas dans la page est écartée ;
+2. à l'ouverture, Pécule **compare** ce relevé aux paramètres de l'app (si le relevé manque ou a plus de 8 jours, elle le redemande au serveur) ;
+3. elle vous **propose** chaque différence, avec sa source.
 
 Vous décidez : **Appliquer** ou **Ignorer**. Rien ne change sans votre accord. Vérifiez la source avant d'accepter.
 
-La carte **Veille fiscale** est dans **Paramètres** (date de la dernière vérification, bouton **« Vérifier maintenant »**). Quand il y a une proposition, elle apparaît aussi sur l'Accueil.
+**Gemini en secours.** Si le serveur n'a pas de relevé récent et que vous avez une clé Gemini, Pécule fait la même vérification avec Gemini. **« Vérifier maintenant »** passe par Gemini si vous avez une clé, sinon par le serveur.
+
+**Où la trouver.** La carte **Veille fiscale** est dans les **Paramètres** (thème fiscalité) : date de la dernière vérification, source utilisée (**IA Cloudflare** ou **Gemini**), bouton **« Vérifier maintenant »**. Quand il y a une proposition, elle apparaît aussi sur l'Accueil.
+
+**Détail du relevé.** Sous la carte, **« Détail du relevé »** liste chaque valeur lue par le serveur, avec **la phrase exacte de la page officielle** et une mention **« = app »** (identique à l'app) ou **« ≠ app »** (différente). Les pages illisibles cette semaine y sont signalées. Tant qu'aucune règle n'a changé, tout doit être « = app » ; un « ≠ app » se vérifie sur la source avant d'appliquer.

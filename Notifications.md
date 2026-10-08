@@ -2,7 +2,7 @@ Pécule peut vous envoyer des rappels, même quand l'app est fermée. C'est facu
 
 ## Activer
 
-**Paramètres** → **Notifications** → **« Activer sur cet appareil »**, puis acceptez la demande du navigateur. **« Envoyer un test »** vérifie que tout fonctionne. **« Désactiver »** arrête les notifications sur cet appareil.
+Dans **Paramètres**, thème notifications : **« Activer sur cet appareil »**, puis acceptez la demande du navigateur. **« Envoyer un test »** vérifie que tout fonctionne. **« Désactiver »** arrête les notifications sur cet appareil.
 
 - À faire **sur chaque appareil** (téléphone, ordinateur).
 - **Sur iPhone**, les notifications ne fonctionnent que dans l'app installée : Safari → **Partager** → **« Sur l'écran d'accueil »**, puis ouvrez Pécule depuis l'icône.
@@ -38,7 +38,7 @@ Une notification ouvre directement le bon écran.
 
 ## Le mode discret
 
-Une notification peut afficher des montants (paie à placer, prélèvement, restitution…), lisibles sur l'écran verrouillé. Dans **Paramètres** → **Appareils et confidentialité**, cochez **Notifications discrètes** : les messages deviennent génériques, sans aucun montant.
+Une notification peut afficher des montants (paie à placer, prélèvement, restitution…), lisibles sur l'écran verrouillé. Dans **Paramètres** (thème appareils et confidentialité), cochez **Notifications discrètes** : les messages deviennent génériques, sans aucun montant.
 
 ## Vos appareils
 

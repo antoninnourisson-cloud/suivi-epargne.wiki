@@ -16,13 +16,13 @@ Parce que vos données sont enregistrées sur votre Drive, et nulle part ailleur
 
 ### Que se passe-t-il si je change de compte Google ?
 
-Vos données sont sur le Drive du compte avec lequel vous vous êtes connecté. Avec un autre compte, Pécule démarre avec un fichier vide. Pour déménager : sur l'ancien compte, **Paramètres** → **Exporter (JSON)** ; connectez-vous avec le nouveau compte, puis **Importer un fichier**. Pensez à ressaisir la clé Gemini et à réactiver les notifications.
+Vos données sont sur le Drive du compte avec lequel vous vous êtes connecté. Avec un autre compte, Pécule démarre avec un fichier vide. Pour déménager : sur l'ancien compte, dans **Paramètres** (thème sauvegarde), **Exporter (JSON)** ; connectez-vous avec le nouveau compte, puis **Importer un fichier**. Pensez à ressaisir la clé Gemini et à réactiver les notifications.
 
 ### J'ai perdu mon téléphone. Que faire ?
 
 Vos données ne sont pas perdues : elles sont sur Drive.
 
-1. Depuis un autre appareil, **Paramètres** → **Appareils et confidentialité** → **Déconnecter tous les appareils**. Vous pouvez aussi retirer l'ancien téléphone de la liste des appareils qui reçoivent les notifications.
+1. Depuis un autre appareil, dans **Paramètres** (thème appareils et confidentialité), **Déconnecter tous les appareils**. Vous pouvez aussi retirer l'ancien téléphone de la liste des appareils qui reçoivent les notifications.
 2. Si une clé Gemini était enregistrée sur ce téléphone, révoquez-la sur [Google AI Studio](https://aistudio.google.com/apikey) et créez-en une nouvelle.
 
 Si vous aviez activé le verrou (biométrie ou code PIN), personne ne peut ouvrir Pécule sur le téléphone perdu.
@@ -41,7 +41,11 @@ Non. Pécule ne partage rien avec personne. La « part des parents » n'est qu'u
 
 ### Gemini est-il obligatoire ?
 
-Non. Sans clé Gemini, tout fonctionne, sauf la lecture automatique des fiches de paie et de l'avis d'imposition (vous pouvez saisir les montants à la main) et la veille fiscale.
+Non. Sans clé Gemini, tout fonctionne, sauf la lecture automatique des fiches de paie et de l'avis d'imposition (vous pouvez saisir les montants à la main). La veille fiscale tourne sur le serveur de Pécule, sans clé ; Gemini ne sert qu'en secours. Voir [Fiscalité](Fiscalite#la-veille-fiscale).
+
+### J'ai perdu mon code de secours.
+
+Les copies de la sauvegarde de secours chiffrée sont alors illisibles, pour tout le monde : personne ne peut retrouver le code. Vos données, elles, sont toujours sur Drive. **Désactivez** la sauvegarde de secours (les anciennes copies sont effacées), puis **réactivez-la** pour obtenir un nouveau code, à ranger en lieu sûr. Voir [Sauvegardes et conflits](Sauvegardes-et-conflits#la-sauvegarde-de-secours-chiffrée).
 
 ### Pécule est-elle payante ?
 
@@ -49,7 +53,7 @@ Non. Pécule est gratuite et sans publicité. Gemini propose une offre gratuite,
 
 ### Comment supprimer toutes mes données ?
 
-1. **Paramètres** → **Appareils et confidentialité** → **Supprimer mes données serveur** : le serveur efface tout ce qu'il détient sur vous et retire l'accès chez Google.
+1. Dans **Paramètres** (thème appareils et confidentialité), **Supprimer mes données serveur** : le serveur efface tout ce qu'il détient sur vous, sauvegardes de secours chiffrées comprises, et retire l'accès chez Google.
 2. Sur votre Google Drive, supprimez `suivi_epargne.json` et les copies `suivi_epargne_backup_…`.
 3. Déconnectez-vous sur chaque appareil : la copie locale est effacée.
 
@@ -68,3 +72,7 @@ Pécule est une application personnelle : son serveur (connexion durable, notifi
 ### J'ai trouvé un bug, j'ai une idée.
 
 Ouvrez une [issue sur GitHub](https://github.com/antoninnourisson-cloud/suivi-epargne/issues/new/choose), sans données réelles. Pour une faille de sécurité, suivez [SECURITY.md](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/SECURITY.md).
+
+### Comment vous contacter ?
+
+Par e-mail : [contact@pecule-app.com](mailto:contact@pecule-app.com). Pour un bug ou une idée, une issue reste le plus simple ; pour une faille de sécurité, le signalement privé de [SECURITY.md](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/SECURITY.md).

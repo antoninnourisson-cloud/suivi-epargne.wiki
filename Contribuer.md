@@ -11,11 +11,13 @@ Ouvrez une [issue](https://github.com/antoninnourisson-cloud/suivi-epargne/issue
 
 Une **faille de sécurité** ne se publie pas : suivez [SECURITY.md](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/SECURITY.md) (signalement privé).
 
+Pour tout le reste : [contact@pecule-app.com](mailto:contact@pecule-app.com). Les échanges autour du projet suivent le [code de conduite](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/CODE_OF_CONDUCT.md) (Contributor Covenant 2.1).
+
 Pour une fonctionnalité importante, discutons-en dans une issue avant d'écrire du code. Les pistes déjà prévues sont dans la [feuille de route (ROADMAP.md)](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/ROADMAP.md).
 
 ## Lancer le projet en mode démo
 
-Prérequis : Node.js 22.
+Prérequis : Node.js 22 ou plus.
 
 ```bash
 npm ci
@@ -31,7 +33,8 @@ Le reste (serveur local, configuration Google Cloud, déploiement) est dans le [
 Lisez [CONTRIBUTING.md](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/CONTRIBUTING.md). En bref :
 
 - une branche depuis `main` (`fix/…`, `feat/…`, `docs/…`) ;
-- les quatre vérifications de la CI passent en local : `npm run lint`, `npm run typecheck`, `npm test`, `npm run build` ;
+- les vérifications de la CI passent en local : `npm run lint`, `npm run typecheck`, `npm run test:coverage` (tests et seuils de couverture), `npm run e2e` (tests de bout en bout Playwright, en mode démo) et `npm run build` ;
+- un nouvel écran ou un nouveau parcours ajoute son test dans `e2e/` ;
 - toute modification visible ajoute une entrée **en tête** de `src/changelog.ts` (elle alimente « Quoi de neuf » et les Releases) ;
 - tout chiffre fiscal cite sa source officielle (service-public.gouv.fr, impots.gouv.fr, Légifrance) ;
 - les textes de l'interface sont en français, vouvoient et évitent le jargon.

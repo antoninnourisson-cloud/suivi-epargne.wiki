@@ -15,6 +15,7 @@ Son code est public, sous licence libre AGPL v3.
 - **Vos données restent chez vous.** Tout tient dans un seul fichier, sur votre propre Google Drive. Pécule ne voit que les fichiers qu'elle a créés elle-même, pas le reste de votre Drive.
 - **Rien n'est vendu.** Pas de publicité, pas de mesure d'audience, pas de revente de données. Pécule n'envoie aucun e-mail.
 - **Rien n'est appliqué sans vous.** Les échéances, les propositions de la veille fiscale et les montants lus sur une fiche de paie vous sont proposés. Vous les validez.
+- **Rien n'est perdu.** Vos données sont sur Drive, avec des copies mensuelles, et, si vous l'activez, une sauvegarde de secours chiffrée que vous seul pouvez ouvrir.
 - **Ce n'est pas un conseiller financier.** Les calculs sont des estimations, à vérifier auprès des sources officielles.
 
 ## Le guide
@@ -34,7 +35,7 @@ Son code est public, sous licence libre AGPL v3.
 - [Notifications](Notifications)
 
 **Comprendre**
-- [Sauvegardes et conflits](Sauvegardes-et-conflits)
+- [Sauvegardes et conflits](Sauvegardes-et-conflits) : copies sur Drive, sauvegarde de secours chiffrée, conflits entre appareils.
 - [Confidentialité et sécurité](Confidentialite-et-securite)
 - [Questions fréquentes](FAQ)
 - [Glossaire](Glossaire)
@@ -45,4 +46,8 @@ Son code est public, sous licence libre AGPL v3.
 
 ## Une question, un problème ?
 
-Ouvrez une [issue sur GitHub](https://github.com/antoninnourisson-cloud/suivi-epargne/issues/new/choose), sans y mettre de données réelles (montants, fiches de paie). Pour une faille de sécurité, ne publiez rien : suivez [SECURITY.md](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/SECURITY.md).
+- **Un bug, une idée** : ouvrez une [issue sur GitHub](https://github.com/antoninnourisson-cloud/suivi-epargne/issues/new/choose), sans y mettre de données réelles (montants, fiches de paie).
+- **Une question, autre chose** : écrivez à [contact@pecule-app.com](mailto:contact@pecule-app.com).
+- **Une faille de sécurité** : ne publiez rien, suivez [SECURITY.md](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/SECURITY.md).
+
+Les échanges autour du projet suivent le [code de conduite](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/CODE_OF_CONDUCT.md).

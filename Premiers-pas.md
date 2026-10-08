@@ -36,13 +36,17 @@ Ouvrez le **Pilotage**, puis **Mes paramètres** :
 
 Pécule calcule alors **« À placer ce mois »**. Détails : [Paie et Pilotage](Paie-et-Pilotage).
 
+## Où trouver les réglages
+
+Les **Paramètres** sont rangés **par thème** : sauvegarde et données, sécurité de l'appareil, notifications, IA et documents (Gemini, Google Picker), entreprise, fiscalité, motivation, appareils et confidentialité… Ce guide indique le thème et le nom du bouton : ouvrez le thème correspondant dans les Paramètres pour le trouver.
+
 ## 5. Activer les notifications
 
-**Paramètres** → **Notifications** → **« Activer sur cet appareil »**, puis **« Envoyer un test »**. À refaire sur chaque appareil. Vous choisissez ensuite les types de rappels que vous voulez recevoir. Voir [Notifications](Notifications).
+Dans **Paramètres**, thème notifications : **« Activer sur cet appareil »**, puis **« Envoyer un test »**. À refaire sur chaque appareil. Vous choisissez ensuite les types de rappels que vous voulez recevoir. Voir [Notifications](Notifications).
 
 ## 6. Verrouiller l'app
 
-**Paramètres** → **Sécurité** :
+Dans **Paramètres**, thème sécurité :
 
 - **Verrou biométrique** : Face ID, empreinte ou Windows Hello à chaque ouverture ;
 - **Code PIN** : 6 à 8 chiffres, utile si la biométrie n'est pas disponible.
@@ -51,16 +55,20 @@ Le verrou se réactive dès que l'app passe en arrière-plan. Il est propre à c
 
 ## 7. La clé Gemini (facultatif)
 
-Gemini est l'intelligence artificielle de Google. Avec votre propre clé, Pécule s'en sert pour trois choses :
+Gemini est l'intelligence artificielle de Google. Avec votre propre clé, Pécule s'en sert pour :
 
 - lire vos **fiches de paie** ([Fiches de paie](Fiches-de-paie)) ;
 - lire votre **avis d'imposition** pour vérifier votre droit au LEP ([Fiscalité](Fiscalite)) ;
-- la **veille fiscale** hebdomadaire, qui vérifie les taux et plafonds officiels.
+- en secours seulement, la **veille fiscale** hebdomadaire : elle tourne d'abord sur le serveur de Pécule, sans clé (voir [Fiscalité](Fiscalite)).
 
-Créez une clé gratuite sur [Google AI Studio](https://aistudio.google.com/apikey), puis collez-la dans **Paramètres** → **Fiches de paie (analyse IA)** → **Clé API Gemini (cet appareil)**. Elle reste sur cet appareil : elle n'est jamais écrite sur Drive ni envoyée au serveur, et il faut la saisir sur chaque appareil.
+Créez une clé gratuite sur [Google AI Studio](https://aistudio.google.com/apikey), puis collez-la dans **Paramètres**, thème IA et fiches de paie, champ **Clé API Gemini (cet appareil)**. Elle reste sur cet appareil : elle n'est jamais écrite sur Drive ni envoyée au serveur, et il faut la saisir sur chaque appareil.
 
 Attention : avec l'offre gratuite, Google peut utiliser les documents envoyés pour améliorer ses modèles. N'importez une fiche de paie ou un avis d'imposition que si cela vous convient.
 
-Pour choisir un document sur votre Drive, Pécule a aussi besoin d'une **clé API Google Picker**, dans la même section.
+Pour choisir un document sur votre Drive, Pécule a aussi besoin d'une **clé API Google Picker**, au même endroit.
+
+## 8. La sauvegarde de secours (facultatif)
+
+En plus de Drive, vous pouvez activer une **sauvegarde de secours chiffrée** : une copie de vos données, chiffrée sur votre appareil avec un **code de secours** que vous seul détenez. Notez ce code en lieu sûr dès qu'il s'affiche. Voir [Sauvegardes et conflits](Sauvegardes-et-conflits#la-sauvegarde-de-secours-chiffrée).
 
 Prochaine étape : [Accueil et « À faire »](Accueil-et-a-faire).

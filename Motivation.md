@@ -48,7 +48,7 @@ Ces règles sont voulues :
 
 ## Régler ou désactiver
 
-**Paramètres** → **Motivation** :
+Dans **Paramètres**, thème motivation :
 
 - **Bons mois et jalons** : l'interrupteur qui active ou désactive tout (bons mois, série, jalons, point de paie) ;
 - **Seuil d'un bon mois** : 500 € par défaut, 50 € au minimum.

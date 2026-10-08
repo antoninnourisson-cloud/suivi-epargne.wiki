@@ -2,7 +2,7 @@ L'écran **Fiches de paie** (dans **Budget**) garde vos fiches et en tire les ch
 
 ## Avant de commencer
 
-Il faut deux clés, dans **Paramètres** → **Fiches de paie (analyse IA)** :
+Il faut deux clés, dans **Paramètres** (thème IA et fiches de paie) :
 
 - une **clé API Gemini** pour lire la fiche (elle reste sur cet appareil) ;
 - une **clé API Google Picker** pour choisir la fiche sur votre Drive.
@@ -33,7 +33,7 @@ Puis **Enregistrer**.
 - **Évolution du net** : un graphique de votre salaire fiche par fiche.
 - **Utiliser pour le Pilotage** : le Pilotage reprend les chiffres exacts de cette fiche, sans calcul (voir [Paie et Pilotage](Paie-et-Pilotage)).
 - **Hausse de salaire repérée** : l'Accueil vous propose d'augmenter votre épargne mensuelle d'autant. Si c'est une prime ponctuelle, ignorez.
-- **Avantages salariaux** : dans **Paramètres** → **Avantages et prélèvements de l'entreprise**, **« Utiliser mes fiches de paie »** reprend Navigo, titres-restaurant et mutuelle.
+- **Avantages salariaux** : dans **Paramètres** (thème entreprise : avantages et prélèvements), **« Utiliser mes fiches de paie »** reprend Navigo, titres-restaurant et mutuelle.
 - **Déclaration de revenus** : les fiches de l'année servent à vérifier les salaires et l'impôt prélevé (voir [Fiscalité](Fiscalite)).
 - La date d'une fiche sert à caler le début du « mois » des [bons mois](Motivation).
 
