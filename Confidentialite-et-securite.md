@@ -30,9 +30,11 @@ Gemini n'est utilisé que si vous ajoutez **votre propre clé**, et seulement qu
 
 - **fiche de paie** et **avis d'imposition** : le document est envoyé à Google pour en extraire les montants. Il contient des informations personnelles ;
 - **relevé bancaire** (« Lire un relevé ») : le PDF ou la capture que vous choisissez part directement de votre appareil vers Gemini, jamais vers le serveur de Pécule ni sur votre Drive. Seuls les soldes et opérations que vous validez sont enregistrés, avec les longs numéros de compte retirés ou réduits à 4 chiffres ;
+- **fichier partagé vers Pécule** (« Partager » depuis Gmail, Drive… avec l'app installée sur Android) : il reste sur votre appareil, rien n'est lu avant le déverrouillage, et il n'est envoyé à Gemini qu'après votre choix (fiche, relevé ou avis). Il est effacé dès que l'app l'a lu, à l'annulation et à la déconnexion, et un fichier jamais ouvert disparaît à la prochaine ouverture de l'app après une heure. Une fiche de paie partagée n'est pas copiée sur Drive ;
+- **« Demander à Pécule »** : votre question, la conversation en cours et un résumé de vos chiffres (sans e-mail, identifiant Drive, clé ni texte libre) partent de votre appareil vers Gemini. Pécule ne garde rien de la conversation, effacée à la fermeture, au verrouillage et à la déconnexion. Voir [Demander à Pécule](Demander-a-Pecule) ;
 - **veille fiscale**, en secours seulement (quand le serveur n'a pas de relevé récent) : seuls des textes publics sont envoyés, aucune donnée personnelle ni paramètre de votre fichier.
 
-Avec l'**offre gratuite**, Google peut utiliser les contenus envoyés pour améliorer ses modèles, et des personnes peuvent les relire. N'importez un document que si cela vous convient, ou utilisez une clé d'une offre payante.
+Avec l'**offre gratuite**, Google peut utiliser les contenus envoyés pour améliorer ses modèles, et des personnes peuvent les relire. N'importez un document ou ne posez une question à « Demander à Pécule » que si cela vous convient, ou utilisez une clé d'une offre payante.
 
 Votre clé Gemini **reste sur l'appareil** : jamais sur Drive, jamais sur le serveur, jamais dans les exports.
 

@@ -15,6 +15,14 @@ Voir [Premiers pas](Premiers-pas). Chaque analyse utilise votre propre quota Gem
 2. Dans Pécule, **Importer depuis Drive** et choisissez la fiche. Pécule n'a accès qu'au fichier que vous choisissez.
 3. **Analyser avec l'IA** : Gemini en extrait les montants clés.
 
+## Partager une fiche vers Pécule
+
+Avec l'app **installée** sur Android (Chrome), une fiche reçue par e-mail ou rangée dans Drive s'importe sans passer par le sélecteur : dans Gmail, Drive ou Fichiers, **Partager**, puis **Pécule**. L'app s'ouvre (après le verrou, s'il est activé) et demande **« Que voulez-vous importer ? »** : choisissez **Fiche de paie**. La fiche devient l'import en cours de cet écran : **Analyser avec l'IA**, ou **Saisir à la main**, puis relecture comme d'habitude.
+
+Ce chemin demande seulement la clé Gemini (pas la clé Picker). Sans clé Gemini, Pécule le dit, propose d'ouvrir **Paramètres**, rubrique **« Clés et services »**, et le fichier reçu est effacé : partagez-le à nouveau une fois la clé ajoutée. PDF et images (PNG, JPEG, WebP) seulement, 15 Mo au plus.
+
+Une fiche partagée **n'est pas copiée sur votre Drive** : Pécule garde son nom et les montants validés, sans lien **Ouvrir sur Drive**.
+
 Si Gemini est très sollicité, Pécule réessaie et change de modèle automatiquement. En cas d'échec, **Réessayer l'extraction**, ou saisissez les montants à la main.
 
 ## Relire avant d'enregistrer
@@ -45,4 +53,4 @@ Ce n'est pas forcément une erreur : une prime, des heures supplémentaires ou u
 
 ## Vos données
 
-La fiche reste sur votre Drive. Pécule garde les montants relevés et un lien vers le fichier (**Ouvrir sur Drive**). Une fiche de paie contient des informations personnelles (nom, adresse, numéro de sécurité sociale, salaire) : avec l'offre gratuite de Gemini, Google peut utiliser ce qui lui est envoyé. Voir [Confidentialité et sécurité](Confidentialite-et-securite).
+La fiche reste sur votre Drive. Pécule garde les montants relevés et un lien vers le fichier (**Ouvrir sur Drive**). Une fiche partagée vers Pécule reste sur l'appareil le temps de l'import seulement, puis est effacée ; seuls son nom et les montants sont enregistrés. Une fiche de paie contient des informations personnelles (nom, adresse, numéro de sécurité sociale, salaire) : avec l'offre gratuite de Gemini, Google peut utiliser ce qui lui est envoyé. Voir [Confidentialité et sécurité](Confidentialite-et-securite).

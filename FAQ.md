@@ -41,11 +41,15 @@ Non. Pécule ne partage rien avec personne. La « part des parents » n'est qu'u
 
 ### Gemini est-il obligatoire ?
 
-Non. Sans clé Gemini, tout fonctionne, sauf la lecture automatique des fiches de paie et de l'avis d'imposition (vous pouvez saisir les montants à la main). La veille fiscale tourne sur le serveur de Pécule, sans clé ; Gemini ne sert qu'en secours. Voir [Fiscalité](Fiscalite#la-veille-fiscale).
+Non. Sans clé Gemini, tout fonctionne, sauf la lecture automatique des fiches de paie, des relevés et de l'avis d'imposition (vous pouvez saisir les montants à la main), et [Demander à Pécule](Demander-a-Pecule). La veille fiscale tourne sur le serveur de Pécule, sans clé ; Gemini ne sert qu'en secours. Voir [Fiscalité](Fiscalite#la-veille-fiscale).
 
 ### J'ai perdu mon code de secours.
 
 Les copies de la sauvegarde de secours chiffrée sont alors illisibles, pour tout le monde : personne ne peut retrouver le code. Vos données, elles, sont toujours sur Drive. **Désactivez** la sauvegarde de secours (les anciennes copies sont effacées 7 jours plus tard), puis **réactivez-la** pour obtenir un nouveau code, à ranger en lieu sûr. Voir [Sauvegardes et conflits](Sauvegardes-et-conflits#la-sauvegarde-de-secours-chiffrée).
+
+### Partager une fiche depuis Gmail ou Drive
+
+Possible avec l'app **installée** sur Android, dans Chrome (« Installer l'application ») : ouvrez la pièce jointe ou le fichier, **Partager**, puis **Pécule**. Pécule demande ce que c'est : **fiche de paie**, **relevé bancaire** ou **avis d'imposition** (ou **Annuler**). Le fichier reste sur votre téléphone le temps de l'import, n'est envoyé à Gemini qu'après votre choix, et il est effacé dès que l'app l'a lu (au plus tard une heure après, s'il n'a jamais été ouvert, et à la déconnexion). Il faut une clé Gemini. Pécule n'apparaît pas dans la liste du partage dans un simple onglet du navigateur, ni sur iPhone, ni sur la plupart des ordinateurs : utilisez alors **Importer depuis Drive** ou **Lire un relevé**. Voir [Fiches de paie](Fiches-de-paie#partager-une-fiche-vers-pécule).
 
 ### Le sélecteur de fichiers Drive affiche « The API developer key is invalid ».
 

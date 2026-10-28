@@ -14,6 +14,7 @@
 - [Simulateur « Et si… »](Simulateur-Et-si)
 - [Fiscalité](Fiscalite)
 - [Fiches de paie](Fiches-de-paie)
+- [Demander à Pécule](Demander-a-Pecule)
 - [Notifications](Notifications)
 
 **Comprendre**
