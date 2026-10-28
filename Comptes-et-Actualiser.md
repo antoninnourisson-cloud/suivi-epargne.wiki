@@ -1,5 +1,9 @@
 Vos comptes, leurs soldes et tout ce qui les fait bouger.
 
+## Les types de compte
+
+Lors de la création d'un compte, choisissez son type : livrets réglementés (Livret A, LDDS, LEP), **livret bancaire**, **CEL** et **PEL** (le régime fiscal dépend de la date d'ouverture), **compte à terme**, compte courant, PEA, compte-titres, assurance vie, PER, PEE, crypto, immobilier, et « Autre » (disponible, ou marqué bloqué). Le type règle le plafond de versement, l'impôt en cas de retrait et la façon de compter les intérêts.
+
 ## Part propre et part des parents
 
 Chaque compte a deux parts :
@@ -21,17 +25,20 @@ L'écran **Actualiser les soldes** sert à reporter ce que vous voyez dans votre
 
 Indiquez la **Date du relevé**. La variation s'affiche dès la saisie. **« Tout enregistrer »** n'est actif qu'après une modification.
 
+**« Lire un relevé »** (en haut de l'écran, ou sur la fiche d'un compte) : choisissez le PDF ou la capture d'écran du relevé de votre banque, depuis votre appareil. Gemini le lit avec votre clé (voir [Confidentialité et sécurité](Confidentialite-et-securite)), puis Pécule vous propose le compte concerné, le nouveau solde et les opérations à ajouter. Les doublons sont décochés. **Rien n'est enregistré avant « Importer »**, et un message **« Annuler »** reste ensuite affiché. Pour un compte courant ou un placement, seul le solde est repris par défaut. Si le relevé est plus ancien que le compte, son solde n'est repris que si vous le demandez.
+
 Pour un PEA, une assurance vie ou de la crypto, renseignez aussi les **Versements cumulés** : Pécule sépare alors ce que vous avez versé (votre épargne) de ce que le placement a gagné ou perdu (variation de valeur).
 
 **Conseil quinzaine** : si vous retirez d'un livret en cours de quinzaine, Pécule vous signale qu'attendre quelques jours éviterait de perdre des intérêts.
 
 ## Virements
 
-L'écran **Virements** a trois onglets :
+L'écran **Virements** a deux onglets :
 
-- **Dépôt** : ajouter de l'argent sur un compte ;
 - **Virement** : de **Depuis** vers **Vers**, entre deux de vos comptes. Un virement qui entamerait la part de vos parents est refusé ;
 - **Récurrents** : des échéances qui reviennent chaque mois (versement ou retrait, jour du mois). À l'échéance, l'Accueil vous propose de l'enregistrer : rien n'est ajouté sans votre accord.
+
+Pour ajouter ou retirer de l'argent sur un seul compte, le bouton **« Dépôt ou retrait »** ouvre le même formulaire que le bouton **« Ajouter »** de l'Accueil.
 
 ## Taux des livrets
 
@@ -54,3 +61,7 @@ Un changement de taux peut aussi être annulé depuis le Journal. Les mouvements
 ## Historique
 
 L'écran **Historique** enregistre automatiquement un point chaque mois : votre patrimoine (votre part, le capital de vos parents, le total) et vos charges fixes, mois par mois. C'est aussi là que se trouvent le **bilan annuel** et **« Votre année »** (voir [Motivation](Motivation)).
+
+### Clôture de l'année
+
+En janvier et février, l'Historique (et l'Accueil, en tête de « À faire ») vous propose la **Clôture de l'année** : une liste dans l'ordre au lieu de rappels épars. Soldes au 31 décembre, intérêts crédités, relevés des placements, restitution des parents, « Votre année », déclaration de revenus, paramètres fiscaux de la nouvelle année, archive JSON et CSV. **« Clôturer »** arrête ensuite les rappels.

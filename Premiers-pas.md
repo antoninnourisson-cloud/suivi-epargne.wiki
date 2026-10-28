@@ -51,7 +51,7 @@ Dans **Paramètres**, thème sécurité :
 - **Verrou biométrique** : Face ID, empreinte ou Windows Hello à chaque ouverture ;
 - **Code PIN** : 6 à 8 chiffres, utile si la biométrie n'est pas disponible.
 
-Le verrou se réactive dès que l'app passe en arrière-plan. Il est propre à chaque appareil. Code oublié ? Sur l'écran de verrouillage, **« Code oublié / biométrie indisponible ? »** vous déconnecte et efface les données de cet appareil. Vos données restent sur Drive : reconnectez-vous, puis redéfinissez un code.
+Le verrou se réactive dès que l'app passe en arrière-plan. Il est propre à chaque appareil. Code oublié ? Sur l'écran de verrouillage, touchez **« Code oublié ou biométrie indisponible ? »**, puis **« Demander le retrait »**. Le verrou n'est jamais retiré sur place : le retrait devient possible **24 heures plus tard** (et pendant 7 jours), et vos autres appareils reçoivent une alerte. Le moment venu, **« Retirer le verrou »** déconnecte l'appareil et efface ses données locales ; reconnectez-vous avec Google (tout revient depuis Drive), puis redéfinissez un code. Si vous retrouvez votre code entre-temps, le déverrouiller annule la demande.
 
 ## 7. La clé Gemini (facultatif)
 
@@ -65,7 +65,7 @@ Créez une clé gratuite sur [Google AI Studio](https://aistudio.google.com/apik
 
 Attention : avec l'offre gratuite, Google peut utiliser les documents envoyés pour améliorer ses modèles. N'importez une fiche de paie ou un avis d'imposition que si cela vous convient.
 
-Pour choisir un document sur votre Drive, Pécule a aussi besoin d'une **clé API Google Picker**, au même endroit.
+Pour choisir un document sur votre Drive, Pécule a aussi besoin d'une **clé API Google Picker**, au même endroit. Si le sélecteur affiche « The API developer key is invalid », la clé n'autorise pas ce site : voir la [FAQ](FAQ).
 
 ## 8. La sauvegarde de secours (facultatif)
 

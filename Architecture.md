@@ -46,7 +46,7 @@ Les règles à ne pas casser sont dans [MAINTENANCE.md § 1](https://github.com/
 
 ## Déploiement
 
-Un push sur `main` lance les vérifications (lint, types, tests et couverture, tests de bout en bout Playwright, build), publie l'app sur GitHub Pages et crée une Release à partir du changelog. Le serveur se redéploie quand `worker/` ou le code partagé change, le Worker des en-têtes quand `edge/` change. Une surveillance quotidienne vérifie le site, le serveur et le certificat, et ouvre une issue « panne » en cas de problème. Détails : [README, section Déploiement](https://github.com/antoninnourisson-cloud/suivi-epargne#déploiement) et [MAINTENANCE.md § 2](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/MAINTENANCE.md#2-publier-une-mise-à-jour).
+Un push sur `main` lance les vérifications une seule fois (lint, types, tests et couverture, tests de bout en bout Playwright, build testé tel quel). Si tout passe, **trois parties partent ensemble** : l'app sur GitHub Pages, le serveur et le Worker des en-têtes, puis une Release est créée à partir du changelog. Pour revenir à une version précédente sans terminal, on relance le workflow « Déploiement » depuis la page GitHub en indiquant la version voulue (procédure : MAINTENANCE.md § 5). Une surveillance quotidienne vérifie le site, le serveur et le certificat, et ouvre une issue « panne » en cas de problème. Détails : [README, section Déploiement](https://github.com/antoninnourisson-cloud/suivi-epargne#déploiement) et [MAINTENANCE.md § 2](https://github.com/antoninnourisson-cloud/suivi-epargne/blob/main/MAINTENANCE.md#2-publier-une-mise-à-jour).
 
 ## Sécurité
 

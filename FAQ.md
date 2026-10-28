@@ -1,10 +1,10 @@
 ### Pécule fonctionne-t-elle hors ligne ?
 
-Oui. L'app installée s'ouvre sans réseau, à partir de la copie chiffrée gardée sur l'appareil. Un bandeau **Hors ligne** s'affiche, et vos modifications partent sur Drive dès le retour du réseau. Ce qui demande Internet (lecture d'une fiche de paie, veille fiscale, notifications) attend le retour de la connexion.
+Oui. L'app installée s'ouvre sans réseau, à partir de la copie chiffrée gardée sur l'appareil. Un bandeau **Hors ligne** s'affiche, et vos modifications partent sur Drive dès le retour du réseau (si Drive a changé entre-temps, Pécule vous demande quelle version garder). Ce qui demande Internet (lecture d'une fiche de paie, veille fiscale, notifications) attend le retour de la connexion.
 
 ### Puis-je utiliser Pécule sur deux appareils ?
 
-Oui, avec le même compte Google : téléphone et ordinateur partagent le même fichier sur Drive. Le verrou, les notifications et la clé Gemini se règlent sur chaque appareil. Si vous modifiez vos données sur les deux en même temps, Pécule vous demande quelle version garder : voir [Sauvegardes et conflits](Sauvegardes-et-conflits).
+Oui, avec le même compte Google : téléphone et ordinateur partagent le même fichier sur Drive. Le verrou, les notifications et la clé Gemini se règlent sur chaque appareil. Si vous modifiez vos données sur les deux en même temps, Pécule vous demande quelle version garder, et met l'autre de côté 30 jours : voir [Sauvegardes et conflits](Sauvegardes-et-conflits).
 
 ### Pécule est-elle reliée à ma banque ?
 
@@ -22,14 +22,14 @@ Vos données sont sur le Drive du compte avec lequel vous vous êtes connecté. 
 
 Vos données ne sont pas perdues : elles sont sur Drive.
 
-1. Depuis un autre appareil, dans **Paramètres** (thème appareils et confidentialité), **Déconnecter tous les appareils**. Vous pouvez aussi retirer l'ancien téléphone de la liste des appareils qui reçoivent les notifications.
+1. Depuis un autre appareil, dans **Paramètres** (thème appareils et confidentialité), **Déconnecter tous les appareils**, ou, dans la liste **Appareils connectés**, **Déconnecter** seulement l'ancien téléphone. Vous pouvez aussi le retirer de la liste des appareils qui reçoivent les notifications.
 2. Si une clé Gemini était enregistrée sur ce téléphone, révoquez-la sur [Google AI Studio](https://aistudio.google.com/apikey) et créez-en une nouvelle.
 
 Si vous aviez activé le verrou (biométrie ou code PIN), personne ne peut ouvrir Pécule sur le téléphone perdu.
 
 ### J'ai oublié mon code PIN.
 
-Sur l'écran de verrouillage, touchez **« Code oublié / biométrie indisponible ? »**, puis **Me déconnecter**. Pécule ne se déverrouille pas : elle efface les données de cet appareil et vous déconnecte. Reconnectez-vous avec Google (tout revient depuis Drive), puis redéfinissez un code. Seule la clé Gemini de cet appareil est à ressaisir.
+Sur l'écran de verrouillage, touchez **« Code oublié ou biométrie indisponible ? »**, puis **« Demander le retrait »**. Pécule ne se déverrouille jamais sur place : le retrait devient possible **24 heures plus tard** (et pendant 7 jours), et vos autres appareils en sont prévenus. Le moment venu, **« Retirer le verrou »** déconnecte l'appareil et efface ses données locales. Reconnectez-vous avec Google (tout revient depuis Drive), puis redéfinissez un code. Seule la clé Gemini de cet appareil est à ressaisir. Si vous retrouvez votre code entre-temps, le saisir annule la demande.
 
 ### Mes parents ont-ils accès à mes données ?
 
@@ -45,7 +45,15 @@ Non. Sans clé Gemini, tout fonctionne, sauf la lecture automatique des fiches d
 
 ### J'ai perdu mon code de secours.
 
-Les copies de la sauvegarde de secours chiffrée sont alors illisibles, pour tout le monde : personne ne peut retrouver le code. Vos données, elles, sont toujours sur Drive. **Désactivez** la sauvegarde de secours (les anciennes copies sont effacées), puis **réactivez-la** pour obtenir un nouveau code, à ranger en lieu sûr. Voir [Sauvegardes et conflits](Sauvegardes-et-conflits#la-sauvegarde-de-secours-chiffrée).
+Les copies de la sauvegarde de secours chiffrée sont alors illisibles, pour tout le monde : personne ne peut retrouver le code. Vos données, elles, sont toujours sur Drive. **Désactivez** la sauvegarde de secours (les anciennes copies sont effacées 7 jours plus tard), puis **réactivez-la** pour obtenir un nouveau code, à ranger en lieu sûr. Voir [Sauvegardes et conflits](Sauvegardes-et-conflits#la-sauvegarde-de-secours-chiffrée).
+
+### Le sélecteur de fichiers Drive affiche « The API developer key is invalid ».
+
+C'est la **clé API Google Picker** (Paramètres, thème IA et fiches de paie) qui n'autorise pas ce site. Dans la console Google Cloud (API et services, Identifiants), ouvrez la clé et vérifiez, sous « Restrictions relatives aux sites web » (référents HTTP), que `https://pecule-app.com` figure dans la liste. **Les deux clés du projet**, « Picker » et « Gemini API Key », doivent l'avoir : ce site a changé d'adresse le 2 octobre 2026, et la clé du Picker n'a été corrigée que le 28 octobre. Un changement de clé peut mettre quelques minutes à s'appliquer. En janvier 2027, l'ancienne adresse `antoninnourisson-cloud.github.io` sera retirée des deux clés.
+
+### Comment changer le thème (clair ou sombre) ?
+
+Dans **Paramètres**, carte **Affichage** : **Automatique** (par défaut : suit le réglage de votre appareil, y compris quand il change dans la journée), **Clair** ou **Sombre**. Le bouton soleil ou lune de l'en-tête choisit directement l'autre thème. Ce réglage reste sur l'appareil.
 
 ### Pécule est-elle payante ?
 
@@ -53,7 +61,7 @@ Non. Pécule est gratuite et sans publicité. Gemini propose une offre gratuite,
 
 ### Comment supprimer toutes mes données ?
 
-1. Dans **Paramètres** (thème appareils et confidentialité), **Supprimer mes données serveur** : le serveur efface tout ce qu'il détient sur vous, sauvegardes de secours chiffrées comprises, et retire l'accès chez Google.
+1. Dans **Paramètres** (thème appareils et confidentialité), **Supprimer mes données serveur** : le serveur efface tout de suite ce qu'il détient sur vous et retire l'accès chez Google. Les sauvegardes de secours chiffrées, s'il y en a, s'effacent 7 jours plus tard (vous pouvez annuler d'ici là).
 2. Sur votre Google Drive, supprimez `suivi_epargne.json` et les copies `suivi_epargne_backup_…`.
 3. Déconnectez-vous sur chaque appareil : la copie locale est effacée.
 

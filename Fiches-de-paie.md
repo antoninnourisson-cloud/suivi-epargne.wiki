@@ -5,7 +5,7 @@ L'écran **Fiches de paie** (dans **Budget**) garde vos fiches et en tire les ch
 Il faut deux clés, dans **Paramètres** (thème IA et fiches de paie) :
 
 - une **clé API Gemini** pour lire la fiche (elle reste sur cet appareil) ;
-- une **clé API Google Picker** pour choisir la fiche sur votre Drive.
+- une **clé API Google Picker** pour choisir la fiche sur votre Drive (si le sélecteur affiche « The API developer key is invalid », voir la [FAQ](FAQ)).
 
 Voir [Premiers pas](Premiers-pas). Chaque analyse utilise votre propre quota Gemini.
 

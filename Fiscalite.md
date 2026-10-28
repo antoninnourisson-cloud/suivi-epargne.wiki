@@ -12,6 +12,7 @@ L'écran **Rendement** montre :
 
 - les **intérêts réellement acquis** depuis le 1er janvier (règle des quinzaines pour les livrets), les intérêts **attendus au 31 décembre**, et la part produite par le capital de vos parents (qui vous revient) ;
 - le **manque à gagner** de l'argent qui dort sur un compte courant ;
+- la **performance de vos placements** (PEA, assurance vie, compte-titres, crypto…) : gain et rendement annuel qui tient compte des dates de vos versements, avec, juste en dessous, ce qu'aurait rapporté le **Livret A sur la même période**, pour savoir si le risque a payé. Le rendement **après inflation** est aussi affiché ;
 - les **plus-values latentes** (valeur moins versements cumulés) et le **net si retiré maintenant** : ce qui vous resterait après impôt (prélèvement forfaitaire unique, prélèvements sociaux, exonérations du PEA et de l'assurance vie après quelques années). Tant que vous ne retirez rien, il n'y a rien à déclarer.
 
 L'onglet **Horloge fiscale** du Pilotage compte, pour chaque assurance vie, PEA ou PEE, le temps restant avant que l'impôt d'un retrait baisse ou disparaisse.
@@ -34,7 +35,7 @@ L'écran **Dons et impôts** :
 - notez vos dons au fil de l'année (date, association, montant). Réduction de **66 %**, ou de **75 %** pour l'aide aux personnes en difficulté (repas, soins, logement), dans la limite d'un plafond ;
 - **Joindre le reçu depuis Drive** pour chaque don, et repérer les reçus manquants ;
 - **Réduction estimée**, plafonnée à votre impôt ;
-- **Déclaration de revenus** : les cases à vérifier sur impots.gouv (salaires en 1AJ, impôt déjà prélevé en 8HV, dons en 7UD et 7UF…). Les montants pré-remplis par l'administration font foi : cette liste aide à les contrôler.
+- **Déclaration de revenus** (**« Voir l'aide à la déclaration »**) : les cases à vérifier sur impots.gouv, une par une (salaires en 1AJ, impôt déjà prélevé en 8HV, dons en 7UD et 7UF, intérêts en 2TR ou 2CK, versements PER en 6NS, comptes à l'étranger, ventes de crypto…). Les montants pré-remplis par l'administration font foi : cette liste aide à les contrôler.
 
 Un rappel arrive début avril.
 

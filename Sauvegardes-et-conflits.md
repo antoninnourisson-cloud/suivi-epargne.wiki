@@ -18,7 +18,7 @@ En dernier recours, Google Drive garde aussi l'historique des versions du fichie
 
 Chaque appareil garde une copie de vos données, **chiffrée**, pour que l'app s'ouvre vite et fonctionne hors ligne. La clé de chiffrement est propre à l'appareil et ne peut pas en sortir. La déconnexion efface cette copie.
 
-**Hors ligne**, vous pouvez continuer à utiliser Pécule : un bandeau l'indique, et vos modifications partent sur Drive au retour du réseau.
+**Hors ligne**, vous pouvez continuer à utiliser Pécule, même en l'ouvrant sans réseau : elle démarre sur la dernière copie chiffrée connue, un bandeau l'indique, et vos modifications partent sur Drive au retour du réseau. Si Drive a changé entre-temps (autre appareil), Pécule ne l'écrase pas : elle vous propose de choisir la version à garder (voir plus bas).
 
 Si des modifications n'ont jamais atteint Drive (app fermée hors ligne, session expirée…), Pécule vous propose à la prochaine ouverture : **« Restaurer cette sauvegarde »** ou **Ignorer**.
 
@@ -43,7 +43,7 @@ Une seconde copie, **hors de Google**, pour le jour où le fichier Drive serait 
 2. Votre **code de secours** s'affiche, **une seule fois**. Copiez-le et rangez-le **hors de cet appareil** (gestionnaire de mots de passe, papier dans un endroit sûr).
 3. Touchez **« Je l'ai mis en lieu sûr »** : une première copie part aussitôt.
 
-Ensuite, une copie part **au plus une fois par semaine**, quand l'app est ouverte et que vos données ont changé. **Envoyer maintenant** force un envoi. Le serveur garde les **8 dernières copies** (une par jour au plus), chacune effacée d'elle-même au bout d'un an. La carte indique la date de la dernière copie.
+Ensuite, une copie part **au plus une fois par semaine**, quand l'app est ouverte et que vos données ont changé. **Envoyer maintenant** force un envoi. Le serveur garde au plus **24 copies** (une par jour au plus) : les 7 plus récentes, une par semaine sur les 5 dernières semaines et une par mois sur les 12 derniers mois, pour qu'une série d'envois récents ne remplace jamais toutes les copies anciennes. Chacune est effacée d'elle-même au bout d'un an. La carte indique la date de la dernière copie.
 
 ### Sur un autre appareil
 
@@ -63,16 +63,24 @@ Sans le code, les copies sont **définitivement illisibles** : personne ne peut 
 
 ### Désactiver
 
-**Désactiver** efface tout de suite toutes les copies gardées par le serveur, comme **Supprimer mes données serveur**. Retirer l'accès de Pécule depuis votre compte Google, en revanche, les garde (pour pouvoir encore restaurer après vous être reconnecté) ; elles s'effacent alors d'elles-mêmes au bout d'un an.
+**Désactiver**, comme **Supprimer mes données serveur**, **programme** l'effacement des copies existantes **7 jours plus tard** : si quelqu'un prenait la main sur l'une de vos sessions, il ne pourrait pas les détruire sur-le-champ. Vos autres appareils reçoivent une alerte, l'app affiche l'effacement prévu à chaque ouverture, et vous pouvez l'**annuler** d'ici là. Retirer l'accès de Pécule depuis votre compte Google, en revanche, ne les efface pas (pour pouvoir encore restaurer après vous être reconnecté) ; elles s'effacent alors d'elles-mêmes au bout d'un an.
 
 ## Les conflits entre appareils
 
 Si vous modifiez vos données sur deux appareils en même temps (téléphone et ordinateur, par exemple), Pécule s'en aperçoit et affiche : *« Vos données ont été modifiées sur un autre appareil. Choisissez la version à garder. »*
 
-- **Garder mes modifications** : la version de cet appareil remplace celle de l'autre.
-- **Recharger l'autre version** : vous abandonnez les modifications de cet appareil et reprenez celle de l'autre.
+Une fenêtre **« Vos données ont changé sur un autre appareil »** compare les deux versions : date, type d'appareil, épargne totale, votre part et **principales différences**. Deux boutons :
 
-**Que choisir ?** Gardez la version où vous avez fait les changements les plus importants. Le plus simple : notez ce que vous avez modifié sur l'appareil qui a le moins de changements, choisissez **Recharger l'autre version**, puis refaites ces quelques modifications. En cas de doute, faites d'abord un **Exporter (JSON)**.
+- **Garder la version de cet appareil** : elle remplace celle de Drive ;
+- **Garder la version de Drive** : les modifications de cet appareil sont remplacées.
+
+**« Décider plus tard »** laisse le choix en attente : rien n'est écrasé.
+
+**La version écartée n'est pas perdue** : elle est mise de côté, chiffrée, **30 jours** sur cet appareil. Retrouvez-la dans **Paramètres**, thème sauvegarde, **« Versions mises de côté »**. La déconnexion l'efface : exportez-la avant si vous voulez la garder plus longtemps. De même, une restauration (copie mensuelle, sauvegarde de secours, import) met d'abord vos données actuelles de côté, et un message **« Annuler »** permet de revenir en arrière.
+
+Si deux fichiers de données existent sur votre Drive, une fenêtre similaire (**« Deux fichiers de données sur votre Drive »**) montre les différences et vous laisse choisir celui à garder ; l'autre est aussi mis de côté 30 jours.
+
+**Que choisir ?** Gardez la version où vous avez fait les changements les plus importants. En cas de doute, regardez les différences affichées, ou faites d'abord un **Exporter (JSON)**.
 
 Pour éviter les conflits, laissez une modification « partir » (indicateur **Sur Drive**) avant de passer à l'autre appareil.
 

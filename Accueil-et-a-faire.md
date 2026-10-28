@@ -22,6 +22,7 @@ Une liste courte des actions les plus utiles, les trois plus importantes d'abord
 - hausse de salaire repérée sur une fiche de paie ;
 - fiche de paie à vérifier (voir [Fiches de paie](Fiches-de-paie)) ;
 - intérêts du capital de vos parents en fin d'année, place libérée après la restitution ;
+- en janvier et février, la **clôture de l'année**, placée en premier (voir [Comptes et Actualiser](Comptes-et-Actualiser#clôture-de-lannée)) ;
 - télécharger une copie de vos données, tous les trois mois par précaution.
 
 Quand c'est possible, le gain est **chiffré en euros** (« environ X € d'intérêts par an »).

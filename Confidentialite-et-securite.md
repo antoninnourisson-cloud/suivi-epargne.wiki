@@ -16,7 +16,7 @@ Votre adresse e-mail Google sert seulement à vous identifier auprès du petit s
 
 Un petit serveur (Cloudflare) apporte ce qu'un navigateur seul ne sait pas faire : vous garder connecté, envoyer les notifications, tenir la veille fiscale et, si vous l'activez, garder une sauvegarde de secours chiffrée. Il est réservé au compte Google de son propriétaire.
 
-Il conserve un jeton Google chiffré, votre adresse e-mail et votre identifiant Google, les sessions de vos appareils (sous forme d'empreintes), vos abonnements aux notifications, et des marqueurs « déjà envoyé ». Une fois par jour, il lit votre fichier pour calculer les rappels, **sans rien en garder**.
+Il conserve un jeton Google chiffré, votre adresse e-mail et votre identifiant Google, les sessions de vos appareils (sous forme d'empreintes, avec le type d'appareil, par exemple « téléphone Android (Chrome) »), vos abonnements aux notifications, et des marqueurs « déjà envoyé ». **Chaque session est liée à son appareil** par une clé que les pages web ne peuvent pas lire : un jeton de session copié seul ne sert à rien. La liste **Appareils connectés** (Paramètres, thème appareils et confidentialité) montre vos sessions et permet de **Déconnecter** l'une d'elles. Les journaux d'appels de Cloudflare sont désactivés : aucune adresse IP n'est enregistrée. Une fois par jour, il lit votre fichier pour calculer les rappels, **sans rien en garder**.
 
 Si vous activez la **sauvegarde de secours**, il garde aussi vos copies, mais **chiffrées sur votre appareil** avec un code que lui ne reçoit jamais : il ne peut pas les lire (voir [Sauvegardes et conflits](Sauvegardes-et-conflits#la-sauvegarde-de-secours-chiffrée)). Aucune donnée financière lisible n'est stockée sur le serveur.
 
@@ -29,6 +29,7 @@ Une session expire après 30 jours sans utilisation, et au plus tard 60 jours ap
 Gemini n'est utilisé que si vous ajoutez **votre propre clé**, et seulement quand vous le demandez :
 
 - **fiche de paie** et **avis d'imposition** : le document est envoyé à Google pour en extraire les montants. Il contient des informations personnelles ;
+- **relevé bancaire** (« Lire un relevé ») : le PDF ou la capture que vous choisissez part directement de votre appareil vers Gemini, jamais vers le serveur de Pécule ni sur votre Drive. Seuls les soldes et opérations que vous validez sont enregistrés, avec les longs numéros de compte retirés ou réduits à 4 chiffres ;
 - **veille fiscale**, en secours seulement (quand le serveur n'a pas de relevé récent) : seuls des textes publics sont envoyés, aucune donnée personnelle ni paramètre de votre fichier.
 
 Avec l'**offre gratuite**, Google peut utiliser les contenus envoyés pour améliorer ses modèles, et des personnes peuvent les relire. N'importez un document que si cela vous convient, ou utilisez une clé d'une offre payante.
@@ -37,7 +38,8 @@ Votre clé Gemini **reste sur l'appareil** : jamais sur Drive, jamais sur le ser
 
 ## Sur vos appareils
 
-- **Verrou** : biométrie (Face ID, empreinte, Windows Hello) ou code PIN de 6 à 8 chiffres, réactivé dès que l'app passe en arrière-plan (voir [Premiers pas](Premiers-pas)).
+- **Verrou** : biométrie (Face ID, empreinte, Windows Hello) ou code PIN de 6 à 8 chiffres, réactivé dès que l'app passe en arrière-plan. En cas de code oublié, le retrait du verrou se demande puis n'est possible que 24 heures plus tard (voir [Premiers pas](Premiers-pas)).
+- **Versions mises de côté** : quand vous choisissez entre deux versions ou restaurez une copie, l'ancienne est gardée chiffrée 30 jours sur l'appareil (voir [Sauvegardes et conflits](Sauvegardes-et-conflits)).
 - **Notifications discrètes** : aucun montant sur l'écran verrouillé (voir [Notifications](Notifications)).
 
 ## Tout révoquer
@@ -45,9 +47,9 @@ Votre clé Gemini **reste sur l'appareil** : jamais sur Drive, jamais sur le ser
 Dans **Paramètres**, thème appareils et confidentialité :
 
 - **Déconnecter tous les appareils** : toutes les sessions sont fermées, plus aucune notification n'est envoyée ;
-- **Supprimer mes données serveur** : le serveur efface tout ce qu'il détient sur vous, sauvegardes de secours comprises, et retire l'accès chez Google.
+- **Supprimer mes données serveur** : le serveur efface tout de suite ce qu'il détient sur vous et retire l'accès chez Google ; ses sauvegardes de secours chiffrées, s'il y en a, sont effacées **7 jours plus tard** (annulable) ;
 
-Vous pouvez aussi retirer l'accès depuis [myaccount.google.com/permissions](https://myaccount.google.com/permissions) : le serveur efface alors tout, sauf les sauvegardes de secours chiffrées (illisibles pour lui, effacées au bout d'un an, ou tout de suite avec **Désactiver**). Votre fichier de données reste sur votre Drive : vous pouvez le supprimer vous-même.
+Vous pouvez aussi retirer l'accès depuis [myaccount.google.com/permissions](https://myaccount.google.com/permissions) : le serveur efface alors tout, sauf les sauvegardes de secours chiffrées (illisibles pour lui, effacées au bout d'un an, ou 7 jours après **Désactiver**). Votre fichier de données reste sur votre Drive : vous pouvez le supprimer vous-même.
 
 ## Une question ?
 
