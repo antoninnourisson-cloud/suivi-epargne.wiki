@@ -17,7 +17,7 @@ Voir [Premiers pas](Premiers-pas). Chaque analyse utilise votre propre quota Gem
 
 ## Partager une fiche vers Pécule
 
-Avec l'app **installée** sur Android (Chrome), une fiche reçue par e-mail ou rangée dans Drive s'importe sans passer par le sélecteur : dans Gmail, Drive ou Fichiers, **Partager**, puis **Pécule**. L'app s'ouvre (après le verrou, s'il est activé) et demande **« Que voulez-vous importer ? »** : choisissez **Fiche de paie**. La fiche devient l'import en cours de cet écran : **Analyser avec l'IA**, ou **Saisir à la main**, puis relecture comme d'habitude.
+Avec l'app **installée** sur Android (Chrome), une fiche reçue par e-mail ou rangée dans Drive s'importe sans passer par le sélecteur : dans **Fichiers**, appui long sur la fiche, **Partager**, puis **Pécule** ; dans **Drive**, **⋮**, **Envoyer une copie**, puis **Pécule** ; depuis **Gmail**, téléchargez d'abord la pièce jointe, puis partagez-la depuis Fichiers (détails dans la [FAQ](FAQ#partager-une-fiche-depuis-gmail-ou-drive)). L'app s'ouvre (après le verrou, s'il est activé) et demande **« Que voulez-vous importer ? »** : choisissez **Fiche de paie**. La fiche devient l'import en cours de cet écran : **Analyser avec l'IA**, ou **Saisir à la main**, puis relecture comme d'habitude.
 
 Ce chemin demande seulement la clé Gemini (pas la clé Picker). Sans clé Gemini, Pécule le dit, propose d'ouvrir **Paramètres**, rubrique **« Clés et services »**, et le fichier reçu est effacé : partagez-le à nouveau une fois la clé ajoutée. PDF et images (PNG, JPEG, WebP) seulement, 15 Mo au plus.
 

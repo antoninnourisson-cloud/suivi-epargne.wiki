@@ -49,7 +49,14 @@ Les copies de la sauvegarde de secours chiffrée sont alors illisibles, pour tou
 
 ### Partager une fiche depuis Gmail ou Drive
 
-Possible avec l'app **installée** sur Android, dans Chrome (« Installer l'application ») : ouvrez la pièce jointe ou le fichier, **Partager**, puis **Pécule**. Pécule demande ce que c'est : **fiche de paie**, **relevé bancaire** ou **avis d'imposition** (ou **Annuler**). Le fichier reste sur votre téléphone le temps de l'import, n'est envoyé à Gemini qu'après votre choix, et il est effacé dès que l'app l'a lu (au plus tard une heure après, s'il n'a jamais été ouvert, et à la déconnexion). Il faut une clé Gemini. Pécule n'apparaît pas dans la liste du partage dans un simple onglet du navigateur, ni sur iPhone, ni sur la plupart des ordinateurs : utilisez alors **Importer depuis Drive** ou **Lire un relevé**. Voir [Fiches de paie](Fiches-de-paie#partager-une-fiche-vers-pécule).
+Possible avec l'app **installée** sur Android, dans Chrome (« Installer l'application ») :
+- dans **Fichiers** : appui long sur le PDF ou l'image, **Partager**, puis **Pécule** ;
+- dans **Drive** : **⋮** à côté du fichier, **Envoyer une copie**, puis **Pécule** (le bouton **Partager** de Drive sert à donner accès à une personne, pas à envoyer le fichier à une app) ;
+- depuis **Gmail** : téléchargez d'abord la pièce jointe, puis partagez-la depuis **Fichiers** (dossier Téléchargements).
+
+Pécule se trouve dans la liste des applications du menu de partage (faites-la défiler), pas dans la rangée des contacts. Pécule demande ce que c'est : **fiche de paie**, **relevé bancaire** ou **avis d'imposition** (ou **Annuler**). Le fichier reste sur votre téléphone le temps de l'import, n'est envoyé à Gemini qu'après votre choix, et il est effacé dès que l'app l'a lu (au plus tard une heure après, s'il n'a jamais été ouvert, et à la déconnexion). Il faut une clé Gemini. Pécule n'apparaît pas dans la liste du partage dans un simple onglet du navigateur, ni sur iPhone, ni sur la plupart des ordinateurs : utilisez alors **Importer depuis Drive** ou **Lire un relevé**.
+
+Pécule n'apparaît pas alors que l'app est installée ? Chrome met à jour l'app installée de lui-même, en général sous un ou deux jours : après une ouverture de l'app, une fois l'app fermée et le téléphone en charge sur Wi-Fi. Pour aller plus vite, désinstallez l'app (appui long sur l'icône, **Désinstaller**), puis réinstallez-la depuis Chrome sur pecule-app.com (**⋮**, **Installer l'application**). Vos données restent sur votre Drive ; il faudra peut-être vous reconnecter, recoller la clé Gemini et refaire le verrou. Voir [Fiches de paie](Fiches-de-paie#partager-une-fiche-vers-pécule).
 
 ### Le sélecteur de fichiers Drive affiche « The API developer key is invalid ».
 
