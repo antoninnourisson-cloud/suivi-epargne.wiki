@@ -7,11 +7,11 @@ L'**Accueil** répond à deux questions : où en est votre épargne, et que faut
   - **Disponible tout de suite** : livrets et comptes courants.
   - **Disponible avec impôt** : assurance vie et PEA récents. Vous pouvez retirer, mais vous paieriez de l'impôt en plus. La date à partir de laquelle ce surcoût disparaît est indiquée.
   - **Bloqué** : retraite, épargne salariale.
-- **Placé depuis la paie** : une jauge qui compare ce que vous avez mis de côté depuis votre dernière paie au plan du mois, avec ce qu'il reste à placer et le nombre de jours avant la prochaine paie.
+- **Épargne de novembre** (le mois change) : une jauge qui compare ce que vous avez mis de côté depuis la paie reçue au plan du mois, avec ce qu'il reste à placer et le nombre de jours avant la prochaine paie. Si la paie attendue est passée sans avoir été déclarée, la carte propose **« J'ai reçu ma paie »**. L'historique des taux d'épargne suit aussi les mois d'épargne.
 
 ## Routine du mois
 
-À chaque paie, une carte **« Routine d'octobre : n/4 »** (le mois change) enchaîne quatre étapes : la **fiche de paie** du mois, les **virements de la paie** cochés dans le Pilotage, les **soldes actualisés**, puis le **point de paie**. Chaque étape se coche toute seule d'après vos données et mène à l'écran concerné. Une fois tout fait, la carte se replie en une ligne.
+À chaque paie, une carte **« Routine de novembre : n/3 »** (le mois d'épargne change) enchaîne trois étapes : **« Paie reçue et répartie »** (la paie déclarée, les virements faits et le bilan du mois précédent validé ; elle ouvre le rituel « J'ai reçu ma paie », voir [Paie et Pilotage](Paie-et-Pilotage#le-rituel-jai-reçu-ma-paie)), la **fiche de paie** du mois, puis les **soldes actualisés**. Chaque étape se coche toute seule d'après vos données et mène à l'écran concerné. Une fois tout fait, la carte se replie en une ligne.
 
 ## « À faire »
 
@@ -33,7 +33,7 @@ Quand c'est possible, le gain est **chiffré en euros** (« environ X € d'int�
 
 ## Les autres cartes
 
-- **Point de paie** et **Bons mois** : voir [Motivation](Motivation).
+- **Point de paie** et **Bons mois** : voir [Motivation](Motivation). Le point de paie se valide dans le rituel ; la carte de l'Accueil n'apparaît que s'il n'y a pas été vu.
 - **Épargne de précaution** : combien de mois de dépenses votre épargne disponible couvre, et ce qu'il manque pour atteindre l'objectif (nombre de mois réglable).
 - **Prochaines échéances** (**« Tout voir »** ouvre l'**Agenda** des douze prochains mois) et **Prélèvements des 7 prochains jours**.
 - **Plus de détails** (replié) : taux d'épargne, projection à 6 et 12 mois d'après votre rythme réel (ce que vous avez versé moins retiré, sans les intérêts ni les variations de valeur), répartition par établissement, évolution de votre épargne, export CSV.
@@ -42,9 +42,9 @@ Quand la veille fiscale a trouvé un changement, sa carte apparaît aussi en hau
 
 ## Ajouter vite un mouvement
 
-Le bouton **« Ajouter »** (en bas à droite) ouvre **« Ajouter un mouvement »** : **Dépôt** ou **Retrait**, compte, montant, date et libellé facultatif. Sur l'app installée (Android notamment), un appui long sur l'icône propose aussi des raccourcis : ajouter un mouvement, actualiser les soldes, virements de paie.
+Le bouton **« Ajouter »** (en bas à droite) ouvre **« Ajouter un mouvement »** : **Dépôt** ou **Retrait**, compte, montant, date et libellé facultatif. Sur l'app installée (Android notamment), un appui long sur l'icône propose aussi des raccourcis : ajouter un mouvement, actualiser les soldes, **« J'ai reçu ma paie »**.
 
-L'icône de l'app installée peut afficher une pastille avec le nombre de choses à faire.
+L'icône de l'app installée peut afficher une pastille avec le nombre de choses à faire : 1 si la paie attendue n'est pas déclarée, sinon le nombre de virements restants.
 
 ## Quoi de neuf
 

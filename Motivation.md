@@ -4,10 +4,11 @@ Mettre de côté chaque mois demande de la régularité. Pécule la rend visible
 
 Un **bon mois**, c'est une paie sur laquelle vous avez mis de côté **au moins 500 €** (seuil réglable).
 
-- Le « mois » commence **le jour de votre paie** et dure **30 jours** (jusqu'à la paie suivante au plus). Sans jour de paie connu, Pécule compte à partir du 1er du mois. Si vous avez importé la fiche de paie du mois et qu'elle tombe à une semaine près du jour attendu, c'est sa date qui sert de départ.
+- Le « mois » est le **mois d'épargne** (voir [Paie et Pilotage](Paie-et-Pilotage#le-mois-dépargne)) : il commence **le jour où vous déclarez avoir reçu votre paie** et court jusqu'à la paie suivante. Il porte le nom du mois où l'épargne est comptée : une paie reçue le 27 octobre donne **« Novembre : bon mois »**. Tant que la paie n'est pas déclarée, Pécule part du jour de paie attendu (puis de la fiche de paie, sinon du 1er du mois).
+- Un versement créé par le rituel « J'ai reçu ma paie » reste rattaché à sa paie, même si vous le faites après l'arrivée de la paie suivante.
 - Seule l'épargne réelle compte : versements moins retraits sur vos comptes d'épargne. Les intérêts, les plus-values, la part des parents et les mouvements marqués « Pas de l'épargne » n'en font pas partie.
 
-La carte **Bons mois** montre ce que vous avez mis de côté depuis la paie, le nombre de jours restants, et vos dernières paies (bon mois acquis, en cours, ou sous le seuil).
+La carte **Bons mois** montre ce que vous avez mis de côté depuis la paie, le nombre de jours restants, et vos derniers mois d'épargne (« Novembre : bon mois » acquis, en cours, ou sous le seuil). Le joker et la série se comptent par année du mois d'épargne.
 
 ## La série et le joker
 
@@ -23,19 +24,19 @@ La carte **Bons mois** montre ce que vous avez mis de côté depuis la paie, le 
 - un livret au plafond ;
 - 10 000, 25 000, 50 000 et 100 000 € d'épargne (votre part seulement) ;
 - avis d'imposition importé ;
-- premier bon mois en solo, après la [restitution](Parents-et-restitution).
+- premier bon mois en solo : le premier mois d'épargne après la [restitution](Parents-et-restitution) (avec la paie du 27 décembre, c'est janvier).
 
 Chaque nouveau jalon est signalé une seule fois.
 
 ## Le point de paie
 
-Après chaque paie, la carte **« Point de paie »** résume la paie précédente : ce qui a été mis de côté face à l'objectif, versements, retraits, compte par compte, un enseignement et, si besoin, une action (par exemple **« Voir quoi placer »**). Touchez **Valider** pour la ranger.
+Après chaque paie, le **point de paie** résume le mois précédent (« Bilan d'octobre ») : ce qui a été mis de côté face à l'objectif, versements, retraits, compte par compte, un enseignement et, si besoin, une action (par exemple **« Voir quoi placer »**). Il s'affiche en **première étape du rituel « J'ai reçu ma paie »** ([Paie et Pilotage](Paie-et-Pilotage#le-rituel-jai-reçu-ma-paie)) : **Continuer** le valide. Sur l'Accueil, la carte **« Point de paie »** n'apparaît que s'il n'a pas été vu dans le rituel ; **Valider** la range.
 
-Avec les notifications, le point de paie arrive le jour de la paie suivante, regroupé avec le rappel de paie (voir [Notifications](Notifications)).
+Avec les notifications, le bilan arrive le jour de la paie suivante, regroupé avec le rappel « Paie reçue ? », et n'est plus envoyé s'il est déjà validé dans l'app (voir [Notifications](Notifications)).
 
 ## « Votre année »
 
-Dans **Historique**, **« Votre année »** raconte votre année d'épargne en quelques pages : ce que vous avez mis de côté, les intérêts, les bons mois, le meilleur mois, les jalons, et un cap pour l'année suivante.
+Dans **Historique**, **« Votre année »** raconte votre année d'épargne en quelques pages : ce que vous avez mis de côté, les intérêts, les bons mois, le meilleur mois, les jalons, et un cap pour l'année suivante. L'épargne se compte par mois d'épargne : la paie du 27 décembre compte en janvier de l'année suivante. Les intérêts, les dons et la restitution restent à leur date réelle.
 
 ## Les garde-fous
 

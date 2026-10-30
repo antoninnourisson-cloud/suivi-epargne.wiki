@@ -4,7 +4,7 @@ Les mots de Pécule et de l'épargne française, en clair. Les chiffres cités s
 
 **Bon mois** : une paie sur laquelle vous avez mis de côté au moins 500 € (seuil réglable). Voir [Motivation](Motivation).
 
-**Capacité d'épargne** : ce qui reste de votre paie après charges fixes, abonnements, argent plaisir et épargne projets. C'est la base de « À placer ce mois ».
+**Capacité d'épargne** : ce qui reste de votre paie après charges fixes, abonnements, argent plaisir et épargne projets. C'est la base du montant à placer ; pour une paie reçue, le montant conseillé se corrige dans le rituel (« À placer sur cette paie »).
 
 **Décote** : réduction d'impôt pour les foyers dont l'impôt est faible.
 
@@ -24,6 +24,8 @@ Les mots de Pécule et de l'épargne française, en clair. Les chiffres cités s
 
 **Mode solo** : Pécule après la restitution du capital de vos parents, quand plus aucun compte n'a de part parentale.
 
+**Mois d’épargne** : le mois auquel Pécule rattache une paie et l’épargne qui en découle. Une paie reçue à partir du 15 compte pour le mois suivant (27 octobre : novembre), avant le 15 pour le mois en cours ; modifiable paie par paie. Voir [Paie et Pilotage](Paie-et-Pilotage#le-mois-dépargne).
+
 **Part propre / Ma part** : votre argent sur un compte, par opposition à la **part des parents**, l'argent qu'ils vous ont confié. Le total du compte est la somme des deux.
 
 **PEA** (Plan d'épargne en actions) : placement en actions. Après 5 ans, les gains ne paient plus d'impôt sur le revenu, seulement les prélèvements sociaux.
@@ -38,7 +40,7 @@ Les mots de Pécule et de l'épargne française, en clair. Les chiffres cités s
 
 **Plus-value latente** : ce que votre placement a gagné (valeur moins versements cumulés), tant que vous n'avez rien retiré.
 
-**Point de paie** : le bilan de la paie précédente, affiché après chaque paie. Voir [Motivation](Motivation).
+**Point de paie** : le bilan du mois d’épargne précédent (« Bilan d’octobre »), affiché en première étape du rituel « J’ai reçu ma paie ». Voir [Motivation](Motivation).
 
 **Prélèvements sociaux** : CSG et autres contributions sur les gains des placements : 18,6 % en 2026 ; 17,2 % pour l'assurance vie, les CEL ouverts avant 2018 et les PEL d'avant 2018 pendant leurs 12 premières années (les PEL et CEL plus récents sont à 18,6 %).
 

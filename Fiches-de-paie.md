@@ -15,6 +15,16 @@ Voir [Premiers pas](Premiers-pas). Chaque analyse utilise votre propre quota Gem
 2. Dans Pécule, **Importer depuis Drive** et choisissez la fiche. Pécule n'a accès qu'au fichier que vous choisissez.
 3. **Analyser avec l'IA** : Gemini en extrait les montants clés.
 
+## Importer la fiche depuis le rituel « Ma paie »
+
+Vous n'avez pas besoin de passer par cet écran : à l'étape **« Votre paie »** du rituel **« J'ai reçu ma paie »** (voir [Paie et Pilotage](Paie-et-Pilotage#le-rituel-jai-reçu-ma-paie)), la section **Fiche de paie** propose les mêmes boutons (**Importer depuis Drive**, **Choisir sur l'appareil**) et **Saisir à la main**. La lecture par Gemini, la relecture obligatoire, le contrôle croisé des montants et le choix **Remplacer / Ajouter** sont les mêmes : c'est le même module. La fiche enregistrée apparaît dans la liste de cet écran, son **net payé** préremplit le **Montant reçu**, et elle reste liée à la paie. Sans clé Gemini, saisissez ses montants à la main, ou passez l'étape.
+
+La fiche d'un mois est celle de la paie versée le mois **précédant** le mois d'épargne (la fiche d'octobre pour « Épargne de novembre »).
+
+## Rattachement à la paie
+
+Une fiche importée **depuis cet écran** se rattache à la paie déjà déclarée pour le même mois, si elle existe. Si son net payé diffère du montant reçu, Pécule propose **« Ajuster à … »** le montant reçu (avec **Annuler**). Rien n'est modifié sans votre accord.
+
 ## Choisir sur l'appareil
 
 Sans passer par Drive : **« Choisir sur l'appareil »**, puis un PDF ou une image (15 Mo au plus). La fiche est lue sur place, comme pour un partage, et n'est copiée nulle part sur Drive. Il faut seulement la clé Gemini.

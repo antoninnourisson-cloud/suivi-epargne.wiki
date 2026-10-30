@@ -8,7 +8,7 @@ Oui, avec le même compte Google : téléphone et ordinateur partagent le même 
 
 ### Pécule est-elle reliée à ma banque ?
 
-Non. Pécule ne se connecte à aucune banque. Vous reportez vos soldes vous-même, dans **Actualiser les soldes**, et vos virements de paie se cochent dans le Pilotage. C'est volontaire : aucun identifiant bancaire n'est jamais demandé.
+Non. Pécule ne se connecte à aucune banque. Vous reportez vos soldes vous-même, dans **Actualiser les soldes**, et vous déclarez votre paie reçue dans le Pilotage (« J'ai reçu ma paie »), et ses virements s'y cochent. C'est volontaire : aucun identifiant bancaire n'est jamais demandé.
 
 ### Pourquoi Google me demande-t-il l'accès à mon Drive ?
 

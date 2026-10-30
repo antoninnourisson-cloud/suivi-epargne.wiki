@@ -14,8 +14,8 @@ Les notifications passent par le petit serveur de Pécule, qui vérifie une fois
 
 Dans **Types de notifications (tous vos appareils)**, cochez ceux que vous voulez recevoir :
 
-- **Jour de paie : quoi placer, et où** ;
-- **Relance des virements de paie non cochés** (quelques jours après la paie) ;
+- **Jour de paie : paie reçue ? quoi placer, et où** ;
+- **Relance : paie à déclarer ou virements à faire** (trois jours après) ;
 - **Prélèvements des abonnements** ;
 - **Échéances récurrentes à enregistrer** ;
 - **Soldes non actualisés depuis un mois** ;
@@ -23,16 +23,18 @@ Dans **Types de notifications (tous vos appareils)**, cochez ceux que vous voule
 - **Éligibilité au LEP** ;
 - **Impôts : déclaration, dons, paramètres fiscaux, relevés annuels** ;
 - **Capital des parents : intérêts et restitution** ;
-- **Point de paie (bilan de la paie précédente)** ;
+- **Bilan du mois d'épargne écoulé** (le point de paie) ;
 - **Bilan de l'année**.
 
 Ce choix est enregistré avec vos données : il vaut pour tous vos appareils.
 
-## Le rappel du jour de paie et le point de paie
+## Le rappel du jour de paie, la relance et le bilan
 
-Le jour de paie se règle dans le **Pilotage** → **Mes paramètres** → **Rappel le jour de paie** (raccourci : **« Modifier dans le Pilotage »** dans les Paramètres). Ce jour-là, une notification vous dit combien placer et sur quels comptes, recalculé sur vos soldes du moment. Vous pouvez y fixer un montant ; sans montant, c'est la capacité d'épargne calculée qui sert.
+Le jour de paie se règle dans le **Pilotage** → **Mes paramètres** → **Rappel le jour de paie** (raccourci : **« Modifier dans le Pilotage »** dans les Paramètres). Ce jour-là, la notification demande **« Paie reçue ? Environ X à placer »** et vous dit sur quels comptes, recalculé sur vos soldes du moment. Elle ouvre directement le rituel **« J'ai reçu ma paie »** ([Paie et Pilotage](Paie-et-Pilotage#le-rituel-jai-reçu-ma-paie)). Elle ne part que si la paie de ce mois d'épargne n'est pas déjà déclarée dans l'app.
 
-Le **point de paie** (voir [Motivation](Motivation)) est envoyé le même jour, regroupé avec le rappel de paie pour ne pas en recevoir deux.
+Trois jours après, une seule relance : **« Paie pas encore déclarée ? »** si la paie n'est toujours pas déclarée, ou **« N virements à faire »** si elle l'est et que des lignes restent à faire. Un versement supprimé à la main compte à nouveau comme à faire.
+
+Le **point de paie** (« Bilan d'octobre », voir [Motivation](Motivation)) est envoyé le même jour, regroupé avec le rappel de paie pour ne pas en recevoir deux. Il n'est plus envoyé si vous l'avez déjà validé dans l'app, par exemple dans le rituel.
 
 Une notification ouvre directement le bon écran.
 
