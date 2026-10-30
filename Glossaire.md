@@ -40,7 +40,7 @@ Les mots de Pécule et de l'épargne française, en clair. Les chiffres cités s
 
 **Point de paie** : le bilan de la paie précédente, affiché après chaque paie. Voir [Motivation](Motivation).
 
-**Prélèvements sociaux** : CSG et autres contributions sur les gains des placements : 18,6 % en 2026 (17,2 % sur l'assurance vie).
+**Prélèvements sociaux** : CSG et autres contributions sur les gains des placements : 18,6 % en 2026 ; 17,2 % pour l'assurance vie, les CEL ouverts avant 2018 et les PEL d'avant 2018 pendant leurs 12 premières années (les PEL et CEL plus récents sont à 18,6 %).
 
 **Quinzaine** : sur les livrets réglementés, les intérêts se calculent par demi-mois. Un dépôt rapporte à partir du 1er ou du 16 qui suit ; un retrait cesse de rapporter dès le 1er ou le 16 qui précède. Retirer juste avant le 1er ou le 16 évite de perdre des intérêts.
 

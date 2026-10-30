@@ -15,9 +15,13 @@ Voir [Premiers pas](Premiers-pas). Chaque analyse utilise votre propre quota Gem
 2. Dans Pécule, **Importer depuis Drive** et choisissez la fiche. Pécule n'a accès qu'au fichier que vous choisissez.
 3. **Analyser avec l'IA** : Gemini en extrait les montants clés.
 
+## Choisir sur l'appareil
+
+Sans passer par Drive : **« Choisir sur l'appareil »**, puis un PDF ou une image (15 Mo au plus). La fiche est lue sur place, comme pour un partage, et n'est copiée nulle part sur Drive. Il faut seulement la clé Gemini.
+
 ## Partager une fiche vers Pécule
 
-Avec l'app **installée** sur Android (Chrome), une fiche reçue par e-mail ou rangée dans Drive s'importe sans passer par le sélecteur : dans **Fichiers**, appui long sur la fiche, **Partager**, puis **Pécule** ; dans **Drive**, **⋮**, **Envoyer une copie**, puis **Pécule** ; depuis **Gmail**, téléchargez d'abord la pièce jointe, puis partagez-la depuis Fichiers (détails dans la [FAQ](FAQ#partager-une-fiche-depuis-gmail-ou-drive)). L'app s'ouvre (après le verrou, s'il est activé) et demande **« Que voulez-vous importer ? »** : choisissez **Fiche de paie**. La fiche devient l'import en cours de cet écran : **Analyser avec l'IA**, ou **Saisir à la main**, puis relecture comme d'habitude.
+Avec l'app **installée** sur Android (Chrome), une fiche reçue par e-mail ou rangée dans Drive s'importe sans passer par le sélecteur : dans **Fichiers**, appui long sur la fiche, **Partager**, puis **Pécule** ; dans **Drive**, **⋮**, **Envoyer une copie**, puis **Pécule** ; depuis **Gmail**, téléchargez d'abord la pièce jointe, puis partagez-la depuis Fichiers (détails dans la [FAQ](FAQ#partager-une-fiche-depuis-gmail-ou-drive)). L'app s'ouvre (après le verrou, s'il est activé) et demande **« Que voulez-vous importer ? »**, en affichant le nom, la taille et l'heure de réception du fichier ; si vous n'avez rien partagé, **Annulez** : le fichier est effacé sans être lu. Ensuite : choisissez **Fiche de paie**. La fiche devient l'import en cours de cet écran : **Analyser avec l'IA**, ou **Saisir à la main**, puis relecture comme d'habitude.
 
 Ce chemin demande seulement la clé Gemini (pas la clé Picker). Sans clé Gemini, Pécule le dit, propose d'ouvrir **Paramètres**, rubrique **« Clés et services »**, et le fichier reçu est effacé : partagez-le à nouveau une fois la clé ajoutée. PDF et images (PNG, JPEG, WebP) seulement, 15 Mo au plus.
 
@@ -27,14 +31,14 @@ Si Gemini est très sollicité, Pécule réessaie et change de modèle automatiq
 
 ## Relire avant d'enregistrer
 
-La relecture est obligatoire : l'extraction automatique peut se tromper. Vérifiez et corrigez :
+La relecture est obligatoire : l'extraction automatique peut se tromper. Si les montants ne se recoupent pas (net avant impôt moins impôt prélevé différent du net payé à 1 € près, net imposable ou net au-dessus du brut, brut moins charges très loin du net), un encadré **« Ces montants ne se recoupent pas »** vous le dit et marque les champs **« À relire »** ; il ne bloque jamais l'enregistrement. Vérifiez et corrigez :
 
 - **Période** (AAAA-MM) et **Employeur** ;
 - **Brut**, **Charges salariales**, **Net imposable** ;
 - **Net à payer avant impôt**, **Impôt prélevé à la source**, **Net payé** (viré en banque) ;
 - **Mutuelle** (part salarié), **Tickets restaurant**, **Remb. Navigo**.
 
-Puis **Enregistrer**.
+Puis **Enregistrer**. Si une fiche existe déjà pour ce mois, Pécule demande : **« Remplacer la fiche de … »** (l'ancienne est retirée) ou **« Ajouter (deux fiches ce mois-ci) »**, par exemple pour une prime versée à part. La déclaration et le calcul du LEP comptent une fiche par mois, sauf celles que vous avez ajoutées ; sans ajout, seule la plus récente d'un même mois compte.
 
 ## Ce que Pécule en fait
 

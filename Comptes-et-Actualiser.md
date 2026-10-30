@@ -13,7 +13,9 @@ Chaque compte a deux parts :
 
 Le total affiché par la banque est toujours la somme des deux, au centime. Pécule ne compte que votre part dans votre épargne, et ne propose jamais de retirer l'argent de vos parents. Voir [Parents et restitution](Parents-et-restitution).
 
-L'écran **Mes comptes** liste vos comptes avec les deux parts. Touchez un compte pour voir ses mouvements, le modifier ou le supprimer.
+L'écran **Mes comptes** liste vos comptes avec les deux parts. Touchez un compte pour voir ses mouvements (sur deux lignes sur téléphone, **« Voir plus »** après les 20 derniers), le modifier ou le supprimer ; sur téléphone, renommer et supprimer se trouvent dans le menu **⋮** de chaque mouvement.
+
+Dans l'ajout rapide, la puce **« Intérêts »** (et tout dépôt dont le libellé dit « intérêts ») crée un mouvement **hors épargne** : il augmente le solde sans compter dans « Placé ». Si vous avez ajouté des intérêts ainsi avant cette règle, ouvrez le **Journal** et marquez-les **« Pas de l'épargne »**.
 
 ## Actualiser les soldes
 
@@ -23,7 +25,11 @@ L'écran **Actualiser les soldes** sert à reporter ce que vous voyez dans votre
 - **Total banque** : le total affiché par la banque. Votre part est recalculée, celle de vos parents ne change pas ;
 - **Ajuster** : **« + Ajouter »** ou **« − Retirer »** un montant, sur **Ma part** ou sur **Parents**.
 
-Indiquez la **Date du relevé**. La variation s'affiche dès la saisie. **« Tout enregistrer »** n'est actif qu'après une modification.
+Indiquez la **Date du relevé**. La variation s'affiche dès la saisie. **« Tout enregistrer »** n'est actif qu'après une modification ou une confirmation.
+
+Chaque ligne dit depuis quand le solde du compte est vérifié. Si le solde de votre app bancaire n'a pas bougé, touchez **« Inchangé »** : Pécule date simplement le constat, sans créer de mouvement, et le rappel « Solde à vérifier » s'éteint (annulable ensuite, comme le reste). Ailleurs dans l'app (Mes comptes, Rendement), le même geste s'appelle **« Confirmer le solde »**.
+
+Des intérêts de l'année proposés en janvier ou février sont datés du **31 décembre** de leur année. Un montant écrit « 12.500 » est refusé comme ambigu : écrivez 12 500 ou 12,5.
 
 **« Lire un relevé »** (en haut de l'écran, ou sur la fiche d'un compte) : choisissez le PDF ou la capture d'écran du relevé de votre banque, depuis votre appareil. Gemini le lit avec votre clé (voir [Confidentialité et sécurité](Confidentialite-et-securite)), puis Pécule vous propose le compte concerné, le nouveau solde et les opérations à ajouter. Les doublons sont décochés. **Rien n'est enregistré avant « Importer »**, et un message **« Annuler »** reste ensuite affiché. Pour un compte courant ou un placement, seul le solde est repris par défaut. Si le relevé est plus ancien que le compte, son solde n'est repris que si vous le demandez.
 

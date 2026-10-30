@@ -2,7 +2,7 @@ Où sont vos données, comment elles sont protégées contre les pertes, et que 
 
 ## Drive, la source de vérité
 
-Toutes vos données vivent dans **un seul fichier**, `suivi_epargne.json`, sur votre Google Drive. Chaque modification y est enregistrée automatiquement, quelques instants après. L'indicateur en haut de l'écran dit où vous en êtes : **« Sur Drive à 14:32 »**, **Sauvegarde…**, **Hors ligne**, **Conflit** ou **Erreur**.
+Toutes vos données vivent dans **un seul fichier**, `suivi_epargne.json`, sur votre Google Drive. Chaque modification y est enregistrée automatiquement, quelques instants après. L'indicateur en haut de l'écran dit où vous en êtes : **« Sur Drive à 14:32 »**, **Sauvegarde…**, **Hors ligne**, **Conflit** ou **Erreur**. Sur téléphone, l'état est court (**« À jour »**) ; touchez-le (ou, sur ordinateur, l'indicateur du menu) pour voir l'état en clair, la date de la dernière écriture sur votre Drive et les modifications en attente, avec **« Réessayer »** ou **« Se reconnecter »**.
 
 Avant chaque écriture, Pécule vérifie que le fichier n'a pas changé entre-temps. Après l'écriture, il relit l'historique du fichier pour s'assurer qu'aucun autre appareil n'a écrit au même moment. Il n'écrase jamais rien en silence.
 

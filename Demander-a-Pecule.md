@@ -25,7 +25,7 @@ Pour faire ses calculs (sommes, écarts), Gemini peut exécuter du code dans son
 
 ## Ce qui est gardé
 
-**Rien.** La conversation n'est enregistrée ni sur Drive, ni sur l'appareil, ni sur le serveur de Pécule. Elle s'efface quand vous fermez la fenêtre, quand l'app se verrouille et à la déconnexion.
+**Rien.** La conversation n'est enregistrée ni sur Drive, ni sur l'appareil, ni sur le serveur de Pécule. Elle s'efface quand vous fermez la fenêtre et à la déconnexion (le verrouillage la garde en mémoire, derrière le verrou).
 
 ## Limites
 

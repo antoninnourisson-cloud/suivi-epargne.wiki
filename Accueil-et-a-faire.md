@@ -9,6 +9,10 @@ L'**Accueil** répond à deux questions : où en est votre épargne, et que faut
   - **Bloqué** : retraite, épargne salariale.
 - **Placé depuis la paie** : une jauge qui compare ce que vous avez mis de côté depuis votre dernière paie au plan du mois, avec ce qu'il reste à placer et le nombre de jours avant la prochaine paie.
 
+## Routine du mois
+
+À chaque paie, une carte **« Routine d'octobre : n/4 »** (le mois change) enchaîne quatre étapes : la **fiche de paie** du mois, les **virements de la paie** cochés dans le Pilotage, les **soldes actualisés**, puis le **point de paie**. Chaque étape se coche toute seule d'après vos données et mène à l'écran concerné. Une fois tout fait, la carte se replie en une ligne.
+
 ## « À faire »
 
 Une liste courte des actions les plus utiles, les trois plus importantes d'abord (**« Voir tout »** pour le reste). Chaque élément propose une action, et certains un bouton **« Plus tard »** qui le masque une semaine. Exemples :
@@ -32,7 +36,7 @@ Quand c'est possible, le gain est **chiffré en euros** (« environ X € d'int�
 - **Point de paie** et **Bons mois** : voir [Motivation](Motivation).
 - **Épargne de précaution** : combien de mois de dépenses votre épargne disponible couvre, et ce qu'il manque pour atteindre l'objectif (nombre de mois réglable).
 - **Prochaines échéances** (**« Tout voir »** ouvre l'**Agenda** des douze prochains mois) et **Prélèvements des 7 prochains jours**.
-- **Plus de détails** (replié) : taux d'épargne, projection à 6 et 12 mois d'après votre rythme réel, répartition par établissement, évolution de votre épargne, export CSV.
+- **Plus de détails** (replié) : taux d'épargne, projection à 6 et 12 mois d'après votre rythme réel (ce que vous avez versé moins retiré, sans les intérêts ni les variations de valeur), répartition par établissement, évolution de votre épargne, export CSV.
 
 Quand la veille fiscale a trouvé un changement, sa carte apparaît aussi en haut de l'Accueil (voir [Fiscalité](Fiscalite)).
 

@@ -35,6 +35,26 @@ Sur l'écran de verrouillage, touchez **« Code oublié ou biométrie indisponib
 
 Non. Pécule ne partage rien avec personne. La « part des parents » n'est qu'un montant dans votre propre fichier, pour distinguer leur argent du vôtre. Après la restitution, vous pouvez leur transmettre le relevé CSV si vous le souhaitez. Voir [Parents et restitution](Parents-et-restitution).
 
+### Combien de temps avant que le verrou se remette ?
+
+Vous le choisissez dans **Paramètres**, carte du verrou, champ **« Verrouiller »** : Immédiatement, après 1, 5 ou 15 minutes (5 par défaut). Passé ce délai en arrière-plan, un écran de verrou se pose par-dessus ce que vous faisiez, sans l'effacer. À l'ouverture de l'app, le verrou est toujours actif.
+
+### Comment masquer mes montants quand quelqu'un regarde mon écran ?
+
+Le bouton en forme d'œil, en haut de l'écran (ou dans le menu sur ordinateur), active le **mode discret** : tous les montants deviennent « •••• € ». Même réglage dans **Paramètres**, carte **Affichage**. Il est propre à l'appareil et coupé par défaut ; ce n'est pas une protection (pourcentages et courbes restent visibles).
+
+### Où est passé le bouton « Se déconnecter » sur téléphone ?
+
+Dans **Paramètres**, carte **Sécurité et données**. Il a quitté l'en-tête pour éviter les appuis par erreur. L'état de synchronisation (« À jour ») se touche pour voir la dernière écriture sur Drive.
+
+### J'ai deux fiches de paie pour le même mois.
+
+À l'enregistrement, Pécule propose de **remplacer** la fiche existante ou d'**ajouter** la nouvelle (« deux fiches ce mois-ci »). Voir [Fiches de paie](Fiches-de-paie).
+
+### À quoi sert la carte « Appareil » des Paramètres ?
+
+Elle montre si le navigateur protège vos données locales contre un nettoyage automatique (avec **« Demander la protection »**) et garde un **journal des 20 dernières erreurs**, sans donnée personnelle, uniquement sur l'appareil. En cas de bug, **Copier** le journal pour le joindre à un signalement, ou **Effacer**.
+
 ### Pourquoi « Placé » ne compte-t-il pas mes intérêts ?
 
 « Placé » mesure ce que **vous** avez mis de côté : versements moins retraits. Les intérêts et les plus-values augmentent votre épargne nette, mais ce n'est pas de l'argent que vous avez versé. De même, un mouvement marqué **« Pas de l'épargne »** dans le Journal reste dans vos soldes, mais sort de « Placé ».
@@ -54,7 +74,7 @@ Possible avec l'app **installée** sur Android, dans Chrome (« Installer l'appl
 - dans **Drive** : **⋮** à côté du fichier, **Envoyer une copie**, puis **Pécule** (le bouton **Partager** de Drive sert à donner accès à une personne, pas à envoyer le fichier à une app) ;
 - depuis **Gmail** : téléchargez d'abord la pièce jointe, puis partagez-la depuis **Fichiers** (dossier Téléchargements).
 
-Pécule se trouve dans la liste des applications du menu de partage (faites-la défiler), pas dans la rangée des contacts. Pécule demande ce que c'est : **fiche de paie**, **relevé bancaire** ou **avis d'imposition** (ou **Annuler**). Le fichier reste sur votre téléphone le temps de l'import, n'est envoyé à Gemini qu'après votre choix, et il est effacé dès que l'app l'a lu (au plus tard une heure après, s'il n'a jamais été ouvert, et à la déconnexion). Il faut une clé Gemini. Pécule n'apparaît pas dans la liste du partage dans un simple onglet du navigateur, ni sur iPhone, ni sur la plupart des ordinateurs : utilisez alors **Importer depuis Drive** ou **Lire un relevé**.
+Pécule se trouve dans la liste des applications du menu de partage (faites-la défiler), pas dans la rangée des contacts. Pécule affiche le nom, la taille et l'heure de réception du fichier, puis demande ce que c'est : **fiche de paie**, **relevé bancaire** ou **avis d'imposition** (ou **Annuler**, si vous n'avez rien partagé : le fichier est alors effacé sans être lu). Le fichier reste sur votre téléphone le temps de l'import, n'est envoyé à Gemini qu'après votre choix, et il est effacé dès que l'app l'a lu (au plus tard une heure après, s'il n'a jamais été ouvert, et à la déconnexion). Il faut une clé Gemini. Pécule n'apparaît pas dans la liste du partage dans un simple onglet du navigateur, ni sur iPhone, ni sur la plupart des ordinateurs : utilisez alors **Importer depuis Drive** ou **Lire un relevé**.
 
 Pécule n'apparaît pas alors que l'app est installée ? Chrome met à jour l'app installée de lui-même, en général sous un ou deux jours : après une ouverture de l'app, une fois l'app fermée et le téléphone en charge sur Wi-Fi. Pour aller plus vite, désinstallez l'app (appui long sur l'icône, **Désinstaller**), puis réinstallez-la depuis Chrome sur pecule-app.com (**⋮**, **Installer l'application**). Vos données restent sur votre Drive ; il faudra peut-être vous reconnecter, recoller la clé Gemini et refaire le verrou. Voir [Fiches de paie](Fiches-de-paie#partager-une-fiche-vers-pécule).
 
