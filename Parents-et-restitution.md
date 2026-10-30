@@ -19,7 +19,7 @@ Seul l'argent de vos parents est retiré : **votre part ne bouge pas**, et votre
 
 ## Après la restitution
 
-- Un résumé indique la date, le montant rendu par compte, et les intérêts que vos parents vous ont offerts, année par année.
+- Un résumé indique la date, le montant rendu par compte, et les intérêts que vos parents vous ont offerts, année par année. Ces intérêts sont calculés comme partout dans Pécule : avec le taux de chaque période (un changement de taux au 1er février ou au 1er août compte à sa date), et à partir de la date de chaque versement de vos parents.
 - **Exporter le relevé (CSV)** télécharge ce relevé, à garder ou à leur transmettre.
 - **Annuler la restitution** remet leur part sur chaque compte, si vous vous êtes trompé. Juste après l'enregistrement, le message **« Annuler »** fait la même chose.
 
