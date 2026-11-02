@@ -1,4 +1,4 @@
-L'écran **« Et si… »** (dans **Analyses**) compare votre épargne future avec et sans un changement : un achat, une pause, un autre rythme.
+L'onglet **« Et si… »** (**Analyses** › **Et si…**) compare votre épargne future avec et sans un changement : un achat, une pause, un autre rythme.
 
 Seule **votre part** compte : le capital de vos parents n'est jamais utilisé pour financer un scénario.
 
@@ -27,6 +27,6 @@ Ce n'est pas une prévision garantie : c'est un ordre de grandeur pour décider.
 
 ## Voir aussi
 
-- **Rendement** : projection de votre répartition sur 5, 10 ou 20 ans.
+- **Analyses** › **Rendement** : projection de votre répartition sur 5, 10 ou 20 ans.
 - **Accueil** → **Plus de détails** : projection à 6 et 12 mois d'après votre rythme des 90 derniers jours.
 - [Parents et restitution](Parents-et-restitution) : le plan solo.

@@ -1,11 +1,11 @@
-Pécule sait gérer de l'argent que vos parents vous ont confié sur vos propres comptes. L'écran **Part parentale** (dans **Analyses**) le distingue de votre capital.
+Pécule sait gérer de l'argent que vos parents vous ont confié sur vos propres comptes. La **Part parentale** (**Comptes** › **Parents**) le distingue de votre capital.
 
 ## La règle
 
 - **Le capital de vos parents est intouchable.** Il n'est jamais compté dans votre épargne, jamais proposé comme source d'un retrait, et un virement qui l'entamerait est refusé.
 - **Ses intérêts sont pour vous.** Vos parents vous offrent les intérêts produits par leur capital. Ils sont crédités sur vos livrets au 31 décembre, comme le reste. En fin d'année, l'Accueil vous indique combien leur capital a rapporté.
 
-Sur chaque compte, la part des parents se saisit à la création du compte (**Part des parents**) ou dans **Actualiser les soldes** (voir [Comptes et Actualiser](Comptes-et-Actualiser)). L'écran **Part parentale** montre, compte par compte, **Moi** et **Parents**.
+Sur chaque compte, la part des parents se saisit à la création du compte (**Part des parents**) ou dans **Actualiser les soldes** (voir [Comptes et Actualiser](Comptes-et-Actualiser)). L'onglet **Parents** montre, compte par compte, **Moi** et **Parents**.
 
 ## La restitution
 
@@ -25,7 +25,7 @@ Seul l'argent de vos parents est retiré : **votre part ne bouge pas**, et votre
 
 ## Le mode solo
 
-Une fois la restitution enregistrée, plus aucun compte n'a de part parentale : Pécule passe en **mode solo**. Tout continue de fonctionner, simplement sans part des parents. L'écran **Part parentale** reste accessible tant que le relevé existe.
+Une fois la restitution enregistrée, plus aucun compte n'a de part parentale : Pécule passe en **mode solo**. Tout continue de fonctionner, simplement sans part des parents. L'onglet **Parents** reste accessible tant que le relevé existe ; sans part parentale ni relevé, il est masqué.
 
 Pour préparer ce passage, la carte **« Votre plan solo »** apparaît dès qu'une date de restitution est planifiée. Elle montre votre épargne au 31 décembre de chaque année sur quatre ans à partir de la restitution, d'après ce que vous mettez de côté chaque mois (montant modifiable). Après la restitution, les livrets retrouvent de la place sous leurs plafonds, et le plan du jour de paie les remplit en priorité.
 

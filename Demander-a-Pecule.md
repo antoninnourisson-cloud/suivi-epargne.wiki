@@ -3,8 +3,8 @@
 ## Où le trouver
 
 - sur l'**Accueil**, sous votre épargne nette ;
-- sur téléphone, en tête du panneau **Plus** ;
-- sur ordinateur, dans le menu latéral, sous **Ajouter**.
+- sur téléphone, en tête de la feuille **Plus** (dernier bouton de la barre du bas) ;
+- sur ordinateur, dans le menu latéral, sous **Ajouter un mouvement**.
 
 Touchez une suggestion ou écrivez votre question, puis posez une question de suivi : la conversation garde le fil.
 

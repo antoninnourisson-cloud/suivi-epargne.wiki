@@ -17,7 +17,7 @@ Pourquoi cette autorisation ? Voir [Confidentialité et sécurité](Confidential
 
 ## 3. Ajouter vos comptes
 
-Au premier lancement, l'Accueil affiche **« Bienvenue dans Pécule »** et trois étapes. Touchez **« Ajouter mon premier compte »** (ou **Mes comptes** → **Ajouter un compte**) :
+Au premier lancement, l'Accueil affiche **« Bienvenue dans Pécule »** et trois étapes. Touchez **« Ajouter mon premier compte »** (ou **Comptes** → **Ajouter un compte**) :
 
 - **Nom du compte**, **Type de compte** (Livret A, LDDS, LEP, Compte Courant, PEA, PER, Assurance Vie, PEE, Crypto, Immobilier, Autre) et banque ;
 - le solde (**Solde total**, et **Part des parents** si une partie de l'argent appartient à vos parents) ;
@@ -35,6 +35,17 @@ Ouvrez le **Pilotage**, puis **Mes paramètres** :
 - **Rappel le jour de paie** : choisissez le jour (« Le 27 du mois », par exemple).
 
 Pécule calcule alors **« À placer ce mois »**. Détails : [Paie et Pilotage](Paie-et-Pilotage).
+
+## Se repérer dans l'app
+
+Sur téléphone, la barre du bas propose **Accueil**, **Actualiser**, **Comptes**, **Pilotage** et **Plus** ; **Plus** ouvre **Demander à Pécule**, **Analyses**, **Impôts** et **Paramètres**. Sur ordinateur, le menu latéral liste **Ajouter un mouvement**, **Demander à Pécule**, les six écrans, puis **Paramètres** et **Déconnexion**.
+
+Quatre écrans ont des onglets, et chacun rouvre le dernier onglet regardé :
+
+- **Comptes** : Soldes, Mouvements (le Journal, les virements, les récurrents), Parents (la part parentale) ;
+- **Pilotage** : Ce mois, Abonnements, Fiches de paie ;
+- **Analyses** : Évolution (l'ancien Historique), Rendement, Agenda, Et si… ;
+- **Impôts** : Dons et déclaration, Calendrier fiscal (l'ancienne Horloge fiscale).
 
 ## Où trouver les réglages
 

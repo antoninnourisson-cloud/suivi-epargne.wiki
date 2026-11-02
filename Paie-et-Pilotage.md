@@ -1,4 +1,4 @@
-Le **Pilotage** répond à une question : *combien placer ce mois-ci, sur quels comptes, et pourquoi ?* Il a deux onglets : **Pilotage budgétaire** (cette page) et **Horloge fiscale** (voir [Fiscalité](Fiscalite)).
+Le **Pilotage** répond à une question : *combien placer ce mois-ci, sur quels comptes, et pourquoi ?* Il a trois onglets : **Ce mois** (cette page), **Abonnements** et **Fiches de paie** (voir [Fiches de paie](Fiches-de-paie)). L'ancienne Horloge fiscale est dans **Impôts** › **Calendrier fiscal** (voir [Fiscalité](Fiscalite)).
 
 ## Ma paie
 
@@ -41,7 +41,7 @@ Pécule compte l'épargne **par mois d'épargne**, pas par mois de calendrier : 
 
 Le mois d'épargne court du jour où la paie est reçue jusqu'au jour de la paie suivante. Pour un cas particulier, **Changer** (dans le rituel ou dans « Modifier la paie ») choisit un autre mois, paie par paie. La jauge de l'Accueil (« Épargne de novembre »), la routine, les bons mois, « Votre année », l'Agenda et les notifications suivent cette règle.
 
-Restent aux dates réelles : les soldes et relevés mensuels de l'Historique, les intérêts, les dons, la déclaration d'impôts et tout le fiscal, la restitution des parents.
+Restent aux dates réelles : les soldes et relevés mensuels d'**Analyses** › **Évolution**, les intérêts, les dons, la déclaration d'impôts et tout le fiscal, la restitution des parents.
 
 ## D'où vient ce chiffre
 
@@ -66,8 +66,8 @@ Deux modes :
 - **Automatique** : meilleur taux d'abord. Les livrets se remplissent jusqu'à leur plafond, puis le reste va sur vos autres placements.
 - **Personnalisée** : vous choisissez un pourcentage par compte (par exemple 50 % Livret A, 50 % assurance vie), à partir d'une date. Le total doit faire 100 %. Si un compte de la répartition est supprimé, sa part est redistribuée sur les autres.
 
-L'écran **Rendement** montre ce que donnerait votre répartition sur 5, 10 ou 20 ans, comparée à 100 % Livret A ou 100 % assurance vie.
+L'onglet **Rendement** (**Analyses** › **Rendement**) montre ce que donnerait votre répartition sur 5, 10 ou 20 ans, comparée à 100 % Livret A ou 100 % assurance vie.
 
 ## Abonnements
 
-L'écran **Abonnements** liste vos prélèvements (mensuels, annuels…), avec un rappel avant chaque prélèvement. Seuls les mensuels (et hebdomadaires) comptent dans les charges fixes du Pilotage. La **Revue des abonnements** les classe du plus cher au moins cher sur un an, et vous invite tous les six mois à confirmer ceux qui vous servent encore (**« Toujours utile »**). Si vous indiquez un préavis, Pécule affiche la date limite pour résilier.
+L'onglet **Abonnements** (**Pilotage** › **Abonnements**) liste vos prélèvements (mensuels, annuels…), avec un rappel avant chaque prélèvement. Seuls les mensuels (et hebdomadaires) comptent dans les charges fixes du Pilotage. La **Revue des abonnements** les classe du plus cher au moins cher sur un an, et vous invite tous les six mois à confirmer ceux qui vous servent encore (**« Toujours utile »**). Si vous indiquez un préavis, Pécule affiche la date limite pour résilier.

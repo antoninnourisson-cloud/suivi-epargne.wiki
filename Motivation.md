@@ -36,7 +36,7 @@ Avec les notifications, le bilan arrive le jour de la paie suivante, regroupé a
 
 ## « Votre année »
 
-Dans **Historique**, **« Votre année »** raconte votre année d'épargne en quelques pages : ce que vous avez mis de côté, les intérêts, les bons mois, le meilleur mois, les jalons, et un cap pour l'année suivante. L'épargne se compte par mois d'épargne : la paie du 27 décembre compte en janvier de l'année suivante. Les intérêts, les dons et la restitution restent à leur date réelle.
+Dans **Analyses** › **Évolution**, **« Votre année »** raconte votre année d'épargne en quelques pages : ce que vous avez mis de côté, les intérêts, les bons mois, le meilleur mois, les jalons, et un cap pour l'année suivante. L'épargne se compte par mois d'épargne : la paie du 27 décembre compte en janvier de l'année suivante. Les intérêts, les dons et la restitution restent à leur date réelle.
 
 ## Les garde-fous
 

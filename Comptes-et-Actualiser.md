@@ -13,9 +13,9 @@ Chaque compte a deux parts :
 
 Le total affiché par la banque est toujours la somme des deux, au centime. Pécule ne compte que votre part dans votre épargne, et ne propose jamais de retirer l'argent de vos parents. Voir [Parents et restitution](Parents-et-restitution).
 
-L'écran **Mes comptes** liste vos comptes avec les deux parts. Touchez un compte pour voir ses mouvements (sur deux lignes sur téléphone, **« Voir plus »** après les 20 derniers), le modifier ou le supprimer ; sur téléphone, renommer et supprimer se trouvent dans le menu **⋮** de chaque mouvement.
+L'écran **Comptes** (onglet **Soldes**, barre du bas ou menu latéral) liste vos comptes avec les deux parts. Touchez un compte pour voir ses mouvements (sur deux lignes sur téléphone, **« Voir plus »** après les 20 derniers), le modifier ou le supprimer ; sur téléphone, renommer et supprimer se trouvent dans le menu **⋮** de chaque mouvement.
 
-Dans l'ajout rapide, la puce **« Intérêts »** (et tout dépôt dont le libellé dit « intérêts ») crée un mouvement **hors épargne** : il augmente le solde sans compter dans « Placé ». Si vous avez ajouté des intérêts ainsi avant cette règle, ouvrez le **Journal** et marquez-les **« Pas de l'épargne »**.
+Dans l'ajout rapide, la puce **« Intérêts »** (et tout dépôt dont le libellé dit « intérêts ») crée un mouvement **hors épargne** : il augmente le solde sans compter dans « Placé ». Si vous avez ajouté des intérêts ainsi avant cette règle, ouvrez le **Journal** (**Comptes** › **Mouvements**) et marquez-les **« Pas de l'épargne »**.
 
 ## Actualiser les soldes
 
@@ -39,12 +39,9 @@ Pour un PEA, une assurance vie ou de la crypto, renseignez aussi les **Versement
 
 ## Virements
 
-L'écran **Virements** a deux onglets :
+Il n'y a plus d'écran Virements : le virement se fait dans le bouton **« Mouvement »** (en bas à droite, ou **« Ajouter un mouvement »** dans le menu latéral), en choisissant **Virement** à côté de **Dépôt** et **Retrait**. Choisissez le compte **Depuis** et le compte **Vers** : un virement qui entamerait la part de vos parents est refusé, et un message **« Annuler »** le défait. Dans **Comptes** › **Mouvements**, **« Faire un virement »** ouvre la même feuille, déjà sur Virement.
 
-- **Virement** : de **Depuis** vers **Vers**, entre deux de vos comptes. Un virement qui entamerait la part de vos parents est refusé ;
-- **Récurrents** : des échéances qui reviennent chaque mois (versement ou retrait, jour du mois). À l'échéance, l'Accueil vous propose de l'enregistrer : rien n'est ajouté sans votre accord.
-
-Pour ajouter ou retirer de l'argent sur un seul compte, le bouton **« Dépôt ou retrait »** ouvre le même formulaire que le bouton **« Ajouter »** de l'Accueil.
+Au même endroit, le panneau **Récurrents** garde les échéances qui reviennent chaque mois (versement ou retrait, jour du mois). À l'échéance, l'Accueil vous propose de l'enregistrer : rien n'est ajouté sans votre accord.
 
 ## Taux des livrets
 
@@ -52,7 +49,7 @@ Quand un taux change, saisissez le **Nouveau taux** et sa date d'effet (**À par
 
 ## Journal
 
-L'écran **Journal** (« Journal des modifications ») montre tout ce qui a changé : versements et retraits, part des parents, variations de valeur, taux, restitution. Vous pouvez l'afficher compte par compte. Pour retrouver un mouvement précis, utilisez la recherche de **Mes comptes** (libellé, montant, « 09/2026 »…).
+Le **Journal** (« Journal des modifications », dans **Comptes** › **Mouvements**) montre tout ce qui a changé : versements et retraits, part des parents, variations de valeur, taux, restitution. Vous pouvez l'afficher compte par compte. Pour retrouver un mouvement précis, utilisez la recherche de **Comptes** (libellé, montant, « 09/2026 »…).
 
 - **« Pas de l'épargne »** : pour un mouvement qui n'en était pas (correction, intérêts, argent en transit). Il reste dans vos soldes mais sort de « Placé » et des bilans. **« Compter comme épargne »** fait l'inverse.
 - **« Repartir de zéro pour le suivi de l'épargne »** : seuls les mouvements à partir d'une date comptent dans « Placé depuis la paie », le taux d'épargne et les bilans. Vos soldes et leur historique ne changent pas, rien n'est effacé.
@@ -62,12 +59,12 @@ L'écran **Journal** (« Journal des modifications ») montre tout ce qui a chan
 
 Quand vous supprimez un mouvement, un compte ou une charge, un message **« Annuler »** reste affiché 10 secondes (plus longtemps si la souris ou le focus est dessus). Il remet tout exactement comme avant, soldes compris.
 
-Un changement de taux peut aussi être annulé depuis le Journal. Les mouvements de restitution s'annulent uniquement depuis l'écran **Part parentale**.
+Un changement de taux peut aussi être annulé depuis le Journal. Les mouvements de restitution s'annulent uniquement depuis **Comptes** › **Parents** (la Part parentale).
 
 ## Historique
 
-L'écran **Historique** enregistre automatiquement un point chaque mois : votre patrimoine (votre part, le capital de vos parents, le total) et vos charges fixes, mois par mois. C'est aussi là que se trouvent le **bilan annuel** et **« Votre année »** (voir [Motivation](Motivation)).
+L'onglet **Évolution** (**Analyses** › **Évolution**, l'ancien Historique) enregistre automatiquement un point chaque mois : votre patrimoine (votre part, le capital de vos parents, le total) et vos charges fixes, mois par mois. C'est aussi là que se trouvent le **bilan annuel** et **« Votre année »** (voir [Motivation](Motivation)).
 
 ### Clôture de l'année
 
-En janvier et février, l'Historique (et l'Accueil, en tête de « À faire ») vous propose la **Clôture de l'année** : une liste dans l'ordre au lieu de rappels épars. Soldes au 31 décembre, intérêts crédités, relevés des placements, restitution des parents, « Votre année », déclaration de revenus, paramètres fiscaux de la nouvelle année, archive JSON et CSV. **« Clôturer »** arrête ensuite les rappels.
+En janvier et février, **Analyses** › **Évolution** (et l'Accueil, en tête de « À faire ») vous propose la **Clôture de l'année** : une liste dans l'ordre au lieu de rappels épars. Soldes au 31 décembre, intérêts crédités, relevés des placements, restitution des parents, « Votre année », déclaration de revenus, paramètres fiscaux de la nouvelle année, archive JSON et CSV. **« Clôturer »** arrête ensuite les rappels.

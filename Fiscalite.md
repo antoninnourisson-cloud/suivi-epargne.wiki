@@ -8,14 +8,14 @@ Le barème et les autres paramètres sont dans **Paramètres**, thème fiscalit�
 
 ## Vos placements
 
-L'écran **Rendement** montre :
+L'onglet **Rendement** (**Analyses** › **Rendement**) montre :
 
 - les **intérêts réellement acquis** depuis le 1er janvier (règle des quinzaines pour les livrets), les intérêts **attendus au 31 décembre**, et la part produite par le capital de vos parents (qui vous revient) ;
 - le **manque à gagner** de l'argent qui dort sur un compte courant ;
 - la **performance de vos placements** (PEA, assurance vie, compte-titres, crypto…) : gain et rendement annuel qui tient compte des dates de vos versements, avec, juste en dessous, ce qu'aurait rapporté le **Livret A sur la même période**, pour savoir si le risque a payé. Le rendement **après inflation** est aussi affiché ;
 - les **plus-values latentes** (valeur moins versements cumulés) et le **net si retiré maintenant** : ce qui vous resterait après impôt (prélèvement forfaitaire unique, prélèvements sociaux, exonérations du PEA et de l'assurance vie après quelques années). Tant que vous ne retirez rien, il n'y a rien à déclarer.
 
-L'onglet **Horloge fiscale** du Pilotage compte, pour chaque assurance vie, PEA ou PEE, le temps restant avant que l'impôt d'un retrait baisse ou disparaisse.
+L'**Horloge fiscale**, dans **Impôts** › **Calendrier fiscal**, compte, pour chaque assurance vie, PEA ou PEE, le temps restant avant que l'impôt d'un retrait baisse ou disparaisse.
 
 ## Le LEP et l'avis d'imposition
 
@@ -30,7 +30,7 @@ Il faut une clé Gemini (voir [Premiers pas](Premiers-pas)). L'avis contient des
 
 ## Dons et déclaration
 
-L'écran **Dons et impôts** :
+L'écran **Impôts**, onglet **Dons et déclaration** :
 
 - notez vos dons au fil de l'année (date, association, montant). Réduction de **66 %**, ou de **75 %** pour l'aide aux personnes en difficulté (repas, soins, logement), dans la limite d'un plafond ;
 - **Joindre le reçu depuis Drive** pour chaque don, et repérer les reçus manquants ;

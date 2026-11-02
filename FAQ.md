@@ -43,9 +43,13 @@ Vous le choisissez dans **Paramètres**, carte du verrou, champ **« Verrouiller
 
 Le bouton en forme d'œil, en haut de l'écran (ou dans le menu sur ordinateur), active le **mode discret** : tous les montants deviennent « •••• € ». Même réglage dans **Paramètres**, carte **Affichage**. Il est propre à l'appareil et coupé par défaut ; ce n'est pas une protection (pourcentages et courbes restent visibles).
 
+### Où sont passés le Journal, les Virements, l'Historique ou la Part parentale ?
+
+Ils ont été rangés en onglets. **Comptes** : Mouvements (Journal, virements, récurrents) et Parents (Part parentale). **Pilotage** : Abonnements et Fiches de paie. **Analyses** : Évolution (l'ancien Historique), Rendement, Agenda et Et si…. **Impôts** : Dons et déclaration, Calendrier fiscal (l'ancienne Horloge fiscale). Le virement entre deux comptes se fait dans le bouton **« Mouvement »**. Les anciens liens et notifications ouvrent toujours le bon onglet.
+
 ### Où est passé le bouton « Se déconnecter » sur téléphone ?
 
-Dans **Paramètres**, carte **Sécurité et données**. Il a quitté l'en-tête pour éviter les appuis par erreur. L'état de synchronisation (« À jour ») se touche pour voir la dernière écriture sur Drive.
+Dans **Paramètres** (feuille **Plus**), carte **Sécurité et données**. Il a quitté l'en-tête pour éviter les appuis par erreur. L'état de synchronisation (« À jour ») se touche pour voir la dernière écriture sur Drive.
 
 ### J'ai deux fiches de paie pour le même mois.
 

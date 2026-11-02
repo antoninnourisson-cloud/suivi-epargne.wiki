@@ -35,14 +35,14 @@ Quand c'est possible, le gain est **chiffré en euros** (« environ X € d'int�
 
 - **Point de paie** et **Bons mois** : voir [Motivation](Motivation). Le point de paie se valide dans le rituel ; la carte de l'Accueil n'apparaît que s'il n'y a pas été vu.
 - **Épargne de précaution** : combien de mois de dépenses votre épargne disponible couvre, et ce qu'il manque pour atteindre l'objectif (nombre de mois réglable).
-- **Prochaines échéances** (**« Tout voir »** ouvre l'**Agenda** des douze prochains mois) et **Prélèvements des 7 prochains jours**.
+- **Prochaines échéances** (**« Tout voir »** ouvre l'**Agenda** des douze prochains mois, dans **Analyses** › **Agenda**) et **Prélèvements des 7 prochains jours**.
 - **Plus de détails** (replié) : taux d'épargne, projection à 6 et 12 mois d'après votre rythme réel (ce que vous avez versé moins retiré, sans les intérêts ni les variations de valeur), répartition par établissement, évolution de votre épargne, export CSV.
 
 Quand la veille fiscale a trouvé un changement, sa carte apparaît aussi en haut de l'Accueil (voir [Fiscalité](Fiscalite)).
 
 ## Ajouter vite un mouvement
 
-Le bouton **« Ajouter »** (en bas à droite) ouvre **« Ajouter un mouvement »** : **Dépôt** ou **Retrait**, compte, montant, date et libellé facultatif. Sur l'app installée (Android notamment), un appui long sur l'icône propose aussi des raccourcis : ajouter un mouvement, actualiser les soldes, **« J'ai reçu ma paie »**.
+Le bouton **« Mouvement »** (en bas à droite ; **« Ajouter un mouvement »** dans le menu latéral sur ordinateur) ouvre la feuille **« Ajouter un mouvement »** : **Dépôt**, **Retrait** ou **Virement** entre deux de vos comptes, puis compte, montant, date et libellé facultatif. Sur l'app installée (Android notamment), un appui long sur l'icône propose aussi des raccourcis : ajouter un mouvement, actualiser les soldes, **« J'ai reçu ma paie »**.
 
 L'icône de l'app installée peut afficher une pastille avec le nombre de choses à faire : 1 si la paie attendue n'est pas déclarée, sinon le nombre de virements restants.
 

@@ -1,4 +1,4 @@
-L'écran **Fiches de paie** (dans **Budget**) garde vos fiches et en tire les chiffres exacts de votre salaire.
+L'écran **Fiches de paie** (dans **Pilotage** › **Fiches de paie**) garde vos fiches et en tire les chiffres exacts de votre salaire.
 
 ## Avant de commencer
 
