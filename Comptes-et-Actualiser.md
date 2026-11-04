@@ -43,6 +43,16 @@ Il n'y a plus d'écran Virements : le virement se fait dans le bouton **« Mouve
 
 Au même endroit, le panneau **Récurrents** garde les échéances qui reviennent chaque mois (versement ou retrait, jour du mois). À l'échéance, l'Accueil vous propose de l'enregistrer : rien n'est ajouté sans votre accord.
 
+## J'ai besoin d'argent : où le prendre ?
+
+Sous **Dépôt**, **Retrait** et **Virement**, le bouton **« Mouvement »** a un lien **« J'ai besoin d'argent : où le prendre ? »** (le même lien est dans **Comptes** › **Mouvements**, près de **« Faire un virement »**). Indiquez le montant et le jour où il vous le faut (aujourd'hui par défaut) :
+
+- Pécule propose où le prendre **en coûtant le moins** : vos livrets d'abord, du plus petit taux au plus grand, le **LEP en dernier** ; ensuite seulement l'**assurance vie**, puis le **PEA** de plus de 5 ans. Jamais le PER, le PEE, le PEL, un compte à terme ou l'immobilier, ni un PEA de moins de 5 ans (un retrait le fermerait). **La part de vos parents n'est jamais touchée.** À coût égal, un seul compte plutôt que plusieurs.
+- Chaque ligne dit ce qu'elle coûte en euros, par exemple « Prendre 800 € sur le Livret A : environ 2 € d'intérêts perdus d'ici la fin de l'année », avec l'impôt pour une assurance vie ou un PEA. Comptes et montants se corrigent.
+- Si le retrait fait passer votre **épargne de précaution** sous son objectif, Pécule le dit (« Votre épargne de précaution passera à 4 200 €, sous son objectif de 6 000 € ») ; si votre épargne ne suffit pas, il dit combien il manque.
+- **Pour aujourd'hui** : **« Enregistrer »** vire chaque montant sur votre compte courant (celui de la paie), en une fois, avec un seul **« Annuler »**. Sans compte courant, ce sont de simples retraits.
+- **Pour plus tard** : **« Prévoir le retrait »**. Pour un livret, Pécule choisit le meilleur jour, le 1er ou le 16 qui précède votre besoin (retiré ce jour-là, l'argent garde les intérêts de la quinzaine précédente). Ce jour-là, une tâche apparaît dans **« À faire »** sur l'Accueil : **« Enregistrer »** fait les virements, **« Supprimer »** l'efface.
+
 ## Taux des livrets
 
 Quand un taux change, saisissez le **Nouveau taux** et sa date d'effet (**À partir du**). Il s'applique d'un coup à tous les livrets du même type. Les intérêts sont calculés avec l'ancien taux avant cette date et le nouveau après.
