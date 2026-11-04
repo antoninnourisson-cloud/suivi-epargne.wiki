@@ -4,7 +4,11 @@ Les mots de Pécule et de l'épargne française, en clair. Les chiffres cités s
 
 **Bon mois** : une paie sur laquelle vous avez mis de côté au moins 500 € (seuil réglable). Voir [Motivation](Motivation).
 
-**Capacité d'épargne** : ce qui reste de votre paie après charges fixes, abonnements, argent plaisir et épargne projets. C'est la base du montant à placer ; pour une paie reçue, le montant conseillé se corrige dans le rituel (« À placer sur cette paie »).
+**Capacité d'épargne** : ce qui reste de votre paie habituelle après les virements fixes (charges, abonnements), l'épargne projets et le solde de départ du mois. Pécule l'appelle maintenant **épargne visée** ; elle apparaît dans « Comment c'est calculé ». Pour une paie reçue, les montants se corrigent ligne par ligne dans le rituel.
+
+**Solde de départ du mois** : le solde que vous voulez sur le compte courant juste après la paie (ancien « Budget argent plaisir »). Ce qui dépasse va à l'épargne ; si la paie ne suffit pas, il baisse d'abord, sans passer sous ses 2/3. Voir [Paie et Pilotage](Paie-et-Pilotage).
+
+**Argent plaisir** : ce qui reste sur le compte courant une fois les virements fixes, l'épargne et l'épargne projets faits. Il n'y a rien à virer.
 
 **Décote** : réduction d'impôt pour les foyers dont l'impôt est faible.
 

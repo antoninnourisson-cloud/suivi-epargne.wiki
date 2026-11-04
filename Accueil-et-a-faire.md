@@ -7,7 +7,7 @@ L'**Accueil** répond à deux questions : où en est votre épargne, et que faut
   - **Disponible tout de suite** : livrets et comptes courants.
   - **Disponible avec impôt** : assurance vie et PEA récents. Vous pouvez retirer, mais vous paieriez de l'impôt en plus. La date à partir de laquelle ce surcoût disparaît est indiquée.
   - **Bloqué** : retraite, épargne salariale.
-- **Épargne de novembre** (le mois change) : une jauge qui compare ce que vous avez mis de côté depuis la paie reçue au plan du mois, avec ce qu'il reste à placer et le nombre de jours avant la prochaine paie. Si la paie attendue est passée sans avoir été déclarée, la carte propose **« J'ai reçu ma paie »**. L'historique des taux d'épargne suit aussi les mois d'épargne.
+- **Épargne de novembre** (le mois change) : une jauge qui compare ce que vous avez mis de côté depuis la paie reçue à l'épargne prévue par le plan du mois (vérifiée avec ce qui reste sur le compte courant), avec ce qu'il reste à placer et le nombre de jours avant la prochaine paie. Si la paie attendue est passée sans avoir été déclarée, la carte propose **« J'ai reçu ma paie »**. L'historique des taux d'épargne suit aussi les mois d'épargne.
 
 ## Routine du mois
 
@@ -34,7 +34,7 @@ Quand c'est possible, le gain est **chiffré en euros** (« environ X € d'int�
 ## Les autres cartes
 
 - **Point de paie** et **Bons mois** : voir [Motivation](Motivation). Le point de paie se valide dans le rituel ; la carte de l'Accueil n'apparaît que s'il n'y a pas été vu.
-- **Épargne de précaution** : combien de mois de dépenses votre épargne disponible couvre, et ce qu'il manque pour atteindre l'objectif (nombre de mois réglable).
+- **Épargne de précaution** : combien de mois de dépenses vos livrets et comptes courants couvrent, et ce qu'il manque pour atteindre l'objectif (nombre de mois réglable). Une ligne donne aussi la **durée de survie** (ex-Pilotage, même chiffre) : sans revenu, en ne payant que vos charges fixes, combien de temps votre épargne disponible, placements compris, tiendrait. Sa base est écrite sur la ligne, car ce n'est pas celle de la jauge.
 - **Prochaines échéances** (**« Tout voir »** ouvre l'**Agenda** des douze prochains mois, dans **Analyses** › **Agenda**) et **Prélèvements des 7 prochains jours**.
 - **Plus de détails** (replié) : taux d'épargne, projection à 6 et 12 mois d'après votre rythme réel (ce que vous avez versé moins retiré, sans les intérêts ni les variations de valeur), répartition par établissement, évolution de votre épargne, export CSV.
 
@@ -44,7 +44,7 @@ Quand la veille fiscale a trouvé un changement, sa carte apparaît aussi en hau
 
 Le bouton **« Mouvement »** (en bas à droite ; **« Ajouter un mouvement »** dans le menu latéral sur ordinateur) ouvre la feuille **« Ajouter un mouvement »** : **Dépôt**, **Retrait** ou **Virement** entre deux de vos comptes, puis compte, montant, date et libellé facultatif. Sur l'app installée (Android notamment), un appui long sur l'icône propose aussi des raccourcis : ajouter un mouvement, actualiser les soldes, **« J'ai reçu ma paie »**.
 
-L'icône de l'app installée peut afficher une pastille avec le nombre de choses à faire : 1 si la paie attendue n'est pas déclarée, sinon le nombre de virements restants.
+L'icône de l'app installée peut afficher une pastille avec le nombre de choses à faire : 1 si la paie attendue n'est pas déclarée (seulement s'il y aurait un virement à faire ou de l'épargne à placer), sinon le nombre de virements restants. L'argent plaisir, qui reste sur le compte courant, n'est jamais compté, ni dans la pastille, ni dans la routine, ni dans les relances.
 
 ## Quoi de neuf
 

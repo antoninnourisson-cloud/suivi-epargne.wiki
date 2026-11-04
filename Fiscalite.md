@@ -2,7 +2,7 @@ Pécule estime l'impôt qui vous concerne au quotidien : sur votre salaire, sur 
 
 ## L'impôt sur le revenu
 
-Dans **Pilotage** → **Mes paramètres** → **Revenus et salaire**, Pécule calcule l'impôt prélevé à la source d'après le barème progressif, la décote et l'abattement de 10 %. Vous pouvez aussi **forcer le taux** affiché par impots.gouv. C'est cet impôt qui permet d'estimer votre « super net » (voir [Paie et Pilotage](Paie-et-Pilotage)).
+Dans **Pilotage** → **Réglages de la paie** → **Paie habituelle**, Pécule calcule l'impôt prélevé à la source d'après le barème progressif, la décote et l'abattement de 10 %. Vous pouvez aussi **forcer le taux** affiché par impots.gouv. C'est cet impôt qui permet d'estimer votre « super net » (voir [Paie et Pilotage](Paie-et-Pilotage)).
 
 Le barème et les autres paramètres sont dans **Paramètres**, thème fiscalité : charges sociales, plafonds des livrets, barème de l'impôt sur le revenu (les barèmes précédents sont conservés). En janvier, l'Accueil vous signale le nouveau barème.
 

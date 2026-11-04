@@ -25,7 +25,7 @@ Son code est public, sous licence libre AGPL v3.
 
 **Utiliser**
 - [Accueil et « À faire »](Accueil-et-a-faire)
-- [Paie et Pilotage](Paie-et-Pilotage) : combien placer ce mois, et où.
+- [Paie et Pilotage](Paie-et-Pilotage) : j'ai reçu ma paie, je fais quoi ?
 - [Comptes et Actualiser](Comptes-et-Actualiser) : soldes, virements, journal, annulation.
 - [Parents et restitution](Parents-et-restitution)
 - [Motivation](Motivation) : bons mois, série, jalons, point de paie.

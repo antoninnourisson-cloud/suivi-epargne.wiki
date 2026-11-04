@@ -1,11 +1,64 @@
-Le **Pilotage** répond à une question : *combien placer ce mois-ci, sur quels comptes, et pourquoi ?* Il a trois onglets : **Ce mois** (cette page), **Abonnements** et **Fiches de paie** (voir [Fiches de paie](Fiches-de-paie)). L'ancienne Horloge fiscale est dans **Impôts** › **Calendrier fiscal** (voir [Fiscalité](Fiscalite)).
+Le **Pilotage** répond à une question : *j'ai reçu ma paie, je fais quoi ?* Il a trois onglets : **Ce mois** (cette page), **Abonnements** et **Fiches de paie** (voir [Fiches de paie](Fiches-de-paie)). L'ancienne Horloge fiscale est dans **Impôts** › **Calendrier fiscal** (voir [Fiscalité](Fiscalite)).
+
+**Ce mois** tient en deux cartes : **« Ma paie »** (le plan et le suivi) et **« Réglages de la paie »** (tous les réglages, au même endroit).
+
+## Les règles, en bref
+
+Pécule répartit **toute la paie reçue**, plus ce qui reste sur votre compte courant, dans cet ordre de priorité :
+
+1. **Les virements fixes** (charges, compte commun, abonnements) : ils ne sont **jamais réduits**.
+2. **L'épargne**, compte par compte.
+3. **L'épargne projets**.
+4. **L'argent plaisir** : il **prend ce qui reste**. C'est l'argent qui reste sur le compte courant, il n'y a rien à virer.
+
+Le compte courant démarre le mois à votre **« Solde de départ du mois »** (c'est l'ancien « Budget argent plaisir », avec le même montant). Ce qui dépasse ce solde va à l'épargne.
+
+Quand l'argent manque, Pécule coupe dans cet ordre :
+
+1. d'abord l'**argent plaisir**, mais jamais sous les **2/3 du solde de départ du mois** (400 € au départ : pas moins de 267 €) ;
+2. puis l'**épargne projets** ;
+3. puis l'**épargne**.
+
+Les virements fixes ne bougent jamais, et une **prime** est placée en entier. Cette règle des 2/3 n'est pas un réglage : elle est la même pour tout le monde, et rappelée dans **« Comment c'est calculé »**.
+
+### Un exemple en euros
+
+Réglages : paie habituelle 2 000 €, virements fixes 1 050 € (loyer, compte commun, électricité, téléphone, abonnements par carte), épargne projets 100 €, solde de départ du mois 400 €. L'épargne visée : 2 000 − 1 050 − 100 − 400 = **450 €**.
+
+| Situation | Virements fixes | Épargne | Épargne projets | Plaisir (reste sur le compte courant) |
+|---|---|---|---|---|
+| Mois normal, rien ne restait sur le compte courant | 1 050 € | 450 € | 100 € | 400 € |
+| Il restait 30 € du mois dernier | 1 050 € | 480 € | 100 € | 400 € |
+| Il restait 550 € du mois dernier | 1 050 € | 1 000 € | 100 € | 400 € |
+| Paie de 1 850 € (150 € de moins), 30 € restaient | 1 050 € | 450 € | 100 € | 280 € |
+| Paie de 1 700 € (300 € de moins), 30 € restaient | 1 050 € | 413 € | 0 € | 267 € |
+| Prime de 500 € (paie de 2 500 €), 30 € restaient | 1 050 € | 980 € | 100 € | 400 € |
+
+Comment lire ces lignes :
+
+- **Il restait 30 €** : ils rejoignent l'épargne, et le compte courant redémarre à 400 €. La paie complète donc le compte de 370 €.
+- **Il restait 550 €** : c'est plus que vos 400 € de départ, l'excédent part en épargne (450 € + 550 € = 1 000 €).
+- **Paie plus basse de 150 €** : le plaisir baisse d'abord (280 € au lieu de 400 €), l'épargne et les projets sont tenus.
+- **Paie plus basse de 300 €** : le plaisir descend à son minimum (267 €), les 100 € de projets sont coupés, puis 37 € d'épargne. Les comptes sont bons : 1 050 + 413 + 0 + 267 = 1 730 €, soit 1 700 € de paie plus 30 € déjà sur le compte.
+- **Prime** : elle s'ajoute à l'épargne en entier (450 + 500 + 30 = 980 €).
+
+Si la paie ne couvre même pas les virements fixes, Pécule le dit (« il manque… ») : l'épargne, les projets et le plaisir sont alors à zéro ce mois-ci.
 
 ## Ma paie
 
-En tête du Pilotage budgétaire, la carte **« Ma paie »** suit votre paie du mois.
+La carte **« Ma paie »** a trois états.
 
-- **Avant que la paie soit arrivée** : elle affiche la paie attendue (vers le jour de paie que vous avez réglé), une estimation du montant, ce qu'il y a à placer, et le bouton **« J'ai reçu ma paie »**. Une phrase résume le calcul, qui se refait dès que vous changez votre salaire, vos charges ou vos budgets.
-- **Une fois la paie déclarée** : « Paie reçue le 27 octobre : 2 512 € · Épargne de novembre », ce qu'il y a à placer sur cette paie, le compteur de virements faits (« 3/5 faits »), **« Modifier la paie »** et **« Autre paie ou prime »**.
+- **Avant la paie** : « Paie attendue vers le 27 novembre · environ 2 000 € » (sans jour de paie réglé : « Paie pas encore déclarée »), la **barre** du plan habituel, **« Comment c'est calculé »** et le bouton **« J'ai reçu ma paie »**. Rien à cocher avant d'avoir déclaré la paie.
+- **Paie déclarée, des lignes à faire** : « Paie reçue le 27 octobre : 2 000 € + 30 € déjà sur le compte · Épargne de novembre » (ou « découvert de 50 € avant la paie »), la barre de cette paie, le compteur « 3/7 faits », puis la liste **« À faire »** : les lignes restantes, dans l'ordre des virements, avec leur case et leur montant modifiable. La ligne Plaisir n'est jamais une case ni comptée dans le compteur : c'est ce qui reste sur le compte courant. Deux boutons : **« Modifier la paie »** et **« Autre argent reçu »**.
+- **Tout est fait** : « Tout est fait · 480 € placés · le compte courant démarre à 400 € », la barre, et **« Voir le détail »** (montant réel, compte et date de chaque ligne).
+
+### La barre en quatre parts
+
+Une barre montre où va l'argent : **virements fixes**, **épargne**, **épargne projets** et **plaisir**. Elle sert avant la paie (le plan habituel), pendant le rituel (la paie reçue) et après (ce qui est fait). Chaque montant est aussi écrit en toutes lettres dessous. Quand une part a été coupée, Pécule le dit en une phrase.
+
+### « Comment c'est calculé »
+
+C'est le seul texte d'explication du Pilotage (il remplace l'ancien « D'où vient ce chiffre »). Il déroule le calcul en euros : paie habituelle, moins les virements fixes, moins l'épargne projets, moins le solde de départ du mois, égale l'épargne visée. Pour une paie déclarée, il ajoute ce qui la fait bouger (ce qui restait du mois dernier, la prime, l'écart de paie), puis rappelle la règle des coupes et des 2/3.
 
 ## Le rituel « J'ai reçu ma paie »
 
@@ -17,9 +70,10 @@ Touchez **« J'ai reçu ma paie »** (ou la notification du jour de paie, ou le 
    - **Reçue le** : aujourd'hui par défaut ; changez-le si vous déclarez la paie en retard.
    - **Dont prime ou exceptionnel** (facultatif) : la prime est placée en entier.
    - **Épargne de novembre** : le mois d'épargne de cette paie (voir plus bas), avec **Changer**.
+   - **Compte courant** : **« Solde maintenant, paie comprise »**, c'est-à-dire le chiffre que votre application bancaire affiche en ce moment. Pécule le préremplit d'après le dernier solde qu'il connaît, avec la date et l'âge de ce solde ; dessous, une phrase dit ce qu'il en déduit (« Il restait 30 € du mois dernier » ou « Découvert de 50 € avant la paie »). Si ce solde date de plus de quinze jours, le champ reste vide : regardez votre banque. **« Je ne sais pas »** vide le champ : Pécule suppose alors que le compte courant était vide avant la paie.
    - **Fiche de paie** : vous pouvez l'importer sur place (voir [Fiches de paie](Fiches-de-paie#importer-la-fiche-depuis-le-rituel-ma-paie)), ou passer cette étape.
-3. **La répartition conseillée** pour ce montant : d'abord les virements de la paie (charges fixes, abonnements, épargne projets, argent plaisir), puis l'épargne compte par compte, avec la raison de chaque compte. Le conseil est le montant reçu, hors prime, moins les dépenses prévues (jamais négatif), plus la prime en entier. Vous pouvez corriger le **montant à placer** (**« À placer sur cette paie »**), le montant de chaque ligne, le compte, ajouter **« Autre compte »**, et choisir la date des virements (**« Virements faits le »**). Si la paie est plus basse que prévu, c'est l'épargne qui baisse, et Pécule le dit en une phrase ; si les virements dépassent la paie, il indique ce qu'il manque.
-4. **Enregistrer** : **« Tout est fait comme conseillé »** coche toutes les lignes avec les montants affichés (si vous avez corrigé une ligne, votre correction compte), ou **« Enregistrer »** n'enregistre que les lignes cochées ; le reste reste à faire. Les versements sur vos comptes d'épargne sont créés d'un coup, à la date des virements, et le message de confirmation propose **un seul « Annuler »** pour tout défaire.
+3. **« Que faire de votre paie »** : en tête, « 2 000 € de paie + 30 € déjà sur le compte = 2 030 € à répartir », la barre, puis une phrase si le plan a été coupé ou s'il y a un surplus. Les lignes sont groupées dans l'ordre des virements, avec un sous-total : **virements fixes** (une ligne par charge, puis les abonnements), **épargne** (une ligne par compte, avec la raison de chaque compte, et **« + Autre compte »**), **épargne projets**, puis **plaisir** (sans case, calculé en direct). Si le plaisir passe sous le minimum, Pécule l'écrit (« En dessous de votre minimum… ») sans vous bloquer. Vous corrigez directement les montants, et la barre suit ; **« Rétablir les montants conseillés »** remet ceux de Pécule. Choisissez la date des virements (**« Virements faits le »**).
+4. **Enregistrer** : **« Tout est fait comme conseillé »** coche toutes les lignes avec les montants affichés (si vous avez corrigé une ligne, votre correction compte) et note ce qui reste vraiment sur le compte courant, ou **« Enregistrer »** n'enregistre que les lignes cochées ; le reste reste à faire. Les versements sur vos comptes d'épargne sont créés d'un coup, à la date des virements, et le message de confirmation propose **un seul « Annuler »** pour tout défaire, solde noté compris.
 
 Sans clé Gemini ou sans fiche de paie, le rituel fonctionne quand même. Si une ligne d'épargne était déjà enregistrée ailleurs, **« Déjà enregistré ? »** la coche sans créer de second versement. Les virements de la paie (loyer, compte commun…) sont de simples cases : rien n'est créé.
 
@@ -27,9 +81,9 @@ Après coup, la carte **« Ma paie »** garde la liste : vous pouvez cocher ou d
 
 ## Modifier ou supprimer une paie
 
-- **« Modifier la paie »** : montant, date, mois d'épargne, montant à placer, prime. Le plan n'est recalculé que si aucune ligne n'est faite.
+- **« Modifier la paie »** : montant, date, mois d'épargne, prime, solde du compte courant. Le plan n'est recalculé que si aucune ligne n'est faite.
 - **« Supprimer cette paie »** : Pécule demande s'il faut aussi supprimer les versements qu'elle a créés ; **« Garder les versements »** les conserve, détachés de la paie. Une seule annulation remet tout.
-- **« Autre paie ou prime »** : une seconde paie sur le même mois d'épargne (prime à part, deuxième employeur) est proposée comme **versement en plus** : elle s'ajoute au mois en cours sans ouvrir un nouveau mois, et tout est placé en épargne, sans charges fixes en double.
+- **« Autre argent reçu »** : une seconde paie sur le même mois d'épargne (prime à part, deuxième employeur) est proposée comme **versement en plus** : elle s'ajoute au mois en cours sans ouvrir un nouveau mois, et tout est placé en épargne, sans charges fixes en double et sans question sur le compte courant.
 
 ## Le mois d'épargne
 
@@ -43,21 +97,17 @@ Le mois d'épargne court du jour où la paie est reçue jusqu'au jour de la paie
 
 Restent aux dates réelles : les soldes et relevés mensuels d'**Analyses** › **Évolution**, les intérêts, les dons, la déclaration d'impôts et tout le fiscal, la restitution des parents.
 
-## D'où vient ce chiffre
+## Réglages de la paie
 
-Dépliez **« D'où vient ce chiffre »** : le calcul étape par étape, de la paie nette jusqu'au montant à placer (charges fixes, abonnements mensuels, argent plaisir, épargne projets…).
+Tous les réglages sont dans la seconde carte, **dans l'ordre de la barre**. Chaque groupe est replié, avec son résumé :
 
-Plus bas, deux cartes : **Remplissage des livrets** (votre part, celle de vos parents, le plafond) et **Durée de survie** (combien de temps votre épargne disponible tiendrait sans revenu).
+- **Paie habituelle** : brut annuel ou mensuel, net avant impôt, taux de l'impôt (automatique d'après le barème, ou forcé), autre salaire. Pécule calcule votre **« super net »** : ce qui arrive vraiment sur votre compte, après impôt, mutuelle, titres-restaurant et remboursement Navigo. Si vous avez importé une fiche de paie, vous pouvez utiliser ses **chiffres exacts** (**« Repasser en estimation »** pour revenir au calcul). Ici aussi : le **jour de paie** (toujours visible, avec le choix **« Pas de jour fixe »**), qui ouvre chaque mois d'épargne ; le **compte où arrive la paie**, si vous avez plusieurs comptes courants (son solde est prérempli dans le rituel) ; et, avec le serveur, un lien vers les réglages des notifications.
+- **Virements fixes** : **« Ajouter une charge fixe »** (nom, montant mensuel). Ajoutez une charge par virement sortant, sans détailler ce qu'elle paie. Les abonnements mensuels n'apparaissent qu'en **total**, avec **« Gérer »** vers l'onglet **Abonnements**.
+- **Épargne** : **« Épargne visée par paie »**, soit **Calculée** (paie habituelle moins virements fixes, projets et solde de départ), soit **Montant fixe**. Si le montant fixe est plus haut que le calcul, Pécule écrit ce que cela change : avec 500 € au lieu de 450 €, il resterait 350 € de plaisir au lieu de 400 €. Puis la **répartition entre les comptes** (voir ci-dessous) et le **remplissage des livrets** (votre part, celle de vos parents, le plafond).
+- **Épargne projets** : un montant par mois, pour de l'argent qui part vers un compte hors de Pécule (il ne compte pas comme épargne).
+- **Plaisir** : un seul réglage, le **« Solde de départ du mois »** : ce que vous voulez sur le compte courant juste après la paie. Le minimum (les 2/3, en euros) est écrit sous le champ ; il n'est pas réglable.
 
-## Mes paramètres
-
-Les réglages permanents sont rangés par thème, chacun replié :
-
-- **Revenus et salaire** : brut annuel ou mensuel, net avant impôt, taux de l'impôt (automatique d'après le barème, ou forcé). Pécule calcule votre **« super net »** : ce qui arrive vraiment sur votre compte, après impôt, mutuelle, titres-restaurant et remboursement Navigo. Si vous avez importé une fiche de paie, vous pouvez utiliser ses **chiffres exacts** à la place de l'estimation (**« Repasser en estimation »** pour revenir au calcul).
-- **Charges fixes et abonnements** : **« Ajouter une charge fixe »** (nom, montant mensuel). Ajoutez une charge par virement sortant, sans détailler ce qu'elle paie. Les abonnements mensuels de l'écran **Abonnements** s'ajoutent automatiquement.
-- **Budgets** : **Argent plaisir** et **Épargne projets**. Les anciens réglages « Capacité d'épargne du mois » et « Somme en plus à placer » n'y sont plus : ils se règlent paie par paie dans le rituel (**« À placer sur cette paie »**, **« Dont prime »**).
-- **Répartition de l'épargne** : voir ci-dessous.
-- **Rappel le jour de paie** : le jour où vous êtes payé, et éventuellement un montant fixe. Ce jour-là, une notification demande si la paie est reçue (voir [Notifications](Notifications)).
+Les anciens réglages « Capacité d'épargne du mois » et « Somme en plus à placer » n'existent plus : le montant et la prime se règlent paie par paie dans le rituel.
 
 ## La répartition de l'épargne
 
@@ -68,6 +118,10 @@ Deux modes :
 
 L'onglet **Rendement** (**Analyses** › **Rendement**) montre ce que donnerait votre répartition sur 5, 10 ou 20 ans, comparée à 100 % Livret A ou 100 % assurance vie.
 
+## Et la durée de survie ?
+
+Elle n'est plus dans le Pilotage : elle est à l'**Accueil**, dans la carte **Épargne de précaution** (voir [Accueil et À faire](Accueil-et-a-faire)). Le chiffre est le même qu'avant.
+
 ## Abonnements
 
-L'onglet **Abonnements** (**Pilotage** › **Abonnements**) liste vos prélèvements (mensuels, annuels…), avec un rappel avant chaque prélèvement. Seuls les mensuels (et hebdomadaires) comptent dans les charges fixes du Pilotage. La **Revue des abonnements** les classe du plus cher au moins cher sur un an, et vous invite tous les six mois à confirmer ceux qui vous servent encore (**« Toujours utile »**). Si vous indiquez un préavis, Pécule affiche la date limite pour résilier.
+L'onglet **Abonnements** (**Pilotage** › **Abonnements**) liste vos prélèvements (mensuels, annuels…), avec un rappel avant chaque prélèvement. Seuls les mensuels (et hebdomadaires) comptent dans les virements fixes du Pilotage. La **Revue des abonnements** les classe du plus cher au moins cher sur un an, et vous invite tous les six mois à confirmer ceux qui vous servent encore (**« Toujours utile »**). Si vous indiquez un préavis, Pécule affiche la date limite pour résilier.

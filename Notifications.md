@@ -30,9 +30,9 @@ Ce choix est enregistré avec vos données : il vaut pour tous vos appareils.
 
 ## Le rappel du jour de paie, la relance et le bilan
 
-Le jour de paie se règle dans le **Pilotage** → **Mes paramètres** → **Rappel le jour de paie** (raccourci : **« Modifier dans le Pilotage »** dans les Paramètres). Ce jour-là, la notification demande **« Paie reçue ? Environ X à placer »** et vous dit sur quels comptes, recalculé sur vos soldes du moment. Elle ouvre directement le rituel **« J'ai reçu ma paie »** ([Paie et Pilotage](Paie-et-Pilotage#le-rituel-jai-reçu-ma-paie)). Elle ne part que si la paie de ce mois d'épargne n'est pas déjà déclarée dans l'app.
+Le jour de paie se règle dans le **Pilotage** → **Réglages de la paie** → **Paie habituelle** (raccourci : **« Modifier : Pilotage › Paie habituelle »** dans les Paramètres ; « aucun » s'il n'y a pas de jour fixe). Ce jour-là, la notification demande **« Paie reçue ? Environ 450 € à placer »** (le montant change selon votre plan) et détaille : les virements fixes, l'épargne compte par compte, les projets, puis le compte courant, qui démarre à votre solde de départ du mois. Le serveur ne connaît pas le solde réel de votre compte courant : il estime comme s'il était vide avant la paie. Gardez-le sous la main pour le rituel. Elle ouvre directement le rituel **« J'ai reçu ma paie »** ([Paie et Pilotage](Paie-et-Pilotage#le-rituel-jai-reçu-ma-paie)). Elle ne part que si la paie de ce mois d'épargne n'est pas déjà déclarée dans l'app.
 
-Trois jours après, une seule relance : **« Paie pas encore déclarée ? »** si la paie n'est toujours pas déclarée, ou **« N virements à faire »** si elle l'est et que des lignes restent à faire. Un versement supprimé à la main compte à nouveau comme à faire.
+Trois jours après, une seule relance : **« Paie pas encore déclarée ? »** si la paie n'est toujours pas déclarée, ou **« N virements à faire »** si elle l'est et que des lignes restent à faire (l'argent plaisir n'en fait pas partie). Un versement supprimé à la main compte à nouveau comme à faire.
 
 Le **point de paie** (« Bilan d'octobre », voir [Motivation](Motivation)) est envoyé le même jour, regroupé avec le rappel de paie pour ne pas en recevoir deux. Il n'est plus envoyé si vous l'avez déjà validé dans l'app, par exemple dans le rituel.
 

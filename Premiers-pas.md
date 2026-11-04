@@ -28,13 +28,13 @@ Les versements cumulés servent à distinguer ce que vous avez versé de ce que 
 
 ## 4. Votre salaire et votre jour de paie
 
-Ouvrez le **Pilotage**, puis **Mes paramètres** :
+Ouvrez le **Pilotage**, puis **Réglages de la paie** :
 
-- **Revenus et salaire** : votre salaire brut ou net, et l'impôt à la source ;
-- **Charges fixes et abonnements** : loyer, virements sortants… ;
-- **Rappel le jour de paie** : choisissez le jour (« Le 27 du mois », par exemple).
+- **Paie habituelle** : votre salaire brut ou net, l'impôt à la source, et le **jour de paie** (« Le 27 du mois », par exemple, ou « Pas de jour fixe ») ;
+- **Virements fixes** : loyer, virements sortants… (les abonnements s'ajoutent tout seuls) ;
+- **Plaisir** : le **solde de départ du mois**, ce que vous voulez sur le compte courant juste après la paie.
 
-Pécule calcule alors **« À placer ce mois »**. Détails : [Paie et Pilotage](Paie-et-Pilotage).
+Pécule affiche alors, dans **« Ma paie »**, ce qu'il y a à virer et à placer chaque mois. Détails : [Paie et Pilotage](Paie-et-Pilotage).
 
 ## Se repérer dans l'app
 
