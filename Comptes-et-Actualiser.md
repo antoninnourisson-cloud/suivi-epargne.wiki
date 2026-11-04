@@ -57,6 +57,16 @@ Sous **Dépôt**, **Retrait** et **Virement**, le bouton **« Mouvement »** a u
 
 Quand un taux change, saisissez le **Nouveau taux** et sa date d'effet (**À partir du**). Il s'applique d'un coup à tous les livrets du même type. Les intérêts sont calculés avec l'ancien taux avant cette date et le nouveau après.
 
+### « Les taux ont changé »
+
+Quand la [veille fiscale](Fiscalite) relève un nouveau taux officiel du Livret A, du LDDS ou du LEP, une tâche apparaît dans **« À faire »** sur l'Accueil, par exemple « Les taux ont changé : Livret A et LDDS 1,7 % → 1,5 % au 1er février 2027 ». **« Voir et appliquer »** ouvre une feuille :
+
+- une ligne par groupe de livrets : taux actuel, **Nouveau taux** et **À partir du**, déjà remplis d'après la veille et corrigeables, avec les comptes concernés et la source ;
+- **« Vos autres comptes »** : vos livrets bancaires et votre assurance vie (fonds euros), avec leur taux actuel. Si votre banque ou votre assureur l'a changé, saisissez le nouveau ; une ligne laissée vide ou inchangée ne change rien. Ils prennent la même date d'effet, sauf si vous la changez ;
+- **« Appliquer »** change tous ces taux en une fois (le LDDS avec le Livret A), avec un seul **« Annuler »** ; **« Ignorer ces taux »** écarte la proposition.
+
+Rien ne change sans un clic, et Pécule ne propose jamais de taux officiel qu'il n'a pas relevé. La même feuille s'ouvre à la main depuis **Actualiser**, avec le lien **« Un taux a changé ? »** : elle montre alors vos autres comptes seulement, à la date du jour.
+
 ## Journal
 
 Le **Journal** (« Journal des modifications », dans **Comptes** › **Mouvements**) montre tout ce qui a changé : versements et retraits, part des parents, variations de valeur, taux, restitution. Vous pouvez l'afficher compte par compte. Pour retrouver un mouvement précis, utilisez la recherche de **Comptes** (libellé, montant, « 09/2026 »…).
