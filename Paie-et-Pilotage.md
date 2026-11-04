@@ -83,7 +83,12 @@ Après coup, la carte **« Ma paie »** garde la liste : vous pouvez cocher ou d
 
 - **« Modifier la paie »** : montant, date, mois d'épargne, prime, solde du compte courant. Le plan n'est recalculé que si aucune ligne n'est faite.
 - **« Supprimer cette paie »** : Pécule demande s'il faut aussi supprimer les versements qu'elle a créés ; **« Garder les versements »** les conserve, détachés de la paie. Une seule annulation remet tout.
-- **« Autre argent reçu »** : une seconde paie sur le même mois d'épargne (prime à part, deuxième employeur) est proposée comme **versement en plus** : elle s'ajoute au mois en cours sans ouvrir un nouveau mois, et tout est placé en épargne, sans charges fixes en double et sans question sur le compte courant.
+- **« Autre argent reçu »** : une seconde paie sur le même mois d'épargne (prime à part, deuxième employeur) est proposée comme **versement en plus** : elle s'ajoute au mois en cours sans ouvrir un nouveau mois, sans charges fixes en double et sans question sur le compte courant.
+  - **Sa nature se choisit en premier** : Remboursement, Vente, Cadeau ou Autre (un ancien versement sans nature se lit « Autre »). Le titre suit la nature (« Remboursement reçu », « Cadeau reçu »…).
+  - **Remboursement** (un ami vous rend 40 € avancés) : conseil, il reste sur le compte courant, c'est de l'argent plaisir. Rien n'est placé par défaut et il ne compte pas dans l'épargne du mois (jauge, bons mois) ; « + Autre compte » permet quand même d'en placer une partie, et cette part-là compte.
+  - **Vente, Cadeau, Autre** : tout part en épargne, réparti comme d'habitude entre les livrets, corrigeable ligne par ligne.
+  - **Cadeau : « Pour une occasion (anniversaire, fêtes, mariage) ? »** Oui : c'est un présent d'usage, rien à déclarer s'il reste raisonnable par rapport aux moyens de la personne qui donne. Non : un don d'argent se déclare en ligne par la personne qui le reçoit, même sans impôt à payer ([don manuel sur impots.gouv.fr](https://www.impots.gouv.fr/particulier/don-manuel)). Il n'y a pas de seuil officiel en euros : Pécule n'en invente pas.
+  - **Historique** : « Voir le détail » de la carte « Ma paie » liste l'argent reçu en plus du mois avec sa nature (« Cadeau reçu le 2 novembre : 150 € · 150 € placés », « Modifier »), et ses versements portent ce nom dans le Journal.
 
 ## Le mois d'épargne
 
