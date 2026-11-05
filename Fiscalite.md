@@ -22,7 +22,9 @@ L'**Horloge fiscale**, dans **Impôts** › **Calendrier fiscal**, compte, pour 
 Le LEP est réservé aux revenus modestes. Pécule vérifie votre droit à partir de votre **revenu fiscal de référence** (RFR).
 
 1. Dans **Paramètres**, partie avis d'imposition (LEP) : **Importer un avis d'imposition** (PDF ou photo, 15 Mo au plus).
-2. Gemini y relève l'année, le revenu fiscal de référence et le nombre de parts. **Vérifiez ces valeurs** sur votre avis, puis **Enregistrer**. Vous pouvez aussi les saisir à la main.
+2. Gemini y relève l'année, le revenu fiscal de référence, le nombre de parts et, s'il y figure, le **solde de l'avis** : un **reste à payer** (avec sa date de prélèvement) ou un **remboursement** (avec sa date de versement). **Vérifiez ces valeurs** sur votre avis, puis **Enregistrer**. Vous pouvez aussi saisir le revenu et les parts à la main.
+
+Le solde enregistré s'affiche sous le panneau, par année de revenus (par exemple : « Revenus 2025 · Reste à payer : 320 €, prélevé le 15 décembre 2026 »). Pécule ne recopie que ce qui est écrit sur l'avis : il ne calcule aucun échelonnement ni aucune date. Un avis qui ne mentionne pas de solde efface celui de la même année. Chaque année, en août et en septembre, une [notification](Notifications#les-rappels-fiscaux-datés) vous invite à importer le nouvel avis.
 
 Si vos revenus dépassent le plafond, Pécule vous prévient et annonce la **date de fermeture probable** du LEP (après deux années de suite au-dessus du plafond). Elle apparaît aussi dans l'**Agenda**.
 
@@ -37,7 +39,13 @@ L'écran **Impôts**, onglet **Dons et déclaration** :
 - **Réduction estimée**, plafonnée à votre impôt ;
 - **Déclaration de revenus** (**« Voir l'aide à la déclaration »**) : les cases à vérifier sur impots.gouv, une par une (salaires en 1AJ, impôt déjà prélevé en 8HV, dons en 7UD et 7UF, intérêts en 2TR ou 2CK, versements PER en 6NS, comptes à l'étranger, ventes de crypto…). Les montants pré-remplis par l'administration font foi : cette liste aide à les contrôler.
 
-Un rappel arrive début avril.
+Des rappels arrivent à l'ouverture de la déclaration (mi-avril), début mai et la semaine de la date limite ; « C'est déclaré », dans l'**À faire** de l'Accueil, les arrête pour l'année (voir [Notifications](Notifications#les-rappels-fiscaux-datés)).
+
+## Le relevé annuel d'un placement, lu dans la clôture
+
+Dans la **Clôture de l'année** (voir [Comptes et Actualiser](Comptes-et-Actualiser#clôture-de-lannée)), chaque assurance vie, PEA ou autre placement à relevé annuel a un bouton **« Lire le relevé »** (avec une clé Gemini). Choisissez le PDF ou la photo du relevé (15 Mo au plus) : Gemini en relève la **valeur au 31 décembre**, les **versements de l'année**, le **taux servi** et les **intérêts**, et Pécule **préremplit** les champs du compte. Rien n'est enregistré tant que vous n'avez pas relu et touché **« Enregistrer »**.
+
+Pécule contrôle ce qui est lu et vous avertit au lieu de corriger : relevé qui semble d'une autre année, valeur non positive, versements ou intérêts plus grands que la valeur, taux hors de 0 à 10 % (un taux invraisemblable n'est jamais prérempli). Quand il n'y a rien d'exploitable, il le dit et vous saisissez à la main. Comme pour l'avis, le document part directement de votre appareil vers Google (voir [Confidentialité et sécurité](Confidentialite-et-securite)).
 
 ## La veille fiscale
 

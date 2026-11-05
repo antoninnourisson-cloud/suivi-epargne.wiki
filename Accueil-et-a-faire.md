@@ -42,7 +42,7 @@ Quand la veille fiscale a trouvé un changement, sa carte apparaît aussi en hau
 
 ## Ajouter vite un mouvement
 
-Le bouton **« Mouvement »** (en bas à droite ; **« Ajouter un mouvement »** dans le menu latéral sur ordinateur) ouvre la feuille **« Ajouter un mouvement »** : **Dépôt**, **Retrait** ou **Virement** entre deux de vos comptes, puis compte, montant, date et libellé facultatif. Sur l'app installée (Android notamment), un appui long sur l'icône propose aussi des raccourcis : ajouter un mouvement, actualiser les soldes, **« J'ai reçu ma paie »**.
+Le bouton **« Mouvement »** (en bas à droite ; **« Ajouter un mouvement »** dans le menu latéral sur ordinateur) ouvre la feuille **« Ajouter un mouvement »** : **Dépôt**, **Retrait** ou **Virement** entre deux de vos comptes, puis compte, montant, date et libellé facultatif. Sous le libellé, les **trois derniers libellés** de dépôt ou de retrait de ce compte sont proposés en premier, avec leur dernier montant : en toucher un reprend le libellé **et** le montant (modifiable), et le toucher de nouveau l'enlève. Les libellés habituels (salaire, courses…) suivent. Sur l'app installée (Android notamment), un appui long sur l'icône propose aussi des raccourcis : ajouter un mouvement, actualiser les soldes, **« J'ai reçu ma paie »**.
 
 L'icône de l'app installée peut afficher une pastille avec le nombre de choses à faire : 1 si la paie attendue n'est pas déclarée (seulement s'il y aurait un virement à faire ou de l'épargne à placer), sinon le nombre de virements restants. L'argent plaisir, qui reste sur le compte courant, n'est jamais compté, ni dans la pastille, ni dans la routine, ni dans les relances.
 

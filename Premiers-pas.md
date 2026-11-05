@@ -40,6 +40,8 @@ Pécule affiche alors, dans **« Ma paie »**, ce qu'il y a à virer et à place
 
 Sur téléphone, la barre du bas propose **Accueil**, **Actualiser**, **Comptes**, **Pilotage** et **Plus** ; **Plus** ouvre **Demander à Pécule**, **Analyses**, **Impôts** et **Paramètres**. Sur ordinateur, le menu latéral liste **Ajouter un mouvement**, **Demander à Pécule**, les six écrans, puis **Paramètres** et **Déconnexion**.
 
+**Le geste Retour** du téléphone (ou le bouton Retour du navigateur) ferme d'abord la fenêtre ou la feuille ouverte, puis ramène à l'écran précédent, au lieu de quitter Pécule. Les feuilles remontent au-dessus du clavier pour que le bouton d'enregistrement reste visible.
+
 Quatre écrans ont des onglets, et chacun rouvre le dernier onglet regardé :
 
 - **Comptes** : Soldes, Mouvements (le Journal, les virements, les récurrents), Parents (la part parentale) ;
@@ -60,7 +62,7 @@ Dans **Paramètres**, thème notifications : **« Activer sur cet appareil »**,
 Dans **Paramètres**, thème sécurité :
 
 - **Verrou biométrique** : Face ID, empreinte ou Windows Hello à chaque ouverture ;
-- **Code PIN** : 6 à 8 chiffres, utile si la biométrie n'est pas disponible.
+- **Code PIN** : 6 à 8 chiffres, utile si la biométrie n'est pas disponible. Si vous aviez un ancien code plus court (4 ou 5 chiffres), il fonctionne encore, mais Pécule vous propose, une fois par jour au plus et après un déverrouillage réussi, d'en choisir un plus long (« Plus tard » le garde).
 
 Le champ **« Verrouiller »** règle le délai : **Immédiatement**, **Après 1, 5 ou 15 minutes** (5 par défaut). Le verrou se remet quand l'app est restée en arrière-plan plus longtemps que ce délai ; il se pose par-dessus ce que vous faisiez, donc une saisie à moitié remplie n'est pas perdue en revenant. Il ne se déclenche pas pendant un choix de fichier (par exemple « Choisir sur l'appareil »). À l'ouverture de l'app, il est toujours actif. Il est propre à chaque appareil. Code oublié ? Sur l'écran de verrouillage, touchez **« Code oublié ou biométrie indisponible ? »**, puis **« Demander le retrait »**. Le verrou n'est jamais retiré sur place : le retrait devient possible **24 heures plus tard** (et pendant 7 jours), et vos autres appareils reçoivent une alerte. Le moment venu, **« Retirer le verrou »** déconnecte l'appareil et efface ses données locales ; reconnectez-vous avec Google (tout revient depuis Drive), puis redéfinissez un code. Si vous retrouvez votre code entre-temps, le déverrouiller annule la demande.
 

@@ -95,7 +95,7 @@ En janvier et février, **Analyses** › **Évolution** (et l'Accueil, en tête 
 
 - **Soldes au 31 décembre** : corrigez le solde, ou cochez « Inchangé » ;
 - **Intérêts** : pour chaque livret, « Calculé par Pécule : 168,40 € » et le champ « Crédité par la banque », prérempli. Si la banque a crédité autre chose, l'écart s'affiche (« 2,30 € de moins que prévu ») ; au-delà de 5 €, Pécule rappelle les causes possibles (un retrait en milieu de quinzaine, un taux changé en cours d'année). Les intérêts sont comptés hors épargne, comme dans Actualiser ;
-- **Relevés annuels** (assurance vie, PEA…) : valeur au 31 décembre, versements de l'année, et taux servi du fonds euros (« Taux inchangé » s'il n'a pas bougé) ;
+- **Relevés annuels** (assurance vie, PEA…) : valeur au 31 décembre, versements de l'année, et taux servi du fonds euros (« Taux inchangé » s'il n'a pas bougé). Avec une clé Gemini, **« Lire le relevé »** préremplit ces champs depuis le PDF ou la photo du relevé : vous relisez avant d'enregistrer ([Fiscalité](Fiscalite#le-relevé-annuel-dun-placement-lu-dans-la-clôture)) ;
 - **Restitution** (s'il reste du capital de vos parents) : le montant à rendre compte par compte (par exemple « LEP : 5 000 € · Livret A : 4 460 € ») et le total, avec les intérêts de l'année qui vous restent. « Préparer la restitution » ouvre Part parentale : la restitution se fait toujours à la main ;
 - **Objectif de l'année suivante** (« Objectif 2027 »), prérempli avec ce que vous avez mis de côté dans l'année. Il s'affiche ensuite sur l'Accueil, dans la carte de l'objectif du mois (« Objectif 2027 : 1 200 € sur 9 000 € »). Pour le changer, rouvrez la clôture.
 

@@ -22,6 +22,17 @@ Chaque appareil garde une copie de vos données, **chiffrée**, pour que l'app s
 
 Si des modifications n'ont jamais atteint Drive (app fermée hors ligne, session expirée…), Pécule vous propose à la prochaine ouverture : **« Restaurer cette sauvegarde »** ou **Ignorer**.
 
+## Si le fichier Pécule a disparu de Drive
+
+Il arrive que le fichier `suivi_epargne.json` soit introuvable : mis à la corbeille par erreur, supprimé, ou accès retiré. Si cet appareil garde encore vos données, Pécule **ne repart pas d'un fichier vide** et **n'écrase rien** : il affiche une fenêtre **« Votre fichier Pécule est introuvable sur Drive »**. Elle ne se ferme pas toute seule, il faut choisir :
+
+- **Restaurer la copie de cet appareil** (avec sa date) : Pécule recrée le fichier sur Drive à partir de la copie chiffrée gardée sur l'appareil. Ce choix n'apparaît que si l'appareil a une copie lisible ;
+- **Chercher à nouveau le fichier** : à utiliser si vous l'avez sorti de la corbeille de Drive. Pécule le retrouve et reprend normalement ;
+- **Copies mensuelles Drive** : la liste des copies `suivi_epargne_backup_AAAA-MM.json` est dans la même fenêtre ; en choisir une recrée le fichier à partir d'elle ;
+- **Repartir de zéro** : après une confirmation, un nouveau fichier **vide** est créé sur Drive, et la copie de l'appareil est **mise de côté 30 jours** (Paramètres, thème sauvegarde). C'est le dernier choix : ne le prenez qu'en ayant essayé les autres.
+
+La **sauvegarde de secours chiffrée** (voir plus bas) ne se restaure pas depuis cette fenêtre : recréez d'abord le fichier par l'un des choix ci-dessus, puis restaurez-la dans Paramètres. Si la copie de l'appareil ne peut plus être lue (la clé qui la protégeait a disparu), la fenêtre le dit : prenez alors une copie mensuelle ou la sauvegarde de secours. Si la création du fichier échoue, rien n'est modifié : réessayez un peu plus tard.
+
 ## Export et import
 
 Dans **Paramètres**, thème sauvegarde :
