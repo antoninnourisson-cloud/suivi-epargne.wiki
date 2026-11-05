@@ -61,7 +61,7 @@ Quand un taux change, saisissez le **Nouveau taux** et sa date d'effet (**À par
 
 ### « Les taux ont changé »
 
-Quand la [veille fiscale](Fiscalite) relève un nouveau taux officiel du Livret A, du LDDS ou du LEP, une tâche apparaît dans **« À faire »** sur l'Accueil, par exemple « Les taux ont changé : Livret A et LDDS 1,7 % → 1,5 % au 1er février 2027 ». **« Voir et appliquer »** ouvre une feuille :
+Quand la [veille fiscale](Fiscalite) relève un nouveau taux officiel du Livret A, du LDDS ou du LEP, une tâche apparaît dans **« À faire »** sur l'Accueil, « Les taux ont changé », avec l'ancien et le nouveau taux et leur date d'effet (1er février ou 1er août). **« Voir et appliquer »** ouvre une feuille :
 
 - une ligne par groupe de livrets : taux actuel, **Nouveau taux** et **À partir du**, déjà remplis d'après la veille et corrigeables, avec les comptes concernés et la source ;
 - **« Vos autres comptes »** : vos livrets bancaires et votre assurance vie (fonds euros), avec leur taux actuel. Si votre banque ou votre assureur l'a changé, saisissez le nouveau ; une ligne laissée vide ou inchangée ne change rien. Ils prennent la même date d'effet, sauf si vous la changez ;
