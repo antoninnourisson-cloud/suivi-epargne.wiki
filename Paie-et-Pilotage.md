@@ -130,3 +130,13 @@ Elle n'est plus dans le Pilotage : elle est à l'**Accueil**, dans la carte **É
 ## Abonnements
 
 L'onglet **Abonnements** (**Pilotage** › **Abonnements**) liste vos prélèvements (mensuels, annuels…), avec un rappel avant chaque prélèvement. Seuls les mensuels (et hebdomadaires) comptent dans les virements fixes du Pilotage. La **Revue des abonnements** les classe du plus cher au moins cher sur un an, et vous invite tous les six mois à confirmer ceux qui vous servent encore (**« Toujours utile »**). Si vous indiquez un préavis, Pécule affiche la date limite pour résilier.
+
+## Envies
+
+L'onglet **Envies** (**Pilotage** › **Envies**) garde les achats que vous envisagez : un nom, un prix et le jour où vous l'avez relevé, une catégorie (Maison, Livres, Gros projets, Loisirs, Tech au départ ; **« Catégories »** permet d'en ajouter, d'en renommer ou d'en retirer), et si vous voulez un lien vers le produit et une note.
+
+- Les envies sont regroupées par catégorie, avec le total de chacune et le total général. Une phrase compare ce total à ce que vous pouvez dépenser **sans toucher à votre épargne de précaution** (la même jauge que sur l'Accueil) : par exemple « Vos envies : 1 240 €. Disponible sans toucher à votre épargne de précaution : 2 300 €. »
+- Un prix relevé il y a plus de 3 mois porte la mention **« à revérifier »** : les prix changent, Pécule ne va pas les chercher sur les sites.
+- **« Je l'achète »** ouvre [J'ai besoin d'argent](Comptes-et-Actualiser#jai-besoin-dargent--où-le-prendre-) avec le prix et le nom déjà remplis. Une fois le retrait enregistré ou prévu, l'envie passe dans **« Achetées »**, avec la date et le montant demandé ; si vous abandonnez, rien ne change. Dans « Achetées », **« Remettre en envie »** la fait revenir.
+
+Vos envies vivent dans votre fichier Drive, comme le reste ; elles ne sont jamais envoyées à Gemini, même avec « Demander à Pécule ».
