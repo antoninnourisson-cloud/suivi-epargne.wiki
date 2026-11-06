@@ -139,4 +139,6 @@ L'onglet **Envies** (**Pilotage** › **Envies**) garde les achats que vous envi
 - Un prix relevé il y a plus de 3 mois porte la mention **« à revérifier »** : les prix changent, Pécule ne va pas les chercher sur les sites.
 - **« Je l'achète »** ouvre [J'ai besoin d'argent](Comptes-et-Actualiser#jai-besoin-dargent--où-le-prendre-) avec le prix et le nom déjà remplis. Une fois le retrait enregistré ou prévu, l'envie passe dans **« Achetées »**, avec la date et le montant demandé ; si vous abandonnez, rien ne change. Dans « Achetées », **« Remettre en envie »** la fait revenir.
 
+**Noter une envie à la volée** : appui long sur l'icône de Pécule, **« Ajouter »**, puis **« Envie »** (ou le bouton **« Mouvement »** dans l'app). Seul le nom est obligatoire ; le prix, le lien et la catégorie peuvent attendre. Une envie sans prix affiche **« Prix à compléter »**, ne compte pas dans les totaux, et une tâche **« Envies à compléter »** apparaît dans l'**À faire** de l'Accueil tant qu'il en reste. Astuce : depuis le menu de l'appui long, vous pouvez glisser **« Ajouter »** sur l'écran d'accueil d'Android pour en faire une icône à part.
+
 Vos envies vivent dans votre fichier Drive, comme le reste ; elles ne sont jamais envoyées à Gemini, même avec « Demander à Pécule ».
