@@ -41,6 +41,10 @@ L'écran **Impôts**, onglet **Dons et déclaration** :
 
 Des rappels arrivent à l'ouverture de la déclaration (mi-avril), début mai et la semaine de la date limite ; « C'est déclaré », dans l'**À faire** de l'Accueil, les arrête pour l'année (voir [Notifications](Notifications#les-rappels-fiscaux-datés)).
 
+### Avant le 31 décembre
+
+Du 15 novembre au 31 décembre, une tâche de l'Accueil rappelle que les versements sur un PER et les dons faits avant le 31 décembre réduisent l'impôt de l'année, avec vos chiffres : par exemple « Verser 1 000 € sur votre PER réduirait votre impôt d'environ 300 € », la réduction que vos dons de l'année vous donnent déjà, et ce qu'un don de 100 € de plus rapporterait. Le calcul reprend votre plafond PER, le barème complet (décote comprise) et les règles des dons de l'écran **Dons et déclaration** ; sans revenu connu, la tâche reste générale, sans chiffre.
+
 ## Le relevé annuel d'un placement, lu dans la clôture
 
 Dans la **Clôture de l'année** (voir [Comptes et Actualiser](Comptes-et-Actualiser#clôture-de-lannée)), chaque assurance vie, PEA ou autre placement à relevé annuel a un bouton **« Lire le relevé »** (avec une clé Gemini). Choisissez le PDF ou la photo du relevé (15 Mo au plus) : Gemini en relève la **valeur au 31 décembre**, les **versements de l'année**, le **taux servi** et les **intérêts**, et Pécule **préremplit** les champs du compte. Rien n'est enregistré tant que vous n'avez pas relu et touché **« Enregistrer »**.
