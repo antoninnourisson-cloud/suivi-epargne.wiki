@@ -12,6 +12,8 @@ Au premier enregistrement de chaque mois, Pécule crée une copie complète de v
 
 Pour revenir en arrière : dans **Paramètres**, thème sauvegarde, **Copies mensuelles sur Drive**, puis choisissez un mois. Toutes vos données actuelles sont remplacées par cette copie (confirmation demandée). Exportez avant si vous avez un doute.
 
+**Copie mensuelle surveillée.** Si la copie du mois échoue (Drive indisponible, par exemple), Pécule réessaie **une fois par jour**, sans bruit. Si aucune copie n'a réussi depuis plus de **45 jours**, la carte **Copies mensuelles sur Drive** des Paramètres le dit clairement (« La copie mensuelle sur Drive n'a pas pu être faite depuis… ») et propose **« Réessayer maintenant »**.
+
 En dernier recours, Google Drive garde aussi l'historique des versions du fichier pendant 30 jours.
 
 ## La copie locale chiffrée
@@ -54,7 +56,7 @@ Une seconde copie, **hors de Google**, pour le jour où le fichier Drive serait 
 2. Votre **code de secours** s'affiche, **une seule fois**. Copiez-le et rangez-le **hors de cet appareil** (gestionnaire de mots de passe, papier dans un endroit sûr).
 3. Touchez **« Je l'ai mis en lieu sûr »** : une première copie part aussitôt.
 
-Ensuite, une copie part **au plus une fois par semaine**, quand l'app est ouverte et que vos données ont changé. **Envoyer maintenant** force un envoi. Le serveur garde au plus **24 copies** (une par jour au plus) : les 7 plus récentes, une par semaine sur les 5 dernières semaines et une par mois sur les 12 derniers mois, pour qu'une série d'envois récents ne remplace jamais toutes les copies anciennes. Chacune est effacée d'elle-même au bout d'un an. La carte indique la date de la dernière copie.
+Ensuite, une copie part **au plus une fois par semaine**, quand l'app est ouverte et que vos données ont changé. **Envoyer maintenant** force un envoi. Le serveur garde au plus **24 copies** (une par jour au plus) : les 7 plus récentes, une par semaine sur les 5 dernières semaines et une par mois sur les 12 derniers mois, pour qu'une série d'envois récents ne remplace jamais toutes les copies anciennes. Chacune est effacée d'elle-même au bout d'un an. La carte indique la date de la dernière copie. Si le dernier envoi date de plus de 30 jours, ou a échoué récemment, une tâche apparaît dans l'**À faire** de l'Accueil.
 
 ### Sur un autre appareil
 
@@ -85,7 +87,7 @@ Une fenêtre **« Vos données ont changé sur un autre appareil »** compare le
 - **Garder la version de cet appareil** : elle remplace celle de Drive ;
 - **Garder la version de Drive** : les modifications de cet appareil sont remplacées.
 
-**« Décider plus tard »** laisse le choix en attente : rien n'est écrasé.
+**« Décider plus tard »** laisse le choix en attente : rien n'est écrasé. Pendant l'attente, les boutons disent ce qu'ils font (**« Envoi… »**, **« Chargement… »**).
 
 **La version écartée n'est pas perdue** : elle est mise de côté, chiffrée, **30 jours** sur cet appareil. Retrouvez-la dans **Paramètres**, thème sauvegarde, **« Versions mises de côté »**. La déconnexion l'efface : exportez-la avant si vous voulez la garder plus longtemps. De même, une restauration (copie mensuelle, sauvegarde de secours, import) met d'abord vos données actuelles de côté, et un message **« Annuler »** permet de revenir en arrière.
 

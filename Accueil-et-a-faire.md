@@ -15,7 +15,7 @@ L'**Accueil** répond à deux questions : où en est votre épargne, et que faut
 
 ## « À faire »
 
-Une liste courte des actions les plus utiles, les trois plus importantes d'abord (**« Voir tout »** pour le reste). Chaque élément propose une action, et certains un bouton **« Plus tard »** qui le masque une semaine. Exemples :
+Une liste courte des actions les plus utiles, les trois plus importantes d'abord (**« Voir tout »** pour le reste). Chaque élément propose une action, et certains un bouton **« Plus tard »** qui le masque une semaine (« Avant le 31 décembre » est masquée jusqu'au 15 décembre). L'action principale est un bouton plein, « Plus tard » est plus discret. Exemples :
 
 - aucun solde actualisé depuis trois semaines ;
 - argent qui dort sur le compte courant, avec les intérêts qu'il rapporterait s'il était placé ;
@@ -23,6 +23,10 @@ Une liste courte des actions les plus utiles, les trois plus importantes d'abord
 - un livret bientôt plein ;
 - révision des taux réglementés (1er février et 1er août) : saisissez le nouveau taux, ou **« Taux inchangé »** ;
 - éligibilité au LEP, nouveau barème de l'impôt en janvier ;
+- du 15 novembre au 31 décembre, **« Avant le 31 décembre »** : ce qu'un versement sur un PER ou un don ferait économiser d'impôt cette année (voir [Fiscalité](Fiscalite#avant-le-31-décembre)) ;
+- des **envies** notées sans prix, à compléter (voir [Paie et Pilotage](Paie-et-Pilotage#envies)) ;
+- un retrait prévu à enregistrer (voir [Comptes et Actualiser](Comptes-et-Actualiser#jai-besoin-dargent--où-le-prendre-)) ;
+- une **sauvegarde de secours** envoyée il y a plus de 30 jours, ou dont l'envoi a échoué récemment (voir [Sauvegardes et conflits](Sauvegardes-et-conflits#la-sauvegarde-de-secours-chiffrée)) ;
 - hausse de salaire repérée sur une fiche de paie ;
 - fiche de paie à vérifier (voir [Fiches de paie](Fiches-de-paie)) ;
 - intérêts du capital de vos parents en fin d'année, place libérée après la restitution ;

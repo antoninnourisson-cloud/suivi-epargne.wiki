@@ -57,7 +57,7 @@ Sous **Dépôt**, **Retrait** et **Virement**, le bouton **« Mouvement »** a u
 
 ## Taux des livrets
 
-Quand un taux change, saisissez le **Nouveau taux** et sa date d'effet (**À partir du**). Il s'applique d'un coup à tous les livrets du même type. Les intérêts sont calculés avec l'ancien taux avant cette date et le nouveau après.
+Quand un taux change, saisissez le **Nouveau taux** et sa date d'effet (**À partir du**). Il s'applique d'un coup à tous les livrets du même type. Les intérêts sont calculés avec l'ancien taux avant cette date et le nouveau après. Le Livret A et le LDDS sont à **1,7 % depuis le 1er août 2026** : vérifiez que vos livrets portent bien ce taux depuis cette date.
 
 ### « Les taux ont changé »
 

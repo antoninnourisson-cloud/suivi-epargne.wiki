@@ -1,6 +1,6 @@
 ### Pécule fonctionne-t-elle hors ligne ?
 
-Oui. L'app installée s'ouvre sans réseau, à partir de la copie chiffrée gardée sur l'appareil. Un bandeau **Hors ligne** s'affiche, et vos modifications partent sur Drive dès le retour du réseau (si Drive a changé entre-temps, Pécule vous demande quelle version garder). Ce qui demande Internet (lecture d'une fiche de paie, veille fiscale, notifications) attend le retour de la connexion.
+Oui. L'app installée s'ouvre sans réseau, à partir de la copie chiffrée gardée sur l'appareil. Un bandeau **Hors ligne** s'affiche, et vos modifications partent sur Drive dès le retour du réseau (si Drive a changé entre-temps, Pécule vous demande quelle version garder). Ce qui demande Internet (lecture d'une fiche de paie, veille fiscale, notifications) attend le retour de la connexion. Un écran que le téléphone n'a encore jamais ouvert (il se charge à la première visite) le dit : il a besoin du réseau la première fois. Une vraie erreur de l'app n'est jamais présentée comme une coupure réseau.
 
 ### Puis-je utiliser Pécule sur deux appareils ?
 
@@ -65,7 +65,7 @@ Elle montre si le navigateur protège vos données locales contre un nettoyage a
 
 ### Gemini est-il obligatoire ?
 
-Non. Sans clé Gemini, tout fonctionne, sauf la lecture automatique des fiches de paie, des relevés et de l'avis d'imposition (vous pouvez saisir les montants à la main), et [Demander à Pécule](Demander-a-Pecule). La veille fiscale tourne sur le serveur de Pécule, sans clé ; Gemini ne sert qu'en secours. Voir [Fiscalité](Fiscalite#la-veille-fiscale).
+Non. Sans clé Gemini, tout fonctionne, sauf la lecture automatique des fiches de paie, des relevés en PDF ou en image, des relevés annuels de la clôture et de l'avis d'imposition (vous pouvez saisir les montants à la main ; un relevé OFX ou CSV se lit sans clé), et [Demander à Pécule](Demander-a-Pecule). La veille fiscale tourne sur le serveur de Pécule, sans clé ; Gemini ne sert qu'en secours. Voir [Fiscalité](Fiscalite#la-veille-fiscale).
 
 ### J'ai perdu mon code de secours.
 
@@ -78,7 +78,7 @@ Possible avec l'app **installée** sur Android, dans Chrome (« Installer l'appl
 - dans **Drive** : **⋮** à côté du fichier, **Envoyer une copie**, puis **Pécule** (le bouton **Partager** de Drive sert à donner accès à une personne, pas à envoyer le fichier à une app) ;
 - depuis **Gmail** : téléchargez d'abord la pièce jointe, puis partagez-la depuis **Fichiers** (dossier Téléchargements).
 
-Pécule se trouve dans la liste des applications du menu de partage (faites-la défiler), pas dans la rangée des contacts. Pécule affiche le nom, la taille et l'heure de réception du fichier, puis demande ce que c'est : **fiche de paie**, **relevé bancaire** ou **avis d'imposition** (ou **Annuler**, si vous n'avez rien partagé : le fichier est alors effacé sans être lu). Le fichier reste sur votre téléphone le temps de l'import, n'est envoyé à Gemini qu'après votre choix, et il est effacé dès que l'app l'a lu (au plus tard une heure après, s'il n'a jamais été ouvert, et à la déconnexion). Il faut une clé Gemini. Pécule n'apparaît pas dans la liste du partage dans un simple onglet du navigateur, ni sur iPhone, ni sur la plupart des ordinateurs : utilisez alors **Importer depuis Drive** ou **Lire un relevé**.
+Pécule se trouve dans la liste des applications du menu de partage (faites-la défiler), pas dans la rangée des contacts. Pécule affiche le nom, la taille et l'heure de réception du fichier, puis demande ce que c'est : **fiche de paie**, **relevé bancaire** ou **avis d'imposition** (ou **Annuler**, si vous n'avez rien partagé : le fichier est alors effacé sans être lu). Le fichier reste sur votre téléphone le temps de l'import, n'est envoyé à Gemini qu'après votre choix, et il est effacé dès que l'app l'a lu, et à la déconnexion ; un fichier jamais ouvert est effacé dès qu'il a plus de 10 minutes (à la prochaine ouverture de l'app). Il faut une clé Gemini pour une fiche de paie, un relevé en PDF ou en image et un avis d'imposition ; un relevé OFX ou CSV s'ouvre directement dans « Lire un relevé » et se lit sur le téléphone, sans clé. Pécule n'apparaît pas dans la liste du partage dans un simple onglet du navigateur, ni sur iPhone, ni sur la plupart des ordinateurs : utilisez alors **Importer depuis Drive** ou **Lire un relevé**.
 
 Pécule n'apparaît pas alors que l'app est installée ? Chrome met à jour l'app installée de lui-même, en général sous un ou deux jours : après une ouverture de l'app, une fois l'app fermée et le téléphone en charge sur Wi-Fi. Pour aller plus vite, désinstallez l'app (appui long sur l'icône, **Désinstaller**), puis réinstallez-la depuis Chrome sur pecule-app.com (**⋮**, **Installer l'application**). Vos données restent sur votre Drive ; il faudra peut-être vous reconnecter, recoller la clé Gemini et refaire le verrou. Voir [Fiches de paie](Fiches-de-paie#partager-une-fiche-vers-pécule).
 

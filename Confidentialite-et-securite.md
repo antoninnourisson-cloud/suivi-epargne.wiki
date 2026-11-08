@@ -20,7 +20,7 @@ Il conserve un jeton Google chiffré, votre adresse e-mail et votre identifiant 
 
 Si vous activez la **sauvegarde de secours**, il garde aussi vos copies, mais **chiffrées sur votre appareil** avec un code que lui ne reçoit jamais : il ne peut pas les lire (voir [Sauvegardes et conflits](Sauvegardes-et-conflits#la-sauvegarde-de-secours-chiffrée)). Aucune donnée financière lisible n'est stockée sur le serveur.
 
-Pour la **veille fiscale**, il envoie à l'IA de Cloudflare (Workers AI) le texte de pages publiques de service-public.gouv.fr, et rien d'autre.
+Pour la **veille fiscale**, il envoie à l'IA de Cloudflare (Workers AI) le texte de pages publiques de service-public.gouv.fr (et de l'INSEE pour l'inflation), et rien d'autre.
 
 Une session expire après 30 jours sans utilisation, et au plus tard 60 jours après la connexion.
 
@@ -29,8 +29,8 @@ Une session expire après 30 jours sans utilisation, et au plus tard 60 jours ap
 Gemini n'est utilisé que si vous ajoutez **votre propre clé**, et seulement quand vous le demandez :
 
 - **fiche de paie**, **avis d'imposition** et **relevé annuel d'un placement** (clôture de l'année) : le document est envoyé à Google pour en extraire les montants. Il contient des informations personnelles ;
-- **relevé bancaire** (« Lire un relevé ») : le PDF ou la capture que vous choisissez part directement de votre appareil vers Gemini, jamais vers le serveur de Pécule ni sur votre Drive. Seuls les soldes et opérations que vous validez sont enregistrés, avec les longs numéros de compte retirés ou réduits à 4 chiffres ;
-- **fichier partagé vers Pécule** (« Partager » depuis Gmail, Drive… avec l'app installée sur Android) : il reste sur votre appareil, rien n'est lu avant le déverrouillage ni avant que l'app vous ait montré son nom, sa taille et son heure d'arrivée (avec « Vous n'avez rien partagé ? Annulez »), et il n'est envoyé à Gemini qu'après votre choix (fiche, relevé ou avis). Il est effacé dès que l'app l'a lu, à l'annulation et à la déconnexion, et un fichier jamais ouvert disparaît à la prochaine ouverture de l'app après une heure. Une fiche de paie partagée n'est pas copiée sur Drive ;
+- **relevé bancaire en PDF ou en capture** (« Lire un relevé ») : le fichier que vous choisissez part directement de votre appareil vers Gemini, jamais vers le serveur de Pécule ni sur votre Drive. Seuls les soldes et opérations que vous validez sont enregistrés, avec les longs numéros de compte retirés ou réduits à 4 chiffres. Un relevé **OFX ou CSV** est lu **sur votre appareil** par Pécule lui-même : rien n'est envoyé, nulle part ;
+- **fichier partagé vers Pécule** (« Partager » depuis Gmail, Drive… avec l'app installée sur Android) : il reste sur votre appareil, rien n'est lu avant le déverrouillage ni avant que l'app vous ait montré son nom, sa taille et son heure d'arrivée (avec « Vous n'avez rien partagé ? Annulez »), et il n'est envoyé à Gemini qu'après votre choix (fiche, relevé ou avis). Il est effacé dès que l'app l'a lu, à l'annulation et à la déconnexion, et un fichier jamais ouvert disparaît à la prochaine ouverture de l'app dès qu'il a plus de 10 minutes. Une fiche de paie partagée n'est pas copiée sur Drive ;
 - **« Demander à Pécule »** : votre question, la conversation en cours et un résumé de vos chiffres (sans e-mail, identifiant Drive, clé ni texte libre) partent de votre appareil vers Gemini. Pécule ne garde rien de la conversation, effacée à la fermeture et à la déconnexion (le verrouillage la garde en mémoire, derrière le verrou). Voir [Demander à Pécule](Demander-a-Pecule) ;
 - **veille fiscale**, en secours seulement (quand le serveur n'a pas de relevé récent) : seuls des textes publics sont envoyés, aucune donnée personnelle ni paramètre de votre fichier.
 

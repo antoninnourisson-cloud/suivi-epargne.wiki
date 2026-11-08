@@ -76,6 +76,8 @@ Gemini est l'intelligence artificielle de Google. Avec votre propre clé, Pécul
 
 - lire vos **fiches de paie** ([Fiches de paie](Fiches-de-paie)) ;
 - lire votre **avis d'imposition** pour vérifier votre droit au LEP ([Fiscalité](Fiscalite)) ;
+- lire un **relevé bancaire** en PDF ou en capture d'écran, et le **relevé annuel** d'un placement dans la clôture de l'année (un relevé OFX ou CSV se lit sans clé, sur votre téléphone : [Comptes et Actualiser](Comptes-et-Actualiser#actualiser-les-soldes)) ;
+- répondre à vos questions dans [Demander à Pécule](Demander-a-Pecule) ;
 - en secours seulement, la **veille fiscale** hebdomadaire : elle tourne d'abord sur le serveur de Pécule, sans clé (voir [Fiscalité](Fiscalite)).
 
 Créez une clé gratuite sur [Google AI Studio](https://aistudio.google.com/apikey), puis collez-la dans **Paramètres**, thème IA et fiches de paie, champ **Clé API Gemini (cet appareil)**. Elle reste sur cet appareil : elle n'est jamais écrite sur Drive ni envoyée au serveur, et il faut la saisir sur chaque appareil.

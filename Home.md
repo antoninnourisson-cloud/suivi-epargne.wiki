@@ -32,6 +32,7 @@ Son code est public, sous licence libre AGPL v3.
 - [Simulateur « Et si… »](Simulateur-Et-si)
 - [Fiscalité](Fiscalite) : impôt, LEP, dons, déclaration, veille fiscale.
 - [Fiches de paie](Fiches-de-paie)
+- [Demander à Pécule](Demander-a-Pecule) : poser une question sur vos propres chiffres.
 - [Notifications](Notifications)
 
 **Comprendre**
